@@ -81,14 +81,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;1</td><td>Pushed 80 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
-<tr><td>Dec&nbsp;1</td><td>Pushed 41 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
+<tr><td>Dec&nbsp;1</td><td>Pushed 61 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;1</td><td>Pushed 36 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
 <tr><td>Dec&nbsp;1</td><td>Pushed 15 commits to <a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a></td></tr>
 <tr><td>Dec&nbsp;1</td><td>Closed <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/issues/16">#16</a> Seen/Saved badges flash and duplicate on post lists, card styles someti… in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
 <tr><td>Dec&nbsp;1</td><td>Merged 14 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/24">#24</a> Keep card badges still and scoped to their own instance</td></tr>
 <tr><td>Dec&nbsp;1</td><td>Merged 6 pull requests in <a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a>, latest <a href="https://github.com/VoxDroid/KemonoDownloader/pull/111">#111</a> Update the Pawchive Downloader comparison for 2.1.2; translate the READ…</td></tr>
 <tr><td>Dec&nbsp;1</td><td>Released 4 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/releases/tag/v1.1.2">v1.1.2</a></td></tr>
 </table>
-<sub>Last 14 days: 156 commits, 50 pull requests merged, 2 issues closed, 11 releases. Updated Dec 2, 2026, 9:32 PM GMT+9.</sub>
+<sub>Last 14 days: 132 commits, 50 pull requests merged, 2 issues closed, 11 releases. Updated Dec 4, 2026, 1:42 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
