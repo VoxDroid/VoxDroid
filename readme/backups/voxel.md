@@ -77,14 +77,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;6</td><td>Pushed 94 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
-<tr><td>Dec&nbsp;6</td><td>Merged 23 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/47">#47</a> Update Tauri to 2.13 (Dependabot #38)</td></tr>
+<tr><td>Dec&nbsp;6</td><td>Merged 26 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/50">#50</a> Document the size of the 2.3.0 installer</td></tr>
+<tr><td>Dec&nbsp;6</td><td>Merged 2 pull requests in <a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a>, latest <a href="https://github.com/VoxDroid/KemonoDownloader/pull/112">#112</a> Update the Pawchive Downloader comparison for 2.3.0</td></tr>
+<tr><td>Dec&nbsp;6</td><td>Merged 14 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/27">#27</a> Release 1.2.0</td></tr>
+<tr><td>Dec&nbsp;6</td><td>Pushed 100 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;6</td><td>Pushed 28 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
+<tr><td>Dec&nbsp;6</td><td>Pushed 5 commits to <a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a></td></tr>
 <tr><td>Dec&nbsp;6</td><td>Closed 2 issues in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/issues/44">#44</a> Suggestion: Add the function of batch renaming</td></tr>
-<tr><td>Dec&nbsp;5</td><td>Merged 12 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/25">#25</a> Harden against bad answers, repeat clicks and narrow screens</td></tr>
-<tr><td>Dec&nbsp;5</td><td>Pushed 24 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
-<tr><td>Dec&nbsp;4</td><td>Released 4 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.2.0">v2.2.0</a></td></tr>
-<tr><td>Dec&nbsp;1</td><td>Pushed 3 commits to <a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a></td></tr>
 </table>
-<sub>Last 14 days: 141 commits, 40 pull requests merged, 3 issues closed, 9 releases. Updated Dec 6, 2026, 6:56 AM GMT+9.</sub>
+<sub>Last 14 days: 153 commits, 46 pull requests merged, 3 issues closed, 9 releases. Updated Dec 6, 2026, 7:36 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
