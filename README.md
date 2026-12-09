@@ -81,14 +81,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;8</td><td>Released 3 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/releases/tag/v1.2.0">v1.2.0</a></td></tr>
-<tr><td>Dec&nbsp;6</td><td>Released 4 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.3.0">v2.3.0</a></td></tr>
-<tr><td>Dec&nbsp;6</td><td>Merged 17 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/50">#50</a> Document the size of the 2.3.0 installer</td></tr>
+<tr><td>Dec&nbsp;8</td><td>Released 2 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/releases/tag/v1.2.0">v1.2.0</a></td></tr>
+<tr><td>Dec&nbsp;6</td><td>Released 3 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.3.0">v2.3.0</a></td></tr>
+<tr><td>Dec&nbsp;6</td><td>Merged 16 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/50">#50</a> Document the size of the 2.3.0 installer</td></tr>
 <tr><td>Dec&nbsp;6</td><td>Merged 2 pull requests in <a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a>, latest <a href="https://github.com/VoxDroid/KemonoDownloader/pull/112">#112</a> Update the Pawchive Downloader comparison for 2.3.0</td></tr>
-<tr><td>Dec&nbsp;6</td><td>Merged 9 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/27">#27</a> Release 1.2.0</td></tr>
+<tr><td>Dec&nbsp;6</td><td>Merged 8 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/27">#27</a> Release 1.2.0</td></tr>
 <tr><td>Dec&nbsp;6</td><td>Pushed 82 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
 <tr><td>Dec&nbsp;6</td><td>Pushed 20 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
 </table>
-<sub>Last 14 days: 127 commits, 32 pull requests merged, 3 issues closed, 9 releases. Updated Dec 9, 2026, 9:51 AM GMT+9.</sub>
+<sub>Last 14 days: 127 commits, 30 pull requests merged, 3 issues closed, 7 releases. Updated Dec 10, 2026, 12:06 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
