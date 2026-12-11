@@ -2,6 +2,8 @@
 
 Izel is a compiled systems programming language implemented in Rust, with first-class effect tracking, witness types, and zone-based memory semantics.
 
+![Izel Compiler & Toolchain Architecture](docs/assets/compiler_pipeline.png)
+
 This repository contains the compiler, toolchain, standard library wards, language server, formatter, package manager, and playground.
 
 ## Repository Layout
@@ -82,14 +84,18 @@ bash tools/ci/with_llvm_env.sh cargo clippy --workspace --all-targets -- -D warn
 
 ## Example Programs
 
-Feature-focused examples live under `examples/`, including:
+![Izel CLI & JIT Showcase](docs/assets/cli_showcase.png)
 
+Feature-focused examples live under `examples/` (see [`examples/README.md`](examples/README.md) for the full categorized index of runnable, pipeline, and diagnostic examples):
+
+- `showcase_pipeline.iz` (end-to-end pure functions, contracts, loops, zones, and I/O)
 - `hello.iz`
+- `getting_started.iz`
+- `cascade_errors.iz`
 - `effects_valid.iz`
 - `contracts_valid.iz`
 - `witness_valid.iz`
 - `zones_valid.iz`
-- `temporal_constraints.iz`
 
 ## Sample Applications (001-100)
 

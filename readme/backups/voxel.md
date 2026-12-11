@@ -77,14 +77,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
+<tr><td>Dec&nbsp;12</td><td>Pushed 99 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;11</td><td>Merged 20 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/53">#53</a> Bump serde_json from 1.0.154 to 1.0.156 in /src-tauri in the rust group</td></tr>
+<tr><td>Dec&nbsp;11</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/59">#59</a> Bump the npm tooling and framework updates together in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;11</td><td>Pushed 105 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;11</td><td>Pushed 3 commits to <a href="https://github.com/VoxDroid/folio-ledger">folio-ledger</a></td></tr>
 <tr><td>Dec&nbsp;10</td><td>Closed 2 issues in <a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a>, latest <a href="https://github.com/VoxDroid/KemonoDownloader/issues/65">#65</a> Discord server download</td></tr>
-<tr><td>Dec&nbsp;10</td><td>Pushed 2 commits to <a href="https://github.com/VoxDroid/folio-ledger">folio-ledger</a></td></tr>
 <tr><td>Dec&nbsp;8</td><td>Released 2 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/releases/tag/v1.2.0">v1.2.0</a></td></tr>
-<tr><td>Dec&nbsp;6</td><td>Released 3 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.3.0">v2.3.0</a></td></tr>
-<tr><td>Dec&nbsp;6</td><td>Merged 16 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/50">#50</a> Document the size of the 2.3.0 installer</td></tr>
-<tr><td>Dec&nbsp;6</td><td>Merged 2 pull requests in <a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a>, latest <a href="https://github.com/VoxDroid/KemonoDownloader/pull/112">#112</a> Update the Pawchive Downloader comparison for 2.3.0</td></tr>
-<tr><td>Dec&nbsp;6</td><td>Merged 8 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/27">#27</a> Release 1.2.0</td></tr>
 </table>
-<sub>Last 14 days: 123 commits, 26 pull requests merged, 5 issues closed, 5 releases. Updated Dec 11, 2026, 1:59 AM GMT+9.</sub>
+<sub>Last 14 days: 228 commits, 30 pull requests merged, 5 issues closed, 5 releases. Updated Dec 12, 2026, 3:24 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
