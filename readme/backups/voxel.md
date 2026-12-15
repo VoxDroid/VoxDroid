@@ -77,14 +77,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;13</td><td>Pushed 224 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;13</td><td>Pushed 16 commits to <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
-<tr><td>Dec&nbsp;13</td><td>Opened <a href="https://github.com/VoxDroid/Tabloom/pull/6">#6</a> docs: full Tabloom v2 documentation overhaul &amp; repo audit in <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
-<tr><td>Dec&nbsp;13</td><td>Merged 42 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/58">#58</a> feat(samples): hand-craft all 100 sample_applications</td></tr>
-<tr><td>Dec&nbsp;13</td><td>Merged 5 pull requests in <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a>, latest <a href="https://github.com/VoxDroid/Tabloom/pull/5">#5</a> fix(android): add tauri script to package.json</td></tr>
-<tr><td>Dec&nbsp;13</td><td>Released 4 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.5.0">v0.5.0</a></td></tr>
-<tr><td>Dec&nbsp;12</td><td>Pushed 6 commits to <a href="https://github.com/VoxDroid/Gemini-Task-Auto">Gemini-Task-Auto</a></td></tr>
+<tr><td>Dec&nbsp;15</td><td>Merged 17 pull requests in <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a>, latest <a href="https://github.com/VoxDroid/Tabloom/pull/20">#20</a> fix(engine): eliminate Launch -&gt; Stop -&gt; Launch hang and timeout degrad…</td></tr>
+<tr><td>Dec&nbsp;15</td><td>Pushed 291 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;15</td><td>Pushed 204 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Dec&nbsp;15</td><td>Pushed 37 commits to <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
+<tr><td>Dec&nbsp;15</td><td>Merged 18 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/74">#74</a> release: v0.15.1 — audit fixes across compiler, stdlib, and tooling</td></tr>
+<tr><td>Dec&nbsp;15</td><td>Released 9 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.15.0">v0.15.0</a></td></tr>
+<tr><td>Dec&nbsp;13</td><td>Pushed 13 commits to <a href="https://github.com/VoxDroid/Gemini-Task-Auto">Gemini-Task-Auto</a></td></tr>
 </table>
-<sub>Last 14 days: 381 commits, 77 pull requests merged, 5 issues closed, 9 releases. Updated Dec 13, 2026, 2:02 AM GMT+9.</sub>
+<sub>Last 14 days: 680 commits, 35 pull requests merged, 10 releases. Updated Dec 16, 2026, 2:09 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
