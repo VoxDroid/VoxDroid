@@ -42,7 +42,9 @@ async function graphql(query, variables = {}) {
   try {
     json = JSON.parse(text);
   } catch {
-    throw new Error(`GraphQL returned ${res.status} with a non-JSON body: ${text.slice(0, 80)}`);
+    throw new Error(
+      `GraphQL returned ${res.status} with a non-JSON body: ${text.slice(0, 80)}`,
+    );
   }
   if (!res.ok || json.errors)
     throw new Error("GraphQL: " + JSON.stringify(json.errors || res.status));
