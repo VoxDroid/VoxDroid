@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:15:47.983Z",
+  "generatedAt": "2026-12-15T17:19:51.639Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
@@ -10,8 +10,8 @@
     "forks": 98
   },
   "contributions": {
-    "total": 7179,
-    "lastYear": 3265,
+    "total": 7180,
+    "lastYear": 3266,
     "weeks": [
       44,
       104,
@@ -65,7 +65,7 @@
       125,
       165,
       766,
-      63
+      64
     ],
     "current": 636,
     "longest": 636
@@ -2473,6 +2473,141 @@
       "readmePath": "VoxDroid/Shibaccus-Web/README.md",
       "hasReadme": true
     },
+    "tabloom": {
+      "slug": "tabloom",
+      "repo": "VoxDroid/Tabloom",
+      "name": "Tabloom",
+      "description": "Lightweight, high-concurrency tab and browser automation tool built with Rust, Tauri v2, and Svelte 5. Run 100x+ pooled CDP tabs or 1,000+ async HTTP tasks with proxy rotation, resource blocking, action recipes, and auto-throttle guardrails across Windows, macOS, Linux, Android, and headless VPS CLI.",
+      "url": "https://github.com/VoxDroid/Tabloom",
+      "homepage": "https://github.com/VoxDroid/Tabloom",
+      "stars": 3,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2024-12-05T22:43:43Z",
+      "pushedAt": "2026-12-15T11:55:37Z",
+      "defaultBranch": "main",
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 328955
+        },
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "bytes": 249366
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 43079
+        },
+        {
+          "name": "Svelte",
+          "color": "#ff3e00",
+          "bytes": 35798
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 12124
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 362
+        }
+      ],
+      "topics": [
+        "android",
+        "async-rust",
+        "automation-tool",
+        "blender",
+        "browser-automation",
+        "cdp",
+        "cel-shading",
+        "cli",
+        "cross-platform",
+        "custom-themes",
+        "desktop-app",
+        "multilingual",
+        "open-source",
+        "rust",
+        "svelte",
+        "system-monitoring",
+        "tab-manager",
+        "tabloom",
+        "tauri",
+        "web-testing"
+      ],
+      "releases": [
+        {
+          "tag": "v2.0.0-beta.2",
+          "name": "Tabloom v2.0.0-beta.2",
+          "date": "2026-12-15T07:20:16Z",
+          "url": "https://github.com/VoxDroid/Tabloom/releases/tag/v2.0.0-beta.2"
+        },
+        {
+          "tag": "v2.0.0-beta.1",
+          "name": "Tabloom v2.0.0-beta.1",
+          "date": "2026-12-12T16:56:22Z",
+          "url": "https://github.com/VoxDroid/Tabloom/releases/tag/v2.0.0-beta.1"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "d17a8cd",
+          "message": "fix(engine): warm up H2 shards and drain stops cleanly without abort …",
+          "date": "2026-12-15T11:55:33Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/d17a8cdcea293c861bf151fdd2a1fade291256aa"
+        },
+        {
+          "sha": "7dbaca4",
+          "message": "fix(engine,android): prevent H2 rapid-reset storms, slice retry budge…",
+          "date": "2026-12-15T10:56:57Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/7dbaca4bd4dc446a0c22370bd20fc8eaa099055b"
+        },
+        {
+          "sha": "501ca84",
+          "message": "fix(android,engine): bound body drain & tune mobile concurrency to pr…",
+          "date": "2026-12-15T10:36:55Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/501ca8435883e0220baa8c82c326a4d08b691db6"
+        },
+        {
+          "sha": "26329c0",
+          "message": "perf(engine,android): eliminate false cycle-deadline errors & boost 5…",
+          "date": "2026-12-15T09:42:35Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/26329c03f70427d71cc72daf215708c51a62b6a0"
+        },
+        {
+          "sha": "1cbba96",
+          "message": "fix(android): upgrade Tauri CLI pin to 2.13.1, bump Android versionCo…",
+          "date": "2026-12-15T07:45:32Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/1cbba96409552a43ef8bbe97b6e9a23c9705e785"
+        },
+        {
+          "sha": "2e313c9",
+          "message": "build(android): pin npm tauri script to @tauri-apps/cli@2.5.0 to matc…",
+          "date": "2026-12-15T07:12:23Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/2e313c956ee228b2a0bbd4e7104121cd3b5eecee"
+        },
+        {
+          "sha": "14a9f2a",
+          "message": "fix(engine): reuse warm HTTP/DNS pools across restarts and harden hig…",
+          "date": "2026-12-15T05:48:36Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/14a9f2afe43ce375f72d427afc0568f6ee4f1e98"
+        },
+        {
+          "sha": "60c24be",
+          "message": "Round 2 audit remediation: lifecycle, redaction, CLI SIGTERM, UI hydr…",
+          "date": "2026-12-14T19:30:27Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/60c24be787d772ac2f9cf18b026e1ef0f6b2003d"
+        }
+      ],
+      "readmePath": "VoxDroid/Tabloom/README.md",
+      "hasReadme": true
+    },
     "task-tracker-pro": {
       "slug": "task-tracker-pro",
       "repo": "VoxDroid/Task-Tracker-Pro",
@@ -2909,7 +3044,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-15T17:14:56Z",
+      "pushedAt": "2026-12-15T17:17:58Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -2959,6 +3094,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "10b141b",
+          "message": "Update README with recent activity",
+          "date": "2026-12-15T17:15:52Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/10b141bb5ef05ded48800db399909e75cb8aa710"
+        },
+        {
           "sha": "c6e3eb5",
           "message": "Merge pull request #10 from VoxDroid/fix-snapshot-graphql-502",
           "date": "2026-12-15T17:14:56Z",
@@ -2999,12 +3140,6 @@
           "message": "Update README with recent activity",
           "date": "2026-12-09T15:06:49Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/739c297ee1bc20fce392e572c593d7de420dee16"
-        },
-        {
-          "sha": "0081cab",
-          "message": "Update README with recent activity",
-          "date": "2026-12-09T00:52:03Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/0081cabd0f26f0c8699b354ecf4a8e7186dc5aba"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",

@@ -1,5 +1,5 @@
 ---
-repo: "VoxDroid/Advanced-Tab-Manager"
+repo: "VoxDroid/Tabloom"
 name: "Advanced-Tab-Manager"
 category: "Desktop App"
 logo: "/project_images/Advanced-Tab-Manager.png"
