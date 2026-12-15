@@ -37,7 +37,13 @@ async function graphql(query, variables = {}) {
     headers: { ...headers, "Content-Type": "application/json" },
     body: JSON.stringify({ query, variables }),
   });
-  const json = await res.json();
+  const text = await res.text();
+  let json;
+  try {
+    json = JSON.parse(text);
+  } catch {
+    throw new Error(`GraphQL returned ${res.status} with a non-JSON body: ${text.slice(0, 80)}`);
+  }
   if (!res.ok || json.errors)
     throw new Error("GraphQL: " + JSON.stringify(json.errors || res.status));
   return json.data;
@@ -98,7 +104,7 @@ async function loadOwnedRepos() {
   do {
     const data = await graphql(
       `query($login: String!, $after: String) { user(login: $login) {
-        repositories(first: 100, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC, orderBy: { field: NAME, direction: ASC }) {
+        repositories(first: 25, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC, orderBy: { field: NAME, direction: ASC }) {
           totalCount pageInfo { hasNextPage endCursor }
           nodes { ${REPO_FIELDS} }
         } } }`,
