@@ -1,53 +1,52 @@
 {
-  "generatedAt": "2026-12-11T18:24:59.501Z",
+  "generatedAt": "2026-12-15T17:15:47.983Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
     "followers": 24,
     "following": 8,
-    "publicRepos": 74,
-    "stars": 709,
-    "forks": 97
+    "publicRepos": 77,
+    "stars": 710,
+    "forks": 98
   },
   "contributions": {
-    "total": 6690,
-    "lastYear": 2795,
+    "total": 7179,
+    "lastYear": 3265,
     "weeks": [
-      30,
-      79,
-      112,
-      177,
-      137,
-      61,
-      23,
+      44,
+      104,
+      132,
+      194,
+      86,
+      31,
+      31,
       32,
-      29,
-      51,
-      117,
-      60,
-      89,
-      124,
-      82,
-      107,
-      37,
-      46,
-      37,
-      41,
+      27,
+      67,
+      109,
+      86,
+      114,
+      80,
+      86,
+      87,
+      30,
+      42,
+      56,
+      22,
       17,
-      14,
       18,
+      14,
       14,
       15,
       14,
       29,
       14,
-      14,
       24,
       14,
       14,
       14,
-      23,
-      14,
+      22,
+      15,
       18,
       15,
       14,
@@ -59,226 +58,105 @@
       14,
       14,
       14,
-      30,
-      44,
-      111,
-      168,
-      108,
-      309,
-      130
+      14,
+      35,
+      75,
+      152,
+      125,
+      165,
+      766,
+      63
     ],
-    "current": 632,
-    "longest": 632
+    "current": 636,
+    "longest": 636
   },
   "languages": [
     {
       "name": "PHP",
-      "share": 35.4
+      "share": 30.6
     },
     {
       "name": "Jupyter Notebook",
-      "share": 22.2
-    },
-    {
-      "name": "Python",
-      "share": 11
+      "share": 19.2
     },
     {
       "name": "TypeScript",
-      "share": 9.5
+      "share": 13.2
     },
     {
       "name": "Rust",
-      "share": 5.5
+      "share": 10.8
+    },
+    {
+      "name": "Python",
+      "share": 9.9
     },
     {
       "name": "HTML",
-      "share": 2.6
+      "share": 2.3
     },
     {
       "name": "JavaScript",
-      "share": 2.4
+      "share": 2.2
     },
     {
-      "name": "CSS",
-      "share": 2
+      "name": "Svelte",
+      "share": 1.9
     }
   ],
   "activity": [
     {
-      "date": "2026-12-11",
-      "text": "Pushed to folio-ledger",
-      "url": "https://github.com/VoxDroid/folio-ledger"
+      "date": "2026-12-14",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-11",
-      "text": "Pushed to PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
+      "date": "2026-12-14",
+      "text": "Pushed to Tabloom",
+      "url": "https://github.com/VoxDroid/Tabloom"
     },
     {
-      "date": "2026-12-10",
-      "text": "Closed issue #65 in KemonoDownloader",
-      "url": "https://github.com/VoxDroid/KemonoDownloader"
+      "date": "2026-12-14",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-10",
-      "text": "Closed issue #72 in KemonoDownloader",
-      "url": "https://github.com/VoxDroid/KemonoDownloader"
+      "date": "2026-12-15",
+      "text": "Pushed to Galamay",
+      "url": "https://github.com/VoxDroid/Galamay"
     },
     {
-      "date": "2026-12-06",
-      "text": "Pushed to PawchiveDownloader-BrowserExtension",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
+      "date": "2026-12-14",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-06",
-      "text": "Pushed to PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
+      "date": "2026-12-14",
+      "text": "Pushed to Tabloom",
+      "url": "https://github.com/VoxDroid/Tabloom"
     },
     {
-      "date": "2026-12-07",
-      "text": "Released v1.2.0 of PawchiveDownloader-BrowserExtension",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
+      "date": "2026-12-14",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-06",
-      "text": "Pushed to KemonoDownloader",
-      "url": "https://github.com/VoxDroid/KemonoDownloader"
+      "date": "2026-12-14",
+      "text": "Pushed to Tabloom",
+      "url": "https://github.com/VoxDroid/Tabloom"
     },
     {
-      "date": "2026-12-06",
-      "text": "Pushed to PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
+      "date": "2026-12-14",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-05",
-      "text": "Pushed to PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
+      "date": "2026-12-14",
+      "text": "Released v0.15.0 of izel",
+      "url": "https://github.com/VoxDroid/izel"
     }
   ],
   "repos": {
-    "advanced-tab-manager": {
-      "slug": "advanced-tab-manager",
-      "repo": "VoxDroid/Advanced-Tab-Manager",
-      "name": "Advanced-Tab-Manager",
-      "description": "A powerful GUI tool built with Python, PyQt6, and Selenium to automate Chrome tab management. With multi-instance support, multilingual interface, and customizable themes, it’s ideal for browser automation, testing, and repetitive tasks.",
-      "url": "https://github.com/VoxDroid/Advanced-Tab-Manager",
-      "homepage": "https://github.com/VoxDroid/Advanced-Tab-Manager",
-      "stars": 3,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2024-12-05T22:43:43Z",
-      "pushedAt": "2026-06-02T01:43:52Z",
-      "defaultBranch": "main",
-      "language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 303235
-        }
-      ],
-      "topics": [
-        "automation-tool",
-        "browser-automation",
-        "chrome-automation",
-        "cross-platform",
-        "custom-themes",
-        "desktop-application",
-        "gui",
-        "linux",
-        "logging",
-        "macos",
-        "multilingual",
-        "open-source",
-        "pyqt6",
-        "python",
-        "selenium",
-        "software-development",
-        "system-monitoring",
-        "tab-manager",
-        "web-testing",
-        "windows"
-      ],
-      "releases": [
-        {
-          "tag": "v1.4.0",
-          "name": "Advanced Tab Manager v1.4.0",
-          "date": "2026-02-19T01:51:43Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/releases/tag/v1.4.0"
-        },
-        {
-          "tag": "v1.3.0",
-          "name": "Advanced Tab Manager v1.3.0",
-          "date": "2025-04-12T10:57:44Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/releases/tag/v1.3.0"
-        },
-        {
-          "tag": "v1.2.0",
-          "name": "Advanced Tab Manager v1.2.0",
-          "date": "2025-03-21T14:25:49Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/releases/tag/v1.2.0"
-        },
-        {
-          "tag": "v1.1.0",
-          "name": "Advanced Tab Manager v1.1.0",
-          "date": "2025-02-25T08:38:59Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/releases/tag/v1.1.0"
-        }
-      ],
-      "commits": [
-        {
-          "sha": "80cd2a6",
-          "message": "Add dev tooling, tests and refactor UI code",
-          "date": "2026-06-02T01:43:41Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/commit/80cd2a666fc3019d71af6d94be1b98de76d366dc"
-        },
-        {
-          "sha": "d46fb04",
-          "message": "Emphasize repetitive website visits",
-          "date": "2026-03-04T11:59:54Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/commit/d46fb04c28eb504c143ecd48d364cfb758a17e4a"
-        },
-        {
-          "sha": "dc97488",
-          "message": "Serialize driver install and add cache",
-          "date": "2026-03-04T11:45:55Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/commit/dc97488b6690c38ba58b012e6857d3c6c7e750d3"
-        },
-        {
-          "sha": "d65676d",
-          "message": "Refactor UI: centralized theme & layout polish",
-          "date": "2026-03-04T07:02:58Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/commit/d65676d17ce438b8c7b070789ad810cc9ea9b98b"
-        },
-        {
-          "sha": "05d5686",
-          "message": "Improve driver startup diagnostics and macOS fixes",
-          "date": "2026-03-04T06:09:00Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/commit/05d568649828532aec10dfc31c4de652c50495c2"
-        },
-        {
-          "sha": "caa54a0",
-          "message": "v1.4.0",
-          "date": "2026-02-19T01:47:03Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/commit/caa54a0247c06bfc83ecca993dbba73447fda423"
-        },
-        {
-          "sha": "836c733",
-          "message": "Add driver validation, fallback, and guards",
-          "date": "2026-02-19T00:14:22Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/commit/836c733e1718f15032aef44eb1f13c82df32a0b5"
-        },
-        {
-          "sha": "143ee9a",
-          "message": "Fix Linux compatibility and connection error handling",
-          "date": "2026-01-08T16:25:34Z",
-          "url": "https://github.com/VoxDroid/Advanced-Tab-Manager/commit/143ee9a6eabf38ae792cd9aed3b6579b258de673"
-        }
-      ],
-      "readmePath": "VoxDroid/Advanced-Tab-Manager/README.md",
-      "hasReadme": true
-    },
     "assembly-300-snippets": {
       "slug": "assembly-300-snippets",
       "repo": "VoxDroid/assembly-300-snippets",
@@ -304,11 +182,17 @@
         "assembly-nasm",
         "assembly-snippets",
         "assembly-x86-64",
+        "code-snippets",
+        "learning",
+        "linux",
+        "low-level",
         "nasm",
         "nasm-assembler",
         "nasm-assembly",
         "nasm-language",
-        "snippets"
+        "snippets",
+        "systems-programming",
+        "x86-64"
       ],
       "releases": [],
       "commits": [
@@ -989,6 +873,7 @@
       ],
       "topics": [
         "design",
+        "frontend",
         "nextjs",
         "nextjs-template",
         "nextjs13",
@@ -996,6 +881,8 @@
         "portfolio-page",
         "portfolio-template",
         "portfolio-website",
+        "react",
+        "responsive-design",
         "tailwind",
         "tailwind-css",
         "tailwindcss",
@@ -1331,7 +1218,8 @@
         "jpg-to-pdf",
         "lightweight",
         "open-source",
-        "png-to-pdf"
+        "png-to-pdf",
+        "windows"
       ],
       "releases": [
         {
@@ -1398,93 +1286,150 @@
       "slug": "izel",
       "repo": "VoxDroid/izel",
       "name": "izel",
-      "description": "",
+      "description": "A modern, compiled systems programming language with algebraic effects, proof-carrying witnesses, zone memory arenas, and LLVM 17 native codegen.",
       "url": "https://github.com/VoxDroid/izel",
-      "homepage": "",
+      "homepage": "https://voxdroid.github.io/izel/",
       "stars": 3,
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-11T17:06:17Z",
+      "pushedAt": "2026-12-14T19:31:31Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 1565011
+          "bytes": 1999032
         },
         {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 16813
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 144291
         },
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 11863
+          "bytes": 34921
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 21605
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 1060
+          "bytes": 2056
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 715
+          "bytes": 1703
         }
       ],
-      "topics": [],
-      "releases": [],
+      "topics": [
+        "ahead-of-time",
+        "algebraic-effects",
+        "borrow-checker",
+        "compiler",
+        "compiler-design",
+        "izel",
+        "language-server",
+        "llvm",
+        "llvm-ir",
+        "lsp",
+        "mir",
+        "programming-language",
+        "proof-carrying-code",
+        "region-based-memory",
+        "rust",
+        "static-analysis",
+        "systems-programming",
+        "type-system",
+        "wasm-playground",
+        "webassembly"
+      ],
+      "releases": [
+        {
+          "tag": "v0.15.1",
+          "name": "v0.15.1",
+          "date": "2026-12-14T19:35:02Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.15.1"
+        },
+        {
+          "tag": "v0.15.0",
+          "name": "Izel v0.15.0",
+          "date": "2026-12-14T18:28:06Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.15.0"
+        },
+        {
+          "tag": "v0.14.1",
+          "name": "Izel v0.14.1",
+          "date": "2026-12-14T18:07:24Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.14.1"
+        },
+        {
+          "tag": "v0.14.0",
+          "name": "Izel v0.14.0",
+          "date": "2026-12-14T16:10:45Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.14.0"
+        },
+        {
+          "tag": "v0.13.0",
+          "name": "Izel v0.13.0 — Wave-2 Hardening Wave",
+          "date": "2026-12-14T15:43:53Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.13.0"
+        }
+      ],
       "commits": [
         {
-          "sha": "75ed4d3",
-          "message": "Merge pull request #12 from MoiraZenovis/feat/audit-examples-docs-polish",
-          "date": "2026-12-11T17:06:16Z",
-          "url": "https://github.com/VoxDroid/izel/commit/75ed4d302fecfaa3140043983cd61cf4a6b00dbe"
+          "sha": "1c253e3",
+          "message": "Merge pull request #74 from VoxDroid/release/v0.15.1",
+          "date": "2026-12-14T19:30:58Z",
+          "url": "https://github.com/VoxDroid/izel/commit/1c253e3c689377d91d948e005cb9162434230176"
         },
         {
-          "sha": "ed0ff2d",
-          "message": "fix(lsp): suppress compiler banner on stdout in izelc lsp mode",
-          "date": "2026-12-11T16:57:34Z",
-          "url": "https://github.com/VoxDroid/izel/commit/ed0ff2db0f8c2df8feaa498e27676c475f03200e"
+          "sha": "849e728",
+          "message": "chore(release): bump version to v0.15.1",
+          "date": "2026-12-14T19:20:19Z",
+          "url": "https://github.com/VoxDroid/izel/commit/849e72878bb0baedbd95d7b60f21cbb18b356932"
         },
         {
-          "sha": "4b9ac3f",
-          "message": "docs: reconcile checklists to 100% coverage and update CHANGELOG",
-          "date": "2026-12-11T16:54:11Z",
-          "url": "https://github.com/VoxDroid/izel/commit/4b9ac3f707a0502ed2beb9b5fd11168d92d6e103"
+          "sha": "731278c",
+          "message": "fix(frontend,typeck,borrow,mir): resolve all 4 audit findings from ro…",
+          "date": "2026-12-14T19:13:42Z",
+          "url": "https://github.com/VoxDroid/izel/commit/731278c1c8d310a678da1a91ab54fd1580cda726"
         },
         {
-          "sha": "41dab76",
-          "message": "docs(examples): update examples, add showcase pipeline, visuals, and …",
-          "date": "2026-12-11T16:38:07Z",
-          "url": "https://github.com/VoxDroid/izel/commit/41dab76362a07e433d833f5f81e7b9cb8f7f0596"
+          "sha": "5e4d545",
+          "message": "chore(playground,fmt): rebuild WASM bundle with frontend fixes and ap…",
+          "date": "2026-12-14T19:07:33Z",
+          "url": "https://github.com/VoxDroid/izel/commit/5e4d54522435dd49db3c714638ed7b46c38a5825"
         },
         {
-          "sha": "a507193",
-          "message": "fix(compiler): resolve parser, typeck, codegen, and izel new bugs",
-          "date": "2026-12-11T16:38:07Z",
-          "url": "https://github.com/VoxDroid/izel/commit/a507193ab16bb7071d2e83d8a6a960a2f17d81be"
+          "sha": "101c2c7",
+          "message": "fix(codegen,driver): harden float coercion, zone runtime, linker flag…",
+          "date": "2026-12-14T19:04:22Z",
+          "url": "https://github.com/VoxDroid/izel/commit/101c2c77d83863787e70ac0ee01e889919e37453"
         },
         {
-          "sha": "32d4117",
-          "message": "Merge pull request #11 from MoiraZenovis/feat/complete-toolchain-opt-…",
-          "date": "2026-12-11T16:15:12Z",
-          "url": "https://github.com/VoxDroid/izel/commit/32d4117759f94b2bd105b09bd81c3297abfa9b28"
+          "sha": "99da350",
+          "message": "fix(mir,opt): fix GVN self-ref miscompilation, &mut alias invalidatio…",
+          "date": "2026-12-14T18:58:14Z",
+          "url": "https://github.com/VoxDroid/izel/commit/99da3507da07d62772d645f2a302690d9118f4d6"
         },
         {
-          "sha": "aef2026",
-          "message": "docs(overview,reference): update optimizer status and populate API re…",
-          "date": "2026-12-11T16:11:19Z",
-          "url": "https://github.com/VoxDroid/izel/commit/aef2026fa63424f0b55a68798d1782d4b3693ba7"
+          "sha": "23c5f3d",
+          "message": "fix(hir,ast_lower,borrow): fix pointer double-borrow, struct patterns…",
+          "date": "2026-12-14T18:56:54Z",
+          "url": "https://github.com/VoxDroid/izel/commit/23c5f3db879c7f3e297178e907756de6182707a0"
         },
         {
-          "sha": "3923f85",
-          "message": "feat(pm): support native Izel project commands and runtime arg forwar…",
-          "date": "2026-12-11T16:09:36Z",
-          "url": "https://github.com/VoxDroid/izel/commit/3923f85ac1c2cf363d6abf97db1fcb2939061959"
+          "sha": "4c4c8a6",
+          "message": "fix(typeck,resolve): fix EffectSet Pure soundness, ADT DefId collisio…",
+          "date": "2026-12-14T18:54:58Z",
+          "url": "https://github.com/VoxDroid/izel/commit/4c4c8a65cb284e4d0de907048bec9cd4931fc32d"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -1518,9 +1463,12 @@
       ],
       "topics": [
         "desktop-application",
+        "education",
+        "gui",
         "intellij",
         "java",
         "java-11",
+        "java-17",
         "java-fx",
         "java-programming",
         "java-project",
@@ -1528,6 +1476,8 @@
         "java-quiz",
         "javafx",
         "javaprogramming",
+        "maven",
+        "open-source",
         "quiz-app",
         "quiz-application",
         "quiz-maker",
@@ -1601,7 +1551,7 @@
       "description": "Kemono Downloader - A cross-platform Python app built with PyQt6 to download posts and creator content from Kemono.cr, Coomer.st, and Pawchive.pw. Supports concurrent downloads, file deduplication, and customizable settings.",
       "url": "https://github.com/VoxDroid/KemonoDownloader",
       "homepage": "https://kemonodownloader.codes",
-      "stars": 383,
+      "stars": 382,
       "forks": 50,
       "archived": false,
       "createdAt": "2025-03-10T11:57:02Z",
@@ -1912,11 +1862,26 @@
         }
       ],
       "topics": [
+        "arch-linux",
+        "automation",
+        "bash",
+        "cli",
+        "debian",
+        "devops",
+        "dotfiles",
+        "fedora",
+        "installer",
         "linux",
         "linux-automations",
         "linux-scripts",
         "linux-setup",
-        "linux-shell"
+        "linux-shell",
+        "open-source",
+        "productivity",
+        "provisioning",
+        "shell-scripts",
+        "sysadmin",
+        "void-linux"
       ],
       "releases": [],
       "commits": [
@@ -2228,7 +2193,8 @@
         "python-tool",
         "software-development",
         "standalone-executable",
-        "user-interface"
+        "user-interface",
+        "windows"
       ],
       "releases": [
         {
@@ -2313,12 +2279,26 @@
         }
       ],
       "topics": [
+        "algorithms",
+        "beginner-friendly",
+        "cheat-sheet",
+        "code-snippets",
+        "coding-practice",
+        "data-structures",
+        "developer-resources",
+        "examples",
+        "learn-python",
+        "open-source",
+        "programming",
         "python",
         "python-documentation",
         "python-scripts",
         "python-snippets",
         "python-tools",
-        "python-tutorial"
+        "python-tutorial",
+        "python3",
+        "reference",
+        "simulations"
       ],
       "releases": [],
       "commits": [
@@ -2929,7 +2909,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-10T16:59:41Z",
+      "pushedAt": "2026-12-15T17:14:56Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -2973,10 +2953,41 @@
         "ui-design",
         "vercel",
         "view-transitions",
-        "voxdroid"
+        "voxdroid",
+        "web-development"
       ],
       "releases": [],
       "commits": [
+        {
+          "sha": "c6e3eb5",
+          "message": "Merge pull request #10 from VoxDroid/fix-snapshot-graphql-502",
+          "date": "2026-12-15T17:14:56Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/c6e3eb5e280970e95875d50dca0d8d02129654b2"
+        },
+        {
+          "sha": "c064fad",
+          "message": "Fix snapshot 502: smaller repo pages and clearer GraphQL errors",
+          "date": "2026-12-15T17:13:58Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/c064fad52dbf4557ee073347d88a4551be9a9006"
+        },
+        {
+          "sha": "e54a665",
+          "message": "Update README with recent activity",
+          "date": "2026-12-15T17:09:21Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/e54a665b42036dced53f2dc3690159ab406a5ef8"
+        },
+        {
+          "sha": "e34ee67",
+          "message": "Update README with recent activity",
+          "date": "2026-12-12T17:02:34Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/e34ee670d6932af78b43ce8af631398e1401b294"
+        },
+        {
+          "sha": "16a1b8b",
+          "message": "Update README with recent activity",
+          "date": "2026-12-11T18:25:03Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/16a1b8beeff6527b3ab7254dc2e651ae48808e0e"
+        },
         {
           "sha": "421b6ac",
           "message": "Update README with recent activity",
@@ -2994,36 +3005,6 @@
           "message": "Update README with recent activity",
           "date": "2026-12-09T00:52:03Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/0081cabd0f26f0c8699b354ecf4a8e7186dc5aba"
-        },
-        {
-          "sha": "6bdd1be",
-          "message": "Update README with recent activity",
-          "date": "2026-12-08T03:40:00Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/6bdd1be923bc174e1d89997f96c32b13f686b7b5"
-        },
-        {
-          "sha": "3606b60",
-          "message": "Update README with recent activity",
-          "date": "2026-12-07T11:47:35Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/3606b609b2c7ee6b6256f7e0af2c6d03068da718"
-        },
-        {
-          "sha": "e772244",
-          "message": "Update README with recent activity",
-          "date": "2026-12-06T21:58:27Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/e772244d6071b2c02f98839124c0750a2b16a417"
-        },
-        {
-          "sha": "54c4484",
-          "message": "Update README with recent activity",
-          "date": "2026-12-06T10:36:45Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/54c4484c9d44a3d050b249ff8df2e3b32ea831a9"
-        },
-        {
-          "sha": "ae4e8fc",
-          "message": "Update README with recent activity",
-          "date": "2026-12-05T21:57:27Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/ae4e8fcc8ffa89b4d3f5b9d5f835670f4266810b"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",
