@@ -65,14 +65,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;16</td><td>Merged <a href="https://github.com/VoxDroid/VoxDroid/pull/10">#10</a> Fix portfolio snapshot failing with GraphQL 502 in <a href="https://github.com/VoxDroid/VoxDroid">VoxDroid</a></td></tr>
-<tr><td>Dec&nbsp;15</td><td>Merged 17 pull requests in <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a>, latest <a href="https://github.com/VoxDroid/Tabloom/pull/20">#20</a> fix(engine): eliminate Launch -&gt; Stop -&gt; Launch hang and timeout degrad…</td></tr>
+<tr><td>Dec&nbsp;17</td><td>Pushed 329 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Dec&nbsp;17</td><td>Merged 5 pull requests in <a href="https://github.com/VoxDroid/Galamay">Galamay</a>, latest <a href="https://github.com/VoxDroid/Galamay/pull/5">#5</a> Roles: set a chat up for one kind of work in one step</td></tr>
+<tr><td>Dec&nbsp;16</td><td>Opened 2 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/76">#76</a> docs(pages): sync v0.16.0 WASM playground bundle &amp; portal metadata</td></tr>
+<tr><td>Dec&nbsp;16</td><td>Merged 3 pull requests in <a href="https://github.com/VoxDroid/VoxDroid">VoxDroid</a>, latest <a href="https://github.com/VoxDroid/VoxDroid/pull/12">#12</a> Move the README refresh schedule to re-register it</td></tr>
+<tr><td>Dec&nbsp;16</td><td>Pushed 39 commits to <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
+<tr><td>Dec&nbsp;16</td><td>Merged 13 pull requests in <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a>, latest <a href="https://github.com/VoxDroid/Tabloom/pull/22">#22</a> docs: sync documentation, changelog, templates, and CI labels with v2.0…</td></tr>
 <tr><td>Dec&nbsp;15</td><td>Pushed 291 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;15</td><td>Pushed 204 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
-<tr><td>Dec&nbsp;15</td><td>Pushed 37 commits to <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
-<tr><td>Dec&nbsp;15</td><td>Merged 18 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/74">#74</a> release: v0.15.1 — audit fixes across compiler, stdlib, and tooling</td></tr>
-<tr><td>Dec&nbsp;15</td><td>Released 9 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.15.0">v0.15.0</a></td></tr>
 </table>
-<sub>Last 14 days: 680 commits, 36 pull requests merged, 10 releases. Updated Dec 16, 2026, 2:15 AM GMT+9.</sub>
+<sub>Last 14 days: 781 commits, 33 pull requests merged, 10 releases. Updated Dec 17, 2026, 7:20 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>

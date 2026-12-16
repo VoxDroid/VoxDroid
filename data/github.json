@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-15T17:19:51.639Z",
+  "generatedAt": "2026-12-16T22:21:04.387Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
     "followers": 24,
     "following": 8,
-    "publicRepos": 77,
-    "stars": 710,
-    "forks": 98
+    "publicRepos": 72,
+    "stars": 703,
+    "forks": 96
   },
   "contributions": {
-    "total": 7180,
-    "lastYear": 3266,
+    "total": 7311,
+    "lastYear": 3393,
     "weeks": [
-      44,
-      104,
-      132,
-      194,
-      86,
-      31,
-      31,
-      32,
-      27,
-      67,
-      109,
-      86,
-      114,
-      80,
-      86,
-      87,
+      63,
+      100,
+      169,
+      145,
+      83,
+      29,
+      34,
+      29,
       30,
-      42,
-      56,
-      22,
+      91,
+      88,
+      95,
+      107,
+      87,
+      94,
+      69,
+      36,
+      32,
+      63,
       17,
+      14,
       18,
       14,
-      14,
       15,
+      14,
       14,
       29,
       14,
@@ -45,8 +45,8 @@
       14,
       14,
       14,
-      22,
-      15,
+      23,
+      14,
       18,
       15,
       14,
@@ -58,57 +58,77 @@
       14,
       14,
       14,
-      14,
-      35,
-      75,
-      152,
-      125,
-      165,
-      766,
-      64
+      30,
+      23,
+      85,
+      180,
+      122,
+      259,
+      726,
+      100
     ],
-    "current": 636,
-    "longest": 636
+    "current": 637,
+    "longest": 637
   },
   "languages": [
     {
       "name": "PHP",
-      "share": 30.6
-    },
-    {
-      "name": "Jupyter Notebook",
-      "share": 19.2
+      "share": 34
     },
     {
       "name": "TypeScript",
-      "share": 13.2
+      "share": 16.9
     },
     {
       "name": "Rust",
-      "share": 10.8
+      "share": 15.7
     },
     {
       "name": "Python",
-      "share": 9.9
+      "share": 11.2
     },
     {
-      "name": "HTML",
-      "share": 2.3
+      "name": "Jupyter Notebook",
+      "share": 7.6
+    },
+    {
+      "name": "Svelte",
+      "share": 2.5
     },
     {
       "name": "JavaScript",
       "share": 2.2
     },
     {
-      "name": "Svelte",
-      "share": 1.9
+      "name": "Kotlin",
+      "share": 2
     }
   ],
   "activity": [
     {
+      "date": "2026-12-16",
+      "text": "Pushed to Galamay",
+      "url": "https://github.com/VoxDroid/Galamay"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Pushed to Tabloom",
+      "url": "https://github.com/VoxDroid/Tabloom"
+    },
+    {
       "date": "2026-12-14",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Pushed to Tabloom",
+      "url": "https://github.com/VoxDroid/Tabloom"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Pushed to Tabloom",
+      "url": "https://github.com/VoxDroid/Tabloom"
     },
     {
       "date": "2026-12-14",
@@ -128,31 +148,6 @@
     {
       "date": "2026-12-14",
       "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Pushed to Tabloom",
-      "url": "https://github.com/VoxDroid/Tabloom"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Pushed to Tabloom",
-      "url": "https://github.com/VoxDroid/Tabloom"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Released v0.15.0 of izel",
       "url": "https://github.com/VoxDroid/izel"
     }
   ],
@@ -1293,7 +1288,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-14T19:31:31Z",
+      "pushedAt": "2026-12-16T12:19:09Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
@@ -1551,8 +1546,8 @@
       "description": "Kemono Downloader - A cross-platform Python app built with PyQt6 to download posts and creator content from Kemono.cr, Coomer.st, and Pawchive.pw. Supports concurrent downloads, file deduplication, and customizable settings.",
       "url": "https://github.com/VoxDroid/KemonoDownloader",
       "homepage": "https://kemonodownloader.codes",
-      "stars": 382,
-      "forks": 50,
+      "stars": 383,
+      "forks": 49,
       "archived": false,
       "createdAt": "2025-03-10T11:57:02Z",
       "pushedAt": "2026-12-06T10:30:55Z",
@@ -2484,7 +2479,7 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2024-12-05T22:43:43Z",
-      "pushedAt": "2026-12-15T11:55:37Z",
+      "pushedAt": "2026-12-16T07:49:30Z",
       "defaultBranch": "main",
       "language": "Python",
       "languages": [
@@ -2496,37 +2491,35 @@
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 249366
+          "bytes": 256726
         },
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "bytes": 43079
+          "bytes": 52730
         },
         {
           "name": "Svelte",
           "color": "#ff3e00",
-          "bytes": 35798
+          "bytes": 36471
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 12124
+          "bytes": 16667
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 362
+          "bytes": 357
         }
       ],
       "topics": [
         "android",
         "async-rust",
         "automation-tool",
-        "blender",
         "browser-automation",
         "cdp",
-        "cel-shading",
         "cli",
         "cross-platform",
         "custom-themes",
@@ -2543,6 +2536,12 @@
       ],
       "releases": [
         {
+          "tag": "v2.0.0",
+          "name": "Tabloom v2.0.0",
+          "date": "2026-12-16T07:19:48Z",
+          "url": "https://github.com/VoxDroid/Tabloom/releases/tag/v2.0.0"
+        },
+        {
           "tag": "v2.0.0-beta.2",
           "name": "Tabloom v2.0.0-beta.2",
           "date": "2026-12-15T07:20:16Z",
@@ -2556,6 +2555,18 @@
         }
       ],
       "commits": [
+        {
+          "sha": "a38cf93",
+          "message": "docs: sync documentation, changelog, templates, and CI labels with v2…",
+          "date": "2026-12-16T07:49:28Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/a38cf930e809a0ca753c6b6ee979e64d25b6543f"
+        },
+        {
+          "sha": "361f16b",
+          "message": "feat(v2): harden HTTP/2 engine, redesign UI with JetBrainsMono Nerd F…",
+          "date": "2026-12-16T05:34:23Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/361f16b01409f4390fc876acaedeaeaca885099f"
+        },
         {
           "sha": "d17a8cd",
           "message": "fix(engine): warm up H2 shards and drain stops cleanly without abort …",
@@ -2591,18 +2602,6 @@
           "message": "build(android): pin npm tauri script to @tauri-apps/cli@2.5.0 to matc…",
           "date": "2026-12-15T07:12:23Z",
           "url": "https://github.com/VoxDroid/Tabloom/commit/2e313c956ee228b2a0bbd4e7104121cd3b5eecee"
-        },
-        {
-          "sha": "14a9f2a",
-          "message": "fix(engine): reuse warm HTTP/DNS pools across restarts and harden hig…",
-          "date": "2026-12-15T05:48:36Z",
-          "url": "https://github.com/VoxDroid/Tabloom/commit/14a9f2afe43ce375f72d427afc0568f6ee4f1e98"
-        },
-        {
-          "sha": "60c24be",
-          "message": "Round 2 audit remediation: lifecycle, redaction, CLI SIGTERM, UI hydr…",
-          "date": "2026-12-14T19:30:27Z",
-          "url": "https://github.com/VoxDroid/Tabloom/commit/60c24be787d772ac2f9cf18b026e1ef0f6b2003d"
         }
       ],
       "readmePath": "VoxDroid/Tabloom/README.md",
@@ -3044,7 +3043,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-15T17:17:58Z",
+      "pushedAt": "2026-12-16T09:28:21Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3061,7 +3060,7 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 94193
+          "bytes": 94368
         },
         {
           "name": "CSS",
@@ -3094,6 +3093,36 @@
       "releases": [],
       "commits": [
         {
+          "sha": "97b7600",
+          "message": "Merge pull request #12 from VoxDroid/reschedule-readme-refresh",
+          "date": "2026-12-16T09:28:19Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/97b7600b75b2e228da2ae55bfe9f1fed5ee4861a"
+        },
+        {
+          "sha": "7598d6e",
+          "message": "Move the README refresh schedule to re-register it",
+          "date": "2026-12-16T09:25:00Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/7598d6ed9748a9ea7b91df03664d341e2c19c8c0"
+        },
+        {
+          "sha": "1f21d3d",
+          "message": "Merge pull request #11 from VoxDroid/fix-snapshot-format",
+          "date": "2026-12-15T17:23:03Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/1f21d3dfdc6b562b02e94fbe26152ebc351e49df"
+        },
+        {
+          "sha": "cde315c",
+          "message": "Follow the Advanced-Tab-Manager rename to Tabloom",
+          "date": "2026-12-15T17:20:15Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/cde315c76ec770aa48eaf0c11efd4a1947ed9db2"
+        },
+        {
+          "sha": "d7dd5f5",
+          "message": "Format snapshot.mjs with Prettier",
+          "date": "2026-12-15T17:17:51Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/d7dd5f515efe91176e00a316cdceecf6e055e2c3"
+        },
+        {
           "sha": "10b141b",
           "message": "Update README with recent activity",
           "date": "2026-12-15T17:15:52Z",
@@ -3110,36 +3139,6 @@
           "message": "Fix snapshot 502: smaller repo pages and clearer GraphQL errors",
           "date": "2026-12-15T17:13:58Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/c064fad52dbf4557ee073347d88a4551be9a9006"
-        },
-        {
-          "sha": "e54a665",
-          "message": "Update README with recent activity",
-          "date": "2026-12-15T17:09:21Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/e54a665b42036dced53f2dc3690159ab406a5ef8"
-        },
-        {
-          "sha": "e34ee67",
-          "message": "Update README with recent activity",
-          "date": "2026-12-12T17:02:34Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/e34ee670d6932af78b43ce8af631398e1401b294"
-        },
-        {
-          "sha": "16a1b8b",
-          "message": "Update README with recent activity",
-          "date": "2026-12-11T18:25:03Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/16a1b8beeff6527b3ab7254dc2e651ae48808e0e"
-        },
-        {
-          "sha": "421b6ac",
-          "message": "Update README with recent activity",
-          "date": "2026-12-10T16:59:40Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/421b6ac8fc1aeb9414355c3b056fe165004333f3"
-        },
-        {
-          "sha": "739c297",
-          "message": "Update README with recent activity",
-          "date": "2026-12-09T15:06:49Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/739c297ee1bc20fce392e572c593d7de420dee16"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",

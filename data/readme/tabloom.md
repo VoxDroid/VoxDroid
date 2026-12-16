@@ -61,7 +61,7 @@ Tabloom (formerly *Advanced Tab Manager*) automates repetitive browser and web t
 The core engine (`crates/tabloom-core`) is decoupled from the UI so the exact same engine powers the desktop app, Android app, and headless VPS CLI:
 
 1. **`http_turbo` (HTTP Turbo — `reqwest` + `tokio`)**
-   - Pure async Rust worker pool with zero browser overhead, singleflight TTL DNS caching, bounded socket concurrency, automatic HTTP/1.1 fallback, and bounded response draining (`16 MiB`).
+   - Pure async Rust worker pool with zero browser overhead, singleflight TTL DNS caching, bounded socket concurrency, pooled HTTP/1.1 fallback, HTTP/2 keep-alive tuning, `Retry-After` backoff (`429`/`502`/`503`/`504`, capped at `30s`), and bounded response draining (`512 KiB` on Android / `1 MiB` on desktop, `1,500 ms` drain timeout).
    - Designed for high-volume page pings, endpoint checks, cache warming, and 1,000+ concurrent refresh cycles at minimal memory usage.
 2. **`pooled_cdp` (Pooled CDP — `tokio-tungstenite`)**
    - Connects directly to Chromium's DevTools WebSocket endpoint—no ChromeDriver required.
@@ -90,13 +90,9 @@ The core engine (`crates/tabloom-core`) is decoupled from the UI so the exact sa
   - **Logs**: Real-time filterable ring-buffer logs with one-click text export.
   - **Settings**: Theme switcher, language switcher, and v1 JSON settings import.
   - **About**: Platform capabilities, version info, and project links.
-- **6 Themes**: `dark_navy`, `light_blue`, `dark_green`, `light_green`, `soft_pink`, `soft_lavender`.
+- **6 WCAG 2.1 AA Themes**: `dark_navy`, `light_blue`, `dark_green`, `light_green`, `soft_pink`, `soft_lavender` rendered on a unified hairline-divided studio canvas.
 - **5 Languages**: English (`en`), Japanese (`ja`), Korean (`ko`), Chinese (`zh`), and Filipino (`fil`).
-- **Custom Icons**: All app and toolbar icons (`src/lib/assets/icons/` and `src-tauri/icons/`) are generated via headless Blender (`scripts/blender/render_icons.py`).
-
-<p align="center">
-  <img src="assets/v2-preview/icons_contact_sheet.png" alt="Tabloom Icon Sheet" width="720" />
-</p>
+- **Typography & Icons**: Self-hosted `JetBrainsMono Nerd Font` (`src/lib/assets/fonts/`, strict `'self'` CSP compliant) and 15 flat 2D smooth-outlined inline SVG studio icons (`src/lib/icons.ts`) paired with regenerated desktop, Android, and ICO app icons (`src-tauri/icons/`).
 
 ---
 
@@ -160,13 +156,10 @@ Tabloom/
 │   └── tabloom-cli/          # Headless VPS CLI runner
 ├── src-tauri/                # Tauri v2 desktop & Android mobile host, IPC commands, native icons
 ├── src/
-│   ├── App.svelte            # Svelte 5 interface
+│   ├── App.svelte            # Svelte 5 hairline-canvas interface
 │   ├── App.test.ts           # Component & interaction test suite
-│   ├── app.css               # UI styles & theme variables
-│   └── lib/                  # Typed Tauri IPC bridge, themes, i18n, icon manifest, Vitest suite
-├── scripts/blender/
-│   └── render_icons.py       # Headless Blender icon generator
-├── assets/v2-preview/        # Icon preview sheet
+│   ├── app.css               # UI styles, @font-face declarations & theme tokens
+│   └── lib/                  # Typed Tauri IPC bridge, themes, i18n, 2D SVG icons, self-hosted fonts, Vitest suite
 ├── src/advancedtabmanager/   # Archived legacy v1 source
 └── .github/workflows/        # ci-v2.yml (100% coverage gate), release-v2.yml, manual legacy build.yml
 ```
@@ -184,7 +177,6 @@ Tabloom/
     libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf
   ```
 - **Optional (Android APK builds)**: Java 17, Android SDK (`platform-tools`, `platforms;android-35`, `build-tools;35.0.0`, `ndk;27.2.12479018`), and `rustup target add aarch64-linux-android`
-- **Optional (Regenerating icons)**: Blender 4.x (`blender --background --python scripts/blender/render_icons.py`)
 
 ### Local Development & Verification
 
