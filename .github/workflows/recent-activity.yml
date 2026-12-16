@@ -2,7 +2,7 @@ name: Recent Activity
 
 on:
   schedule:
-    - cron: "23 2,14 * * *" # 02:23 and 14:23 UTC (11:23 and 23:23 JST); off the hour, when scheduled runs are less delayed
+    - cron: "37 2,14 * * *" # 02:37 and 14:37 UTC (11:37 and 23:37 JST); off the hour, when scheduled runs are less delayed
   workflow_dispatch:
 
 permissions:
