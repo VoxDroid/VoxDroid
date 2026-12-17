@@ -52,7 +52,7 @@ Tabloom (formerly *Advanced Tab Manager*) automates repetitive browser and web t
 | **Browser Protocol** | Selenium + ChromeDriver binaries | Direct WebSocket **CDP** (`tokio-tungstenite`) & async **HTTP** (`reqwest`) |
 | **Platforms** | Windows, macOS, Linux | **Windows, macOS, Linux, Android (APK), Headless VPS CLI** |
 | **Resource Control** | Manual monitoring | Live `sysinfo` telemetry + CPU/RAM concurrency guardrail recommendations |
-| **Test Coverage** | Partial unit tests | **100.00% line & function coverage** enforced in CI (Rust + Svelte) |
+| **Test Coverage** | Partial unit tests | **100% Rust line coverage** (`tabloom-core`/`tabloom-cli`) + **100% `src/lib/*`** lines/functions/statements (`>=95%` branches) & `>=80%` `src/App.svelte` |
 
 ---
 
