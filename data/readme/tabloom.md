@@ -61,7 +61,7 @@ Tabloom (formerly *Advanced Tab Manager*) automates repetitive browser and web t
 The core engine (`crates/tabloom-core`) is decoupled from the UI so the exact same engine powers the desktop app, Android app, and headless VPS CLI:
 
 1. **`http_turbo` (HTTP Turbo — `reqwest` + `tokio`)**
-   - Pure async Rust worker pool with zero browser overhead, singleflight TTL DNS caching, bounded socket concurrency, pooled HTTP/1.1 fallback, HTTP/2 keep-alive tuning, `Retry-After` backoff (`429`/`502`/`503`/`504`, capped at `30s`), and bounded response draining (`512 KiB` on Android / `1 MiB` on desktop, `1,500 ms` drain timeout).
+   - Pure async Rust worker pool with zero browser overhead, singleflight TTL DNS caching, bounded socket concurrency, fresh-socket HTTP/1.1 fallback, HTTP/2 keep-alive tuning, `Retry-After` backoff (`429`/`502`/`503`/`504`, capped at `30s`), and bounded response draining (`512 KiB` on Android / `1 MiB` on desktop, `1,500 ms` drain timeout).
    - Designed for high-volume page pings, endpoint checks, cache warming, and 1,000+ concurrent refresh cycles at minimal memory usage.
 2. **`pooled_cdp` (Pooled CDP — `tokio-tungstenite`)**
    - Connects directly to Chromium's DevTools WebSocket endpoint—no ChromeDriver required.
@@ -103,7 +103,7 @@ Download the latest binaries and `SHA256SUMS.txt` from [GitHub Releases](https:/
 | Platform | Available Packages |
 | :--- | :--- |
 | **Windows** | `Tabloom_*_x64_en-US.msi`, `Tabloom_*_x64-setup.exe` |
-| **macOS (Universal)** | `Tabloom_*_universal.dmg`, `Tabloom_universal.app.tar.gz` |
+| **macOS (Universal)** | `Tabloom_*_universal.dmg` |
 | **Linux** | `Tabloom_*_amd64.AppImage`, `Tabloom_*_amd64.deb`, `Tabloom-*-1.x86_64.rpm` |
 | **Android (ARM64)** | `Tabloom_*_android-arm64.apk` (API 35, 16 KB page-size aligned, signed v1/v2/v3) |
 | **Headless VPS CLI** | `tabloom-cli-linux-x86_64`, `tabloom-cli-macos-arm64`, `tabloom-cli-windows-x86_64.exe` |
@@ -142,7 +142,7 @@ tabloom-cli --version
 ## Upgrading from Advanced Tab Manager (v1)
 
 Legacy v1 (*Advanced Tab Manager*) releases have been retired and replaced by Tabloom v2, while settings migration remains built in:
-- Open **Settings → Import JSON** in Tabloom v2 and load your existing v1 `settings.json`.
+- Open **Settings → Migrate v1 JSON** in Tabloom v2 and load your existing v1 `settings.json`.
 - Legacy numeric theme indices (`0..5`) and language indices (`0..4`) map automatically to v2's `ThemeId` and `Language` values, and all 9 Chromium flags carry over cleanly.
 
 ---

@@ -81,14 +81,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;17</td><td>Opened <a href="https://github.com/VoxDroid/Tabloom/pull/25">#25</a> fix: v2.0.1 final 10-subagent adversarial hardening (100% coverage) in <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
+<tr><td>Dec&nbsp;17</td><td>Merged 17 pull requests in <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a>, latest <a href="https://github.com/VoxDroid/Tabloom/pull/26">#26</a> fix(ci): check root workspace Cargo.toml in verify-version</td></tr>
 <tr><td>Dec&nbsp;17</td><td>Pushed 346 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
 <tr><td>Dec&nbsp;17</td><td>Pushed 303 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
 <tr><td>Dec&nbsp;17</td><td>Pushed 47 commits to <a href="https://github.com/VoxDroid/Messenger-Extension">Messenger-Extension</a></td></tr>
-<tr><td>Dec&nbsp;17</td><td>Pushed 41 commits to <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
-<tr><td>Dec&nbsp;17</td><td>Merged 15 pull requests in <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a>, latest <a href="https://github.com/VoxDroid/Tabloom/pull/24">#24</a> fix(ci): fix run indentation in release-v2.yml APK signing step</td></tr>
+<tr><td>Dec&nbsp;17</td><td>Pushed 43 commits to <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
 <tr><td>Dec&nbsp;17</td><td>Opened 2 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/78">#78</a> docs(pages): sync v0.17.0 WASM playground bundle, stdlib presets, and p…</td></tr>
+<tr><td>Dec&nbsp;17</td><td>Merged 8 pull requests in <a href="https://github.com/VoxDroid/Galamay">Galamay</a>, latest <a href="https://github.com/VoxDroid/Galamay/pull/8">#8</a> Sign the Firefox extension after a release</td></tr>
 </table>
-<sub>Last 14 days: 859 commits, 39 pull requests merged, 10 releases. Updated Dec 17, 2026, 5:50 PM GMT+9.</sub>
+<sub>Last 14 days: 861 commits, 41 pull requests merged, 10 releases. Updated Dec 18, 2026, 4:17 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>

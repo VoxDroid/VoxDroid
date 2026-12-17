@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:51:30.302Z",
+  "generatedAt": "2026-12-17T19:17:42.137Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
@@ -10,8 +10,8 @@
     "forks": 96
   },
   "contributions": {
-    "total": 7417,
-    "lastYear": 3496,
+    "total": 7425,
+    "lastYear": 3504,
     "weeks": [
       73,
       106,
@@ -65,7 +65,7 @@
       110,
       319,
       776,
-      95
+      103
     ],
     "current": 638,
     "longest": 638
@@ -81,11 +81,11 @@
     },
     {
       "name": "Rust",
-      "share": 15.7
+      "share": 15.8
     },
     {
       "name": "Python",
-      "share": 11.2
+      "share": 11.1
     },
     {
       "name": "Jupyter Notebook",
@@ -112,8 +112,28 @@
     },
     {
       "date": "2026-12-17",
-      "text": "Pushed to Messenger-Extension",
-      "url": "https://github.com/VoxDroid/Messenger-Extension"
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Pushed to Galamay",
+      "url": "https://github.com/VoxDroid/Galamay"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Pushed to Galamay",
+      "url": "https://github.com/VoxDroid/Galamay"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Pushed to Tabloom",
+      "url": "https://github.com/VoxDroid/Tabloom"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Pushed to Galamay",
+      "url": "https://github.com/VoxDroid/Galamay"
     },
     {
       "date": "2026-12-17",
@@ -126,34 +146,14 @@
       "url": "https://github.com/VoxDroid/Messenger-Extension"
     },
     {
-      "date": "2026-12-16",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
+      "date": "2026-12-17",
+      "text": "Pushed to Tabloom",
+      "url": "https://github.com/VoxDroid/Tabloom"
     },
     {
       "date": "2026-12-17",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Released v0.3.0 of Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
+      "text": "Pushed to Messenger-Extension",
+      "url": "https://github.com/VoxDroid/Messenger-Extension"
     }
   ],
   "repos": {
@@ -2484,7 +2484,7 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2024-12-05T22:43:43Z",
-      "pushedAt": "2026-12-17T08:47:29Z",
+      "pushedAt": "2026-12-17T08:57:49Z",
       "defaultBranch": "main",
       "language": "Python",
       "languages": [
@@ -2496,27 +2496,27 @@
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 268384
+          "bytes": 299895
         },
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "bytes": 52903
+          "bytes": 62296
         },
         {
           "name": "Svelte",
           "color": "#ff3e00",
-          "bytes": 37398
+          "bytes": 40117
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 16872
+          "bytes": 18155
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 357
+          "bytes": 422
         }
       ],
       "topics": [
@@ -2543,8 +2543,8 @@
         {
           "tag": "v2.0.1",
           "name": "Tabloom v2.0.1",
-          "date": null,
-          "url": "https://github.com/VoxDroid/Tabloom/releases/tag/untagged-7ad873c1537270c91cef"
+          "date": "2026-12-17T09:04:12Z",
+          "url": "https://github.com/VoxDroid/Tabloom/releases/tag/v2.0.1"
         },
         {
           "tag": "v2.0.0",
@@ -2566,6 +2566,18 @@
         }
       ],
       "commits": [
+        {
+          "sha": "2bd9020",
+          "message": "fix(ci): check root workspace Cargo.toml in verify-version (#26)",
+          "date": "2026-12-17T08:57:44Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/2bd9020a833709f630c0965633c6310c71eda1e5"
+        },
+        {
+          "sha": "544ce6c",
+          "message": "fix: v2.0.1 final 10-subagent adversarial hardening (100% coverage) (…",
+          "date": "2026-12-17T08:52:01Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/544ce6cc9d5635a5726939fea824234e42e53e3b"
+        },
         {
           "sha": "be3ddb3",
           "message": "fix(ci): dedent run step in release-v2.yml APK signing job (#24)",
@@ -2601,18 +2613,6 @@
           "message": "fix(engine,android): prevent H2 rapid-reset storms, slice retry budge…",
           "date": "2026-12-15T10:56:57Z",
           "url": "https://github.com/VoxDroid/Tabloom/commit/7dbaca4bd4dc446a0c22370bd20fc8eaa099055b"
-        },
-        {
-          "sha": "501ca84",
-          "message": "fix(android,engine): bound body drain & tune mobile concurrency to pr…",
-          "date": "2026-12-15T10:36:55Z",
-          "url": "https://github.com/VoxDroid/Tabloom/commit/501ca8435883e0220baa8c82c326a4d08b691db6"
-        },
-        {
-          "sha": "26329c0",
-          "message": "perf(engine,android): eliminate false cycle-deadline errors & boost 5…",
-          "date": "2026-12-15T09:42:35Z",
-          "url": "https://github.com/VoxDroid/Tabloom/commit/26329c03f70427d71cc72daf215708c51a62b6a0"
         }
       ],
       "readmePath": "VoxDroid/Tabloom/README.md",
@@ -3054,7 +3054,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-16T22:21:08Z",
+      "pushedAt": "2026-12-17T08:51:35Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3104,6 +3104,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "734bc99",
+          "message": "Update README with recent activity",
+          "date": "2026-12-17T08:51:33Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/734bc9932b761f9a7d2bea04926dee1f0218a81c"
+        },
+        {
           "sha": "16a52ce",
           "message": "Update README with recent activity",
           "date": "2026-12-16T22:21:07Z",
@@ -3144,12 +3150,6 @@
           "message": "Update README with recent activity",
           "date": "2026-12-15T17:15:52Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/10b141bb5ef05ded48800db399909e75cb8aa710"
-        },
-        {
-          "sha": "c6e3eb5",
-          "message": "Merge pull request #10 from VoxDroid/fix-snapshot-graphql-502",
-          "date": "2026-12-15T17:14:56Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/c6e3eb5e280970e95875d50dca0d8d02129654b2"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",
