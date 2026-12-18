@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://voxdroid.github.io/izel/"><img src="https://img.shields.io/badge/website-voxdroid.github.io%2Fizel-1B68CE?style=flat-square" alt="Website" /></a>
   <a href="https://voxdroid.github.io/izel/playground/"><img src="https://img.shields.io/badge/playground-WASM%20Live-0F1B2E?style=flat-square" alt="WASM Playground" /></a>
-  <a href="https://github.com/VoxDroid/izel/releases/tag/v0.25.0"><img src="https://img.shields.io/badge/release-v0.25.0-1B68CE?style=flat-square" alt="Release v0.25.0" /></a>
+  <a href="https://github.com/VoxDroid/izel/releases/tag/v0.29.0"><img src="https://img.shields.io/badge/release-v0.29.0-1B68CE?style=flat-square" alt="Release v0.29.0" /></a>
   <a href="https://github.com/VoxDroid/izel/actions"><img src="https://img.shields.io/badge/coverage-98%25%2B%20LCOV-0F1B2E?style=flat-square" alt="98%+ LCOV Coverage (95% CI Floor)" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-475569?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -187,7 +187,7 @@ forge main() -> int {
 
 ---
 
-## Stage-3 Fixed-Point Self-Hosting (`v0.25.0`)
+## Stage-3 Fixed-Point Self-Hosting (`v0.29.0`)
 
 Izel's pure-Izel compiler ([`compiler/izelc.iz`](compiler/izelc.iz), 3,116 lines) compiles itself to native LLVM IR and links standalone executables via `native_link_ll`, achieving **bit-for-bit fixed-point convergence** across Stages 3, 4, and 5 (`stage3.ll == stage4.ll == stage5.ll`):
 
@@ -211,32 +211,43 @@ bash tools/bootstrap/stage3_suite.sh
 
 ---
 
-## Live Benchmarks (v0.11.0)
-
-Measured back-to-back on `Intel(R) Xeon(R) 6985P-C` (2 vCPUs, Linux x86_64) via [`benchmarks/run_benchmarks.py`](benchmarks/run_benchmarks.py) (raw data in [`benchmarks/results.json`](benchmarks/results.json), full breakdown in [`benchmarks/RESULTS.md`](benchmarks/RESULTS.md)) — **10/14 #1 Fastest Overall across 9 Languages** (**14/14 clean sweep vs Rust & Nim**, **13/14 vs Zig, D & Go**, **12/14 vs C & C++20**):
+## Live Benchmarks (v0.29.0)
 
 <p align="center">
-  <img src="docs/assets/benchmark_chart.png" alt="Izel 9-Language 14-Domain Live Benchmark Chart" width="960">
+  <img src="docs/assets/benchmark_chart.png" alt="Izel v0.29.0 6-Language 14-Domain Live Benchmark Chart" width="960">
 </p>
 
-| Domain / Benchmark | Izel (`-O3`) | C (`clang 14`) | C++20 (`g++ 12`) | Rust (`1.100`) | Zig (`0.13`) | D (`ldc2 1.30`) | Go (`1.19`) | Nim (`1.6`) | Python 3.11 | Rank |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| **01 · Recursion (fib32)** | **0.66 ms** | 5.57 ms | 3.50 ms | 6.15 ms | 5.85 ms | 6.41 ms | 9.15 ms | 6.30 ms | 195.2 ms | **#1 · 5.30× vs C++20** |
-| **02 · Int Loop (5M)** | **4.23 ms** | 4.29 ms | 4.57 ms | 4.57 ms | 5.28 ms | 5.68 ms | 6.39 ms | 10.49 ms | 305.0 ms | **#1 across all 9** |
-| **03 · Bitwise PRNG (10M)** | **16.26 ms** | 16.54 ms | 16.01 ms | 16.29 ms | 15.38 ms | 16.47 ms | 19.11 ms | 17.08 ms | 3045.3 ms | **#3** (Zig 15.38 ms) |
-| **04 · Prime Sieve (1M)** | **1.89 ms** | 1.78 ms | 2.29 ms | 2.19 ms | 1.91 ms | 3.67 ms | 3.18 ms | 4.32 ms | 29.33 ms | **#2** (C 1.78 ms) |
-| **05 · FP64 Sqrt (10M)** | **15.30 ms** | 15.55 ms | 15.81 ms | 15.75 ms | 15.49 ms | 18.23 ms | 16.27 ms | 20.99 ms | 523.4 ms | **#1 across all 9** |
-| **06 · Zone Arena (1M)** | **0.38 ms** | 13.56 ms | 34.01 ms | 32.26 ms | 28.89 ms | 28.10 ms | 27.96 ms | 20.01 ms | 270.9 ms | **#1 · 35.68× vs C** |
-| **07 · SIMD f64x4 Dot (4M)** | **32.93 ms** | 32.82 ms | 28.27 ms | 34.42 ms | 42.57 ms | 35.92 ms | 30.67 ms | 54.77 ms | 684.6 ms | **#4** (C++20 28.27 ms) |
-| **08 · Self-Host Lexer (1MB)** | **2.24 ms** | 13.24 ms | 15.69 ms | 13.86 ms | 12.56 ms | 12.70 ms | 18.62 ms | 15.42 ms | 178.4 ms | **#1 · 5.61× vs Zig** |
-| **09 · Collatz (100k)** | **11.85 ms** | 17.51 ms | 14.75 ms | 15.69 ms | 15.89 ms | 19.77 ms | 30.04 ms | 31.75 ms | 725.3 ms | **#1 · 1.24× vs C++20** |
-| **10 · Stage-3 Compiler → IR** | **1.53 ms** | 23.62 ms | 43.91 ms | 29.58 ms | 4031.2 ms | 35.30 ms | 3962.6 ms | 208.7 ms | 18.00 ms | **#1 · 11.76× vs Python** |
-| **11 · 3-Way Rec (trib26)** | **0.46 ms** | 4.92 ms | 2.88 ms | 6.36 ms | 5.17 ms | 5.87 ms | 6.98 ms | 6.16 ms | 163.4 ms | **#1 · 6.26× vs C++20** |
-| **12 · Zone Binary Tree (2.6M)** | **15.51 ms** | 64.45 ms | 58.51 ms | 50.57 ms | 66.30 ms | 67.20 ms | 101.0 ms | 65.71 ms | 697.4 ms | **#1 · 3.26× vs Rust** |
-| **13 · SIMD Matmul (256×256)** | **4.05 ms** | 8.10 ms | 8.77 ms | 8.27 ms | 8.04 ms | 8.63 ms | 10.45 ms | 35.25 ms | 495.9 ms | **#1 · 1.99× vs Zig** |
-| **14 · SIMD FIR Conv1D (2M)** | **9.99 ms** | 10.14 ms | 12.77 ms | 10.84 ms | 14.56 ms | 9.57 ms | 34.91 ms | 11.18 ms | 412.5 ms | **#2** (D 9.57 ms) |
+Measured back-to-back on `Intel(R) Xeon(R) 6985P-C` (2 vCPUs, Linux x86_64, AVX-512F + FMA) via `python3 benchmarks/run_benchmarks.py`.
+Raw telemetry: [`benchmarks/results.json`](benchmarks/results.json).
 
-**100-App Suite (compile + JIT)**: **1.382 s** (100/100 passing · **13.82 ms/app** · **72.36 apps/sec**).
+**Result: 12 / 14 #1 Fastest Overall** across 5 compiled systems languages (**Izel `0.29.0 -O3`, C `clang 17 -O3`, C++20 `g++ 12 -O3`, Rust `1.100 -O3`, Go `1.19`**) + **Python 3.11**:
+- **14 / 14 clean sweep** over **Rust (`1.100 -O3`)**
+- **14 / 14 unbeaten** vs **C++20 (`g++ 12 -O3`)** (13 wins, 1 exact tie on `fp_sqrt_10m` at `16.37 ms`)
+- **14 / 14 clean sweep** over **Python 3.11** (up to **261×** faster on `fib32`, **241×** on `tribonacci_26`, **183×** on `xorshift_10m`, **145×** on `zone_arena_1m`)
+- **13 / 14** over **C (`clang 17 -O3`)** (trailing only by `0.03 ms` on `fp_sqrt_10m`: `16.37 ms` vs `16.34 ms`)
+- **13 / 14** over **Go (`1.19`)**
+- **v0.29.0 AVX-512 / FMA SIMD Upgrade**: `conv1d_2m_simd` improved from `9.99 ms` → **`7.56 ms`** (`1.46×` faster than C, `1.57×` faster than Rust, `1.80×` faster than C++20), and `matmul_256_simd` runs in **`4.51 ms`** (`1.82×` faster than C, `1.94×` faster than Rust).
+
+| Domain / Benchmark | Izel (`0.29.0 -O3`) | C (`clang 17`) | C++20 (`g++ 12`) | Rust (`1.100`) | Go (`1.19`) | Python 3.11 | Rank |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| **01 · Recursion (fib32)** | **0.77 ms** | 6.51 ms | 3.55 ms | 6.61 ms | 9.18 ms | 201.56 ms | **#1 · 4.61× vs C++20** |
+| **02 · Int Loop (5M)** | **4.26 ms** | 4.49 ms | 4.54 ms | 4.71 ms | 6.31 ms | 321.12 ms | **#1 across all 6** |
+| **03 · Bitwise PRNG (10M)** | **16.46 ms** | 16.83 ms | 16.67 ms | 16.68 ms | 19.74 ms | 3021.51 ms | **#1 across all 6** |
+| **04 · Prime Sieve (1M)** | **2.00 ms** | 2.05 ms | 2.57 ms | 2.52 ms | 2.98 ms | 31.59 ms | **#1 across all 6** |
+| **05 · FP64 Sqrt (10M)** | **16.37 ms** | 16.34 ms | 16.37 ms | 16.44 ms | 17.11 ms | 536.01 ms | **#2** (C 16.34 ms) |
+| **06 · Zone Arena (1M)** | **1.91 ms** | 13.23 ms | 34.55 ms | 33.65 ms | 29.14 ms | 277.07 ms | **#1 · 6.93× vs C** |
+| **07 · SIMD f64x8 FMA Dot (4M)** | **37.84 ms** | 43.77 ms | 51.23 ms | 46.77 ms | 31.68 ms | 744.13 ms | **#2** (Go 31.68 ms) |
+| **08 · Self-Host Lexer (1MB)** | **3.07 ms** | 11.97 ms | 15.85 ms | 11.77 ms | 18.22 ms | 172.41 ms | **#1 · 3.83× vs Rust** |
+| **09 · Collatz (100k)** | **12.48 ms** | 15.92 ms | 15.27 ms | 16.57 ms | 31.31 ms | 740.05 ms | **#1 · 1.22× vs C++20** |
+| **10 · Stage-3 Compiler → IR** | **1.98 ms** | 23.19 ms | 46.55 ms | 42.55 ms | 4376.12 ms | 21.41 ms | **#1 · 10.81× vs Python** |
+| **11 · 3-Way Rec (trib26)** | **0.70 ms** | 5.33 ms | 2.96 ms | 6.64 ms | 7.00 ms | 169.13 ms | **#1 · 4.23× vs C++20** |
+| **12 · Zone Binary Tree (2.6M)** | **16.41 ms** | 64.02 ms | 59.54 ms | 52.39 ms | 85.82 ms | 830.75 ms | **#1 · 3.19× vs Rust** |
+| **13 · SIMD Matmul (256×256)** | **4.51 ms** | 8.19 ms | 9.14 ms | 8.76 ms | 10.57 ms | 529.95 ms | **#1 · 1.82× vs C** |
+| **14 · SIMD FIR Conv1D (2M)** | **7.56 ms** | 11.04 ms | 13.59 ms | 11.87 ms | 15.21 ms | 411.63 ms | **#1 · 1.46× vs C** |
+
+**100-App Suite (compile + JIT)**: **1.758 s** (100/100 passing · **17.58 ms/app** · **56.89 apps/sec**).
+
+> **Methodology & Fairness Disclosures**: All native binaries were compiled at `-O3` (`-C opt-level=3` for Rust) on the same host in the same run; each benchmark reports median wall-clock time across adaptive run counts (`7` for fast native runs, `3–5` for slower native runs such as `zone_tree_2m` / `stage3_selfhost_compile`, and `1–5` for Python — exact per-run counts live in `benchmarks/results.json`). Stdout checksum verification runs across all languages on the 13 compute benchmarks (`stage3_selfhost_compile` verifies compilation exit status and emitted IR rather than stdout checksums). Two architectural differences are explicitly noted: (1) Izel `-O3` propagates host `target-cpu` (`AVX-512F + FMA` on this Xeon host) automatically, whereas C (`clang 17 -O3`), C++20 (`g++ 12 -O3`), and Rust (`1.100 -O3`) use portable baseline `-O3` without `-march=native` / `-C target-cpu=native`; (2) `zone_arena_1m` and `zone_tree_2m` benchmark Izel's built-in O(1) scoped zone arena against standard heap allocation in the challenger implementations. Optional challengers (`nim`, `zig`, `ldc2`) were not installed on this runner and are automatically skipped by `benchmarks/family_challengers.py`.
 
 ## Documentation, Editor Support & Assets
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:45:22.606Z",
+  "generatedAt": "2026-12-18T19:15:26.982Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
@@ -10,8 +10,8 @@
     "forks": 96
   },
   "contributions": {
-    "total": 7583,
-    "lastYear": 3658,
+    "total": 7677,
+    "lastYear": 3752,
     "weeks": [
       79,
       112,
@@ -65,7 +65,7 @@
       108,
       309,
       900,
-      123
+      217
     ],
     "current": 639,
     "longest": 639
@@ -73,15 +73,15 @@
   "languages": [
     {
       "name": "PHP",
-      "share": 33.2
+      "share": 32.9
+    },
+    {
+      "name": "Rust",
+      "share": 17.7
     },
     {
       "name": "TypeScript",
       "share": 17
-    },
-    {
-      "name": "Rust",
-      "share": 16.9
     },
     {
       "name": "Python",
@@ -96,44 +96,19 @@
       "share": 2.8
     },
     {
-      "name": "JavaScript",
-      "share": 2.1
-    },
-    {
       "name": "Kotlin",
       "share": 2
+    },
+    {
+      "name": "JavaScript",
+      "share": 1.8
     }
   ],
   "activity": [
     {
-      "date": "2026-12-18",
-      "text": "Released v0.25.0 of izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Pushed to Tabloom",
-      "url": "https://github.com/VoxDroid/Tabloom"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Released v0.24.0 of izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
       "date": "2026-12-17",
       "text": "Pushed to Messenger-Extension",
       "url": "https://github.com/VoxDroid/Messenger-Extension"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Released v0.23.0 of izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Released v0.22.0 of izel",
-      "url": "https://github.com/VoxDroid/izel"
     },
     {
       "date": "2026-12-17",
@@ -142,18 +117,43 @@
     },
     {
       "date": "2026-12-18",
-      "text": "Released v0.21.0 of izel",
+      "text": "Pushed to Messenger-Extension",
+      "url": "https://github.com/VoxDroid/Messenger-Extension"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Pushed to Messenger-Extension",
+      "url": "https://github.com/VoxDroid/Messenger-Extension"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Released v0.29.1 of izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Released v0.29.0 of izel",
       "url": "https://github.com/VoxDroid/izel"
     },
     {
       "date": "2026-12-17",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
     },
     {
       "date": "2026-12-17",
-      "text": "Released v0.19.0 of izel",
-      "url": "https://github.com/VoxDroid/izel"
+      "text": "Pushed to Messenger-Extension",
+      "url": "https://github.com/VoxDroid/Messenger-Extension"
     }
   ],
   "repos": {
@@ -1187,9 +1187,9 @@
       "homepage": "https://sourceforge.net/projects/image-binder/",
       "stars": 7,
       "forks": 0,
-      "archived": false,
+      "archived": true,
       "createdAt": "2024-01-06T06:11:04Z",
-      "pushedAt": "2025-08-27T03:14:34Z",
+      "pushedAt": "2026-12-18T10:29:47Z",
       "defaultBranch": "master",
       "language": "C#",
       "languages": [
@@ -1231,6 +1231,18 @@
       ],
       "commits": [
         {
+          "sha": "d557ce3",
+          "message": "Merge pull request #5 from VoxDroid/docs/final-archival-polish",
+          "date": "2026-12-18T10:29:45Z",
+          "url": "https://github.com/VoxDroid/Image-Binder/commit/d557ce35a96b2f7ad1ef48722b51c4911a58fce0"
+        },
+        {
+          "sha": "f2db8b0",
+          "message": "docs: final archival polish and fix broken links before archiving",
+          "date": "2026-12-18T10:29:40Z",
+          "url": "https://github.com/VoxDroid/Image-Binder/commit/f2db8b083683c12ab138e8fbf28123ac33416126"
+        },
+        {
           "sha": "a80cb5c",
           "message": "Merge pull request #4 from VoxDroid/dependabot/nuget/Magick.NET-Q16-x…",
           "date": "2025-08-27T03:14:26Z",
@@ -1265,18 +1277,6 @@
           "message": "Bump Magick.NET-Q16-x64 from 13.5.0 to 14.7.0",
           "date": "2025-07-24T00:51:10Z",
           "url": "https://github.com/VoxDroid/Image-Binder/commit/acf67d20b4f85800fd18786d8fc9e21e07849f9c"
-        },
-        {
-          "sha": "2f08614",
-          "message": "docs: create issue templates and pull request template",
-          "date": "2025-04-25T04:20:44Z",
-          "url": "https://github.com/VoxDroid/Image-Binder/commit/2f08614f37bd82ab6810da64a570f52df9d959a0"
-        },
-        {
-          "sha": "7016aec",
-          "message": "docs: create documentation files",
-          "date": "2025-04-25T03:43:58Z",
-          "url": "https://github.com/VoxDroid/Image-Binder/commit/7016aec056150491e62d097480947cd095ecf715"
         }
       ],
       "readmePath": "VoxDroid/Image-Binder/README.md",
@@ -1293,34 +1293,34 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-18T08:43:22Z",
+      "pushedAt": "2026-12-18T14:10:46Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 2498397
+          "bytes": 2891161
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "bytes": 144291
+          "bytes": 144974
         },
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 49127
+          "bytes": 50596
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 26434
+          "bytes": 31153
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 2956
+          "bytes": 3584
         },
         {
           "name": "CSS",
@@ -1352,84 +1352,84 @@
       ],
       "releases": [
         {
-          "tag": "v0.25.0",
-          "name": "Izel v0.25.0 — Systems & Networking Runtime",
-          "date": "2026-12-18T08:41:29Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.25.0"
+          "tag": "v0.29.1",
+          "name": "Izel v0.29.1 — Borrow Checker Fix & Coverage Expansion",
+          "date": "2026-12-18T14:10:47Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.29.1"
         },
         {
-          "tag": "v0.24.0",
-          "name": "v0.24.0 — OS/Systems Stdlib, Native @test Runner, Differential Optimizer Suite & Stage-3 56/56",
-          "date": "2026-12-18T06:32:17Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.24.0"
+          "tag": "v0.29.0",
+          "name": "Izel v0.29.0 — Ultra-Polishing, v8f64 SIMD FMA & 10/10 Audit Pass",
+          "date": "2026-12-18T13:36:23Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.29.0"
         },
         {
-          "tag": "v0.23.0",
-          "name": "v0.23.0 — std/regex & std/crypto, MIR JumpThreadPass, Stage-3 52/52, LSP typeDefinition/implementation & WASM 21/21",
-          "date": "2026-12-18T04:51:23Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.23.0"
+          "tag": "v0.28.0",
+          "name": "v0.28.0 — Language Freeze, Spec Conformance Suite & Pre-1.0 Hardening",
+          "date": "2026-12-18T11:32:52Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.28.0"
         },
         {
-          "tag": "v0.22.0",
-          "name": "Izel v0.22.0",
-          "date": "2026-12-18T03:15:38Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.22.0"
+          "tag": "v0.27.0",
+          "name": "Izel v0.27.0 — Package Manager Security, Incremental Builds & Benchmarking",
+          "date": "2026-12-18T10:54:37Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.27.0"
         },
         {
-          "tag": "v0.21.0",
-          "name": "Izel v0.21.0",
-          "date": "2026-12-18T01:15:29Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.21.0"
+          "tag": "v0.26.0",
+          "name": "Izel v0.26.0 — Debugger Integration, Structured Diagnostics & Formatter/Linter Polish",
+          "date": "2026-12-18T10:04:02Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.26.0"
         }
       ],
       "commits": [
         {
-          "sha": "f65d9da",
-          "message": "Merge pull request #94 from VoxDroid/feat/v0.25.0-milestone",
-          "date": "2026-12-18T08:41:24Z",
-          "url": "https://github.com/VoxDroid/izel/commit/f65d9da1ef90d0e6313d5155985f0925c2020f70"
+          "sha": "08c8813",
+          "message": "Merge pull request #107 from VoxDroid/feat/v0.29.1-coverage-100",
+          "date": "2026-12-18T14:10:42Z",
+          "url": "https://github.com/VoxDroid/izel/commit/08c881379bb7b4ae26a619f793f72881f1b20344"
         },
         {
-          "sha": "c27fe3d",
-          "message": "fix(v0.25.0): harden fs_remove_dir_all, panic-free thread spawn, and …",
-          "date": "2026-12-18T07:04:12Z",
-          "url": "https://github.com/VoxDroid/izel/commit/c27fe3d6278df041b9dc1dcfca70a4173ffacb7c"
+          "sha": "e0d43e1",
+          "message": "chore(release): bump to 0.29.1 and expand line coverage across core c…",
+          "date": "2026-12-18T14:06:02Z",
+          "url": "https://github.com/VoxDroid/izel/commit/e0d43e19aba1adcf4d47680b03d1290d9fd52a0b"
         },
         {
-          "sha": "8c40336",
-          "message": "release(v0.25.0): bump version, rebuild WASM playground (26/26), and …",
-          "date": "2026-12-18T06:57:35Z",
-          "url": "https://github.com/VoxDroid/izel/commit/8c40336cc38c30c373cbeedc791f50d639ba8c91"
+          "sha": "13d1c98",
+          "message": "Merge pull request #106 from VoxDroid/fix/izel-borrow-empty-phi",
+          "date": "2026-12-18T13:47:07Z",
+          "url": "https://github.com/VoxDroid/izel/commit/13d1c984f8512ef1ce7e389031d653770b7177cc"
         },
         {
-          "sha": "3144800",
-          "message": "feat(lsp): add std/fs, std/net, std/sync, and std/thread signatures a…",
-          "date": "2026-12-18T06:51:39Z",
-          "url": "https://github.com/VoxDroid/izel/commit/31448002c85c6c78f7481c88353ffbf4812f90d1"
+          "sha": "3582614",
+          "message": "fix(borrow): ignore empty Phi incoming lists during initialization",
+          "date": "2026-12-18T13:43:22Z",
+          "url": "https://github.com/VoxDroid/izel/commit/35826143583304d44373084c1bffcc67b29cce31"
         },
         {
-          "sha": "4004221",
-          "message": "feat(bootstrap): add Stage-3 net/fs/sync/thread builtins and 60/60 se…",
-          "date": "2026-12-18T06:50:02Z",
-          "url": "https://github.com/VoxDroid/izel/commit/4004221ab6a8f3a20d1169b03a80e8b5d6bd2831"
+          "sha": "0fc0fc4",
+          "message": "Merge pull request #104 from VoxDroid/feat/v0.29.0-milestone",
+          "date": "2026-12-18T13:36:19Z",
+          "url": "https://github.com/VoxDroid/izel/commit/0fc0fc43079d2e93de5ec30a680806735427bddd"
         },
         {
-          "sha": "f34873a",
-          "message": "feat(std,codegen): add OS-backed std/net, std/sync, std/thread and st…",
-          "date": "2026-12-18T06:47:08Z",
-          "url": "https://github.com/VoxDroid/izel/commit/f34873ae9361c361d072c0fc10718a9524871d60"
+          "sha": "8cfaab8",
+          "message": "docs(roadmap): mark v0.29.0 10-agent audit 10/10 PASS",
+          "date": "2026-12-18T13:30:55Z",
+          "url": "https://github.com/VoxDroid/izel/commit/8cfaab8cd90ef444250e98b4db4835a2d1f67e93"
         },
         {
-          "sha": "3ec794d",
-          "message": "Merge pull request #92 from VoxDroid/feat/v0.24.0-milestone",
-          "date": "2026-12-18T06:32:13Z",
-          "url": "https://github.com/VoxDroid/izel/commit/3ec794dcee62401208006c9aa8482bded428a4ba"
+          "sha": "af60d54",
+          "message": "docs(benchmarks/readme): sync methodology disclosures and exact adapt…",
+          "date": "2026-12-18T13:30:55Z",
+          "url": "https://github.com/VoxDroid/izel/commit/af60d548fa7416086ab8480443bcedbae783a257"
         },
         {
-          "sha": "e40e54c",
-          "message": "fix(audit): resolve all Phase A adversarial audit blockers across cod…",
-          "date": "2026-12-18T05:47:54Z",
-          "url": "https://github.com/VoxDroid/izel/commit/e40e54cb9cbb1f86c4572f2e7aca813a81836a35"
+          "sha": "e3561d2",
+          "message": "fix(typeck/mir): flip struct-literal unify order and harden GVN barriers",
+          "date": "2026-12-18T13:30:55Z",
+          "url": "https://github.com/VoxDroid/izel/commit/e3561d284fcaf16b0b14d3e209ad9c27be4dc471"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -3054,7 +3054,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-17T19:17:47Z",
+      "pushedAt": "2026-12-18T08:45:27Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3104,6 +3104,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "6ca082a",
+          "message": "Update README with recent activity",
+          "date": "2026-12-18T08:45:26Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/6ca082a1e559b476a035c647da873a9a2ff090ab"
+        },
+        {
           "sha": "b63b934",
           "message": "Update README with recent activity",
           "date": "2026-12-17T19:17:45Z",
@@ -3144,12 +3150,6 @@
           "message": "Follow the Advanced-Tab-Manager rename to Tabloom",
           "date": "2026-12-15T17:20:15Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/cde315c76ec770aa48eaf0c11efd4a1947ed9db2"
-        },
-        {
-          "sha": "d7dd5f5",
-          "message": "Format snapshot.mjs with Prettier",
-          "date": "2026-12-15T17:17:51Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/d7dd5f515efe91176e00a316cdceecf6e055e2c3"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",
@@ -3395,19 +3395,19 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2025-03-20T13:17:15Z",
-      "pushedAt": "2026-12-18T08:43:17Z",
+      "pushedAt": "2026-12-18T09:14:02Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 259428
+          "bytes": 259541
         },
         {
           "name": "Svelte",
           "color": "#ff3e00",
-          "bytes": 84829
+          "bytes": 85648
         },
         {
           "name": "TypeScript",
@@ -3422,12 +3422,12 @@
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 5688
+          "bytes": 6522
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 340
+          "bytes": 491
         }
       ],
       "topics": [
@@ -3454,6 +3454,12 @@
       ],
       "releases": [
         {
+          "tag": "v3.0.0",
+          "name": "Zylthra v3.0.0",
+          "date": "2026-12-18T10:00:46Z",
+          "url": "https://github.com/VoxDroid/Zylthra/releases/tag/v3.0.0"
+        },
+        {
           "tag": "v2.1.0",
           "name": "Zylthra v2.1.0",
           "date": "2025-04-08T16:08:59Z",
@@ -3467,6 +3473,18 @@
         }
       ],
       "commits": [
+        {
+          "sha": "1b91fd0",
+          "message": "chore: upgrade stack to latest versions, fix monospace alignment, ref…",
+          "date": "2026-12-18T09:13:23Z",
+          "url": "https://github.com/VoxDroid/Zylthra/commit/1b91fd0be1670bb87b45cafe6c976b6fd80c218b"
+        },
+        {
+          "sha": "9440da4",
+          "message": "style: self-host JetBrainsMono Nerd Font across desktop studio UI",
+          "date": "2026-12-18T08:47:06Z",
+          "url": "https://github.com/VoxDroid/Zylthra/commit/9440da405df3a94d5cf4a4dd974125cef090bff3"
+        },
         {
           "sha": "fa01a49",
           "message": "ci: migrate retired macos-14 runner to macos-latest",
@@ -3502,18 +3520,6 @@
           "message": "Update FUNDING.yml",
           "date": "2025-04-18T12:09:53Z",
           "url": "https://github.com/VoxDroid/Zylthra/commit/d7d91de8a4e14418b54bf7f7c8fbe28c613dba7f"
-        },
-        {
-          "sha": "2e858dd",
-          "message": "chore: update issue templates in .github folder",
-          "date": "2025-04-17T11:18:43Z",
-          "url": "https://github.com/VoxDroid/Zylthra/commit/2e858dd1c5115dea90815420ba415e4ec3d9106e"
-        },
-        {
-          "sha": "fcd2ee9",
-          "message": "Update README.md",
-          "date": "2025-04-17T11:00:19Z",
-          "url": "https://github.com/VoxDroid/Zylthra/commit/fcd2ee9e37fcb8cb267508680d3aae7359833f4a"
         }
       ],
       "readmePath": "VoxDroid/Zylthra/README.md",

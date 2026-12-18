@@ -13,6 +13,7 @@
   <a href="https://github.com/VoxDroid/Zylthra/actions/workflows/ci.yml"><img src="https://github.com/VoxDroid/Zylthra/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License" /></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-3.0.0-teal.svg" alt="Version 3.0.0" /></a>
+  <a href="https://voxdroid.github.io/Zylthra/"><img src="https://img.shields.io/badge/demo-GitHub%20Pages-2563eb.svg" alt="Live Demo" /></a>
 </p>
 
 ---
@@ -28,7 +29,7 @@ Earlier v2 releases relied on Python/PyQt6 and the `data.mostly.ai` / `datallm` 
 - **Optional Hybrid LLM Enrichment**: Auto-detects local **Ollama** and **LM Studio** endpoints or connects to BYOK **OpenAI-compatible**, **Anthropic**, and **Gemini** APIs with structured JSON output, pre-flight token/cost estimation, and strict `NetworkPolicyGuard` (`AirGapped` by default, `LocalOnly`, or `CloudEnabled` with HTTPS + SSRF protection).
 - **Zero-Secret Disk Posture**: API keys are stored exclusively in the OS keyring or environment variables — never written to SQLite, schemas, checkpoints, or logs.
 - **Safe Multi-Format Exports**: Atomic writes with sanitized filenames and OWASP CSV formula-injection neutralization across CSV, JSONL, JSON, SQL `INSERT`, and SQLite `.db`.
-- **Utilitarian Studio UI & Theming**: Three bespoke WCAG-AA themes (`Graphite` dark, `Paper` light, `Nordic` slate), tabular monospace data grid with built-in single-pass quality profiler, and headless Blender-authored 2D smooth-outline iconography.
+- **Utilitarian Studio UI & Typography**: Three bespoke WCAG-AA themes (`Graphite` dark, `Paper` light, `Nordic` slate), self-hosted **JetBrainsMono Nerd Font** typography across the entire studio and web demo, tabular monospace data grid with built-in single-pass quality profiler, and headless Blender-authored 2D smooth-outline iconography.
 - **Clean MIT Licensing**: Zero GPLv3 dependencies.
 
 ## Screenshots
@@ -57,9 +58,13 @@ cargo run -p zylthra-cli -- templates
 # Validate a YAML or JSON schema
 cargo run -p zylthra-cli -- validate examples/schemas/saas_support_tickets.yaml
 
-# Generate 1,000 deterministic rows to CSV
+# Generate 1,000 deterministic rows to CSV with a JSON quality report
 cargo run -p zylthra-cli -- generate examples/schemas/saas_support_tickets.yaml \
-  --rows 1000 --seed 42 --format csv --output ./tickets.csv
+  --rows 1000 --seed 42 --format csv --output ./tickets.csv --quality-report ./quality.json
+
+# Quiet headless mode with strict extension inference (csv, jsonl, json, sql, sqlite)
+cargo run -p zylthra-cli -- generate examples/schemas/saas_support_tickets.yaml \
+  --rows 500 --seed 7 --output ./tickets.jsonl --quiet
 ```
 
 ## Generator Types
@@ -80,7 +85,8 @@ Zylthra/
 │   ├── zylthra-core/     # Pure Rust synthesis engine, DAG pipeline, security, storage, exporters
 │   └── zylthra-cli/      # Standalone headless CLI
 ├── src-tauri/            # Tauri v2 desktop shell, 18 IPC commands, CSP & capabilities
-├── src/                  # Svelte 5 + TypeScript studio UI, tokens.css themes, Blender 2D icons
+├── public/fonts/         # Self-hosted JetBrainsMono Nerd Font WOFF2 weights (400–700)
+├── src/                  # Svelte 5 + TypeScript 7 + Vite 8 studio UI, tokens.css themes, Blender 2D icons
 ├── assets/
 │   ├── blender/          # Headless Blender 2D smooth-outline icon generator script & sheet
 │   ├── icons/            # Multi-size PNG, ICO, ICNS app icons

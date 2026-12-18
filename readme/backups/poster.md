@@ -65,14 +65,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;18</td><td>Merged 33 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/96">#96</a> fix(gh-pages): restore landing index.html and sync v0.25.0 playground/</td></tr>
-<tr><td>Dec&nbsp;18</td><td>Opened <a href="https://github.com/VoxDroid/Zylthra/pull/14">#14</a> style: use self-hosted JetBrainsMono Nerd Font everywhere in <a href="https://github.com/VoxDroid/Zylthra">Zylthra</a></td></tr>
-<tr><td>Dec&nbsp;18</td><td>Released 15 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.25.0">v0.25.0</a></td></tr>
-<tr><td>Dec&nbsp;18</td><td>Pushed 406 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;18</td><td>Pushed 54 commits to <a href="https://github.com/VoxDroid/Messenger-Extension">Messenger-Extension</a></td></tr>
-<tr><td>Dec&nbsp;18</td><td>Pushed 6 commits to <a href="https://github.com/VoxDroid/Zylthra">Zylthra</a></td></tr>
-<tr><td>Dec&nbsp;18</td><td>Merged <a href="https://github.com/VoxDroid/Zylthra/pull/1">#1</a> Zylthra v3.0.0: Offline-First Tauri v2 + Rust + Svelte 5 Rebuild in <a href="https://github.com/VoxDroid/Zylthra">Zylthra</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Pushed 12 commits to <a href="https://github.com/VoxDroid/Event-Management-System">Event-Management-System</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Merged 4 pull requests in <a href="https://github.com/VoxDroid/Event-Management-System">Event-Management-System</a>, latest <a href="https://github.com/VoxDroid/Event-Management-System/pull/6">#6</a> v2.2.1: Final Security, Multi-DB Portability, WCAG Accessibility &amp; Test…</td></tr>
+<tr><td>Dec&nbsp;18</td><td>Released 11 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.29.1">v0.29.1</a></td></tr>
+<tr><td>Dec&nbsp;18</td><td>Merged 33 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/107">#107</a> chore(release): bump to 0.29.1 and expand line coverage across core cra…</td></tr>
+<tr><td>Dec&nbsp;18</td><td>Merged <a href="https://github.com/VoxDroid/Image-Binder/pull/5">#5</a> docs: final archival polish before archiving in <a href="https://github.com/VoxDroid/Image-Binder">Image-Binder</a></td></tr>
+<tr><td>Dec&nbsp;18</td><td>Merged 3 pull requests in <a href="https://github.com/VoxDroid/Zylthra">Zylthra</a>, latest <a href="https://github.com/VoxDroid/Zylthra/pull/15">#15</a> chore: upgrade stack to latest, fix monospace alignment, refresh docs &amp;…</td></tr>
+<tr><td>Dec&nbsp;18</td><td>Pushed 455 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
 </table>
-<sub>Last 14 days: 967 commits, 67 pull requests merged, 16 releases. Updated Dec 18, 2026, 5:44 PM GMT+9.</sub>
+<sub>Last 14 days: 1033 commits, 64 pull requests merged, 12 releases. Updated Dec 19, 2026, 4:14 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
