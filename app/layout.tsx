@@ -25,18 +25,18 @@ export const metadata: Metadata = {
     description: site.intro,
     images: [
       {
-        url: "/profile/VoxDroid.jpg",
-        width: 924,
-        height: 924,
-        alt: site.handle,
+        url: "/social-preview.png",
+        width: 1280,
+        height: 640,
+        alt: `${site.handle}: ${site.tagline}`,
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: site.handle,
     description: site.intro,
-    images: ["/profile/VoxDroid.jpg"],
+    images: ["/social-preview.png"],
   },
 };
 
