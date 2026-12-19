@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:15:26.982Z",
+  "generatedAt": "2026-12-19T08:32:21.041Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
@@ -10,28 +10,28 @@
     "forks": 96
   },
   "contributions": {
-    "total": 7677,
-    "lastYear": 3752,
+    "total": 7767,
+    "lastYear": 3827,
     "weeks": [
-      79,
-      112,
-      177,
-      137,
-      61,
-      23,
+      81,
+      115,
+      175,
+      140,
+      43,
+      22,
       32,
-      29,
-      51,
-      117,
-      60,
-      89,
-      124,
-      82,
-      107,
-      37,
-      46,
-      37,
       41,
+      55,
+      106,
+      57,
+      104,
+      108,
+      91,
+      99,
+      39,
+      42,
+      50,
+      28,
       17,
       14,
       18,
@@ -47,8 +47,8 @@
       14,
       23,
       14,
-      18,
-      15,
+      19,
+      14,
       14,
       14,
       14,
@@ -59,33 +59,33 @@
       14,
       14,
       30,
-      44,
-      111,
-      168,
-      108,
-      309,
-      900,
-      217
+      71,
+      149,
+      132,
+      136,
+      500,
+      888,
+      69
     ],
-    "current": 639,
-    "longest": 639
+    "current": 640,
+    "longest": 640
   },
   "languages": [
     {
       "name": "PHP",
-      "share": 32.9
+      "share": 32.6
     },
     {
       "name": "Rust",
-      "share": 17.7
+      "share": 18.1
     },
     {
       "name": "TypeScript",
-      "share": 17
+      "share": 16.9
     },
     {
       "name": "Python",
-      "share": 10.9
+      "share": 11.3
     },
     {
       "name": "Jupyter Notebook",
@@ -106,28 +106,13 @@
   ],
   "activity": [
     {
-      "date": "2026-12-17",
-      "text": "Pushed to Messenger-Extension",
-      "url": "https://github.com/VoxDroid/Messenger-Extension"
-    },
-    {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-18",
-      "text": "Pushed to Messenger-Extension",
-      "url": "https://github.com/VoxDroid/Messenger-Extension"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Pushed to Messenger-Extension",
-      "url": "https://github.com/VoxDroid/Messenger-Extension"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Pushed to izel",
+      "date": "2026-12-19",
+      "text": "Released v0.30.0 of izel",
       "url": "https://github.com/VoxDroid/izel"
     },
     {
@@ -137,23 +122,13 @@
     },
     {
       "date": "2026-12-18",
-      "text": "Released v0.29.1 of izel",
-      "url": "https://github.com/VoxDroid/izel"
+      "text": "Pushed to Event-Management-System",
+      "url": "https://github.com/VoxDroid/Event-Management-System"
     },
     {
       "date": "2026-12-18",
-      "text": "Released v0.29.0 of izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-17",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Pushed to Messenger-Extension",
-      "url": "https://github.com/VoxDroid/Messenger-Extension"
     }
   ],
   "repos": {
@@ -1293,14 +1268,14 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-18T14:10:46Z",
+      "pushedAt": "2026-12-19T08:27:40Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 2891161
+          "bytes": 3187949
         },
         {
           "name": "Python",
@@ -1310,7 +1285,7 @@
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 50596
+          "bytes": 51008
         },
         {
           "name": "JavaScript",
@@ -1352,6 +1327,18 @@
       ],
       "releases": [
         {
+          "tag": "v0.30.0",
+          "name": "Izel v0.30.0 — Adoption & Developer Ergonomics",
+          "date": "2026-12-19T07:53:01Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.30.0"
+        },
+        {
+          "tag": "v0.29.2",
+          "name": "Izel v0.29.2",
+          "date": "2026-12-19T02:42:18Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.29.2"
+        },
+        {
           "tag": "v0.29.1",
           "name": "Izel v0.29.1 — Borrow Checker Fix & Coverage Expansion",
           "date": "2026-12-18T14:10:47Z",
@@ -1368,68 +1355,56 @@
           "name": "v0.28.0 — Language Freeze, Spec Conformance Suite & Pre-1.0 Hardening",
           "date": "2026-12-18T11:32:52Z",
           "url": "https://github.com/VoxDroid/izel/releases/tag/v0.28.0"
-        },
-        {
-          "tag": "v0.27.0",
-          "name": "Izel v0.27.0 — Package Manager Security, Incremental Builds & Benchmarking",
-          "date": "2026-12-18T10:54:37Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.27.0"
-        },
-        {
-          "tag": "v0.26.0",
-          "name": "Izel v0.26.0 — Debugger Integration, Structured Diagnostics & Formatter/Linter Polish",
-          "date": "2026-12-18T10:04:02Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.26.0"
         }
       ],
       "commits": [
         {
-          "sha": "08c8813",
-          "message": "Merge pull request #107 from VoxDroid/feat/v0.29.1-coverage-100",
-          "date": "2026-12-18T14:10:42Z",
-          "url": "https://github.com/VoxDroid/izel/commit/08c881379bb7b4ae26a619f793f72881f1b20344"
+          "sha": "eb98252",
+          "message": "Merge pull request #112 from VoxDroid/feat/v0.30.0-adoption-ergonomics",
+          "date": "2026-12-19T07:52:56Z",
+          "url": "https://github.com/VoxDroid/izel/commit/eb98252bb431ce1356b76484f1fc47f23818023e"
         },
         {
-          "sha": "e0d43e1",
-          "message": "chore(release): bump to 0.29.1 and expand line coverage across core c…",
-          "date": "2026-12-18T14:06:02Z",
-          "url": "https://github.com/VoxDroid/izel/commit/e0d43e19aba1adcf4d47680b03d1290d9fd52a0b"
+          "sha": "acc5dd9",
+          "message": "chore(release): prepare v0.30.0 adoption and developer ergonomics",
+          "date": "2026-12-19T07:49:08Z",
+          "url": "https://github.com/VoxDroid/izel/commit/acc5dd9ac272392ec68edba378311c73a2aa05a1"
         },
         {
-          "sha": "13d1c98",
-          "message": "Merge pull request #106 from VoxDroid/fix/izel-borrow-empty-phi",
-          "date": "2026-12-18T13:47:07Z",
-          "url": "https://github.com/VoxDroid/izel/commit/13d1c984f8512ef1ce7e389031d653770b7177cc"
+          "sha": "473cb97",
+          "message": "feat(stdlib): add std/http HTTP/1.1 module and interactive izel repl",
+          "date": "2026-12-19T07:48:51Z",
+          "url": "https://github.com/VoxDroid/izel/commit/473cb976fea2bd0031b16e8ff0ed6ba1fa8d62a8"
         },
         {
-          "sha": "3582614",
-          "message": "fix(borrow): ignore empty Phi incoming lists during initialization",
-          "date": "2026-12-18T13:43:22Z",
-          "url": "https://github.com/VoxDroid/izel/commit/35826143583304d44373084c1bffcc67b29cce31"
+          "sha": "22ff861",
+          "message": "feat(pm): support Git-URL dependencies with lockfile v2 verification",
+          "date": "2026-12-19T07:48:51Z",
+          "url": "https://github.com/VoxDroid/izel/commit/22ff86123db49366e8d197cdfaf4a4918b0f6107"
         },
         {
-          "sha": "0fc0fc4",
-          "message": "Merge pull request #104 from VoxDroid/feat/v0.29.0-milestone",
-          "date": "2026-12-18T13:36:19Z",
-          "url": "https://github.com/VoxDroid/izel/commit/0fc0fc43079d2e93de5ec30a680806735427bddd"
+          "sha": "fd5948f",
+          "message": "feat(dx): add one-line installers and upgrade VS Code extension",
+          "date": "2026-12-19T07:48:51Z",
+          "url": "https://github.com/VoxDroid/izel/commit/fd5948f94c7ca2ff9972fc9f5aab98ca324f9ee7"
         },
         {
-          "sha": "8cfaab8",
-          "message": "docs(roadmap): mark v0.29.0 10-agent audit 10/10 PASS",
-          "date": "2026-12-18T13:30:55Z",
-          "url": "https://github.com/VoxDroid/izel/commit/8cfaab8cd90ef444250e98b4db4835a2d1f67e93"
+          "sha": "3adfc77",
+          "message": "Merge pull request #111 from VoxDroid/docs/social-preview",
+          "date": "2026-12-19T07:37:15Z",
+          "url": "https://github.com/VoxDroid/izel/commit/3adfc77f7e8a705a4055dffae12479b316ecc622"
         },
         {
-          "sha": "af60d54",
-          "message": "docs(benchmarks/readme): sync methodology disclosures and exact adapt…",
-          "date": "2026-12-18T13:30:55Z",
-          "url": "https://github.com/VoxDroid/izel/commit/af60d548fa7416086ab8480443bcedbae783a257"
+          "sha": "d0d1823",
+          "message": "docs(assets): add 1280x640 Glacial Monograph social preview",
+          "date": "2026-12-19T07:31:36Z",
+          "url": "https://github.com/VoxDroid/izel/commit/d0d18237911965cbd2643d8f6156512a5dfcb34a"
         },
         {
-          "sha": "e3561d2",
-          "message": "fix(typeck/mir): flip struct-literal unify order and harden GVN barriers",
-          "date": "2026-12-18T13:30:55Z",
-          "url": "https://github.com/VoxDroid/izel/commit/e3561d284fcaf16b0b14d3e209ad9c27be4dc471"
+          "sha": "715f224",
+          "message": "Merge pull request #109 from VoxDroid/feat/dynamic-badges",
+          "date": "2026-12-19T04:25:41Z",
+          "url": "https://github.com/VoxDroid/izel/commit/715f224ca4e1fd87ad027b18c82cb518d1c4fdda"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -2157,46 +2132,58 @@
       "slug": "pyexe-builder",
       "repo": "VoxDroid/PyExe-Builder",
       "name": "PyExe-Builder",
-      "description": "A feature-rich GUI tool for converting Python scripts into standalone executables using PyInstaller. With support for multiple languages, customizable themes, and advanced build options, it’s perfect for developers seeking an intuitive way to package their applications.",
+      "description": "PyQt6 desktop workbench and headless CLI for packaging Python scripts into standalone executables with PyInstaller 6+. JSON build profiles, 7 languages, light/dark themes. Windows, macOS & Linux.",
       "url": "https://github.com/VoxDroid/PyExe-Builder",
-      "homepage": "https://github.com/VoxDroid/PyExe-Builder",
+      "homepage": "https://voxdroid.github.io/PyExe-Builder/",
       "stars": 11,
       "forks": 1,
       "archived": false,
       "createdAt": "2025-02-24T03:27:34Z",
-      "pushedAt": "2025-04-28T09:07:14Z",
+      "pushedAt": "2026-12-19T04:35:30Z",
       "defaultBranch": "main",
       "language": "Python",
       "languages": [
         {
           "name": "Python",
           "color": "#3572A5",
-          "bytes": 54641
+          "bytes": 296276
         }
       ],
       "topics": [
         "application-packaging",
-        "automation",
         "build-tool",
+        "ci-cd",
+        "cli",
         "cross-platform",
-        "custom-themes",
-        "dependency-management",
-        "desktop-application",
+        "dark-theme",
+        "desktop-app",
         "executable-builder",
         "gui",
+        "json-profiles",
+        "linux",
+        "macos",
         "multilingual",
-        "open-source",
+        "packaging",
         "pyinstaller",
         "pyqt6",
         "python",
         "python-to-exe",
-        "python-tool",
-        "software-development",
         "standalone-executable",
-        "user-interface",
         "windows"
       ],
       "releases": [
+        {
+          "tag": "v2.1.0",
+          "name": "PyExe-Builder v2.1.0",
+          "date": "2026-12-19T02:54:01Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/releases/tag/v2.1.0"
+        },
+        {
+          "tag": "v2.0.0",
+          "name": "PyExe-Builder v2.0.0",
+          "date": "2026-12-19T02:03:30Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/releases/tag/v2.0.0"
+        },
         {
           "tag": "v1.0.0",
           "name": "PyExe Builder v1.0.0",
@@ -2206,52 +2193,52 @@
       ],
       "commits": [
         {
-          "sha": "def3dba",
-          "message": "docs: create issue template support_question.yml",
-          "date": "2025-04-28T08:07:03Z",
-          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/def3dba10d38e3f29d2c226af1451cfc7aa55b11"
+          "sha": "d42bd22",
+          "message": "Merge pull request #10 from VoxDroid/fix/pages-deploy-permissions",
+          "date": "2026-12-19T04:35:28Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/d42bd22ccef01bd839e125522381cf511adf77c5"
         },
         {
-          "sha": "83ff4b3",
-          "message": "docs: create issue template security_report.yml",
-          "date": "2025-04-28T08:06:50Z",
-          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/83ff4b343983c16c3d4551f413f8e6fa73bea614"
+          "sha": "7465e90",
+          "message": "fix(ci): grant job-level pages and id-token write permissions for Pag…",
+          "date": "2026-12-19T04:34:07Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/7465e90f798716dc18bd24bb37f151c82dc6f7b8"
         },
         {
-          "sha": "048d8ec",
-          "message": "docs: create issue template feature_request.yml",
-          "date": "2025-04-28T08:06:40Z",
-          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/048d8ec689bf5c3d40ae42416696c8ca46d39885"
+          "sha": "1cf5be0",
+          "message": "Merge pull request #9 from VoxDroid/chore/audit-cleanup-and-social-pr…",
+          "date": "2026-12-19T04:32:53Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/1cf5be0e3ef0062d4f159b1e69d93d4f9c9690f0"
         },
         {
-          "sha": "1c5c0b8",
-          "message": "docs: create issue template documentation_issue.yml",
-          "date": "2025-04-28T08:06:31Z",
-          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/1c5c0b81023203388572cfb895bc4fff03f50604"
+          "sha": "0a04bd6",
+          "message": "chore: remediate 10-track audit, add 1280x640 social preview, and upd…",
+          "date": "2026-12-19T04:30:27Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/0a04bd62698675deb9d1024e8e726a931c3e5503"
         },
         {
-          "sha": "cda3cb5",
-          "message": "docs: create issue template bug_report.yml",
-          "date": "2025-04-28T08:06:15Z",
-          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/cda3cb5d263cc47140168174d4849c3c30f9f056"
+          "sha": "01b9c68",
+          "message": "Merge pull request #8 from VoxDroid/fix/release-publish-repo",
+          "date": "2026-12-19T02:51:21Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/01b9c68ee861a067eabef25a4433aa85cd04316a"
         },
         {
-          "sha": "546c068",
-          "message": "docs: create issue template config.yml",
-          "date": "2025-04-28T08:06:01Z",
-          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/546c06889129c4aadef00db7aa498e1350f2ab6a"
+          "sha": "30b16aa",
+          "message": "ci(release): pass --repo to gh release commands in checkout-free publ…",
+          "date": "2026-12-19T02:49:15Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/30b16aacef74bdfa98381274f8b7fd6a54d8c245"
         },
         {
-          "sha": "2e6161e",
-          "message": "docs: create PULL_REQUEST_TEMPLATE.md",
-          "date": "2025-04-28T08:05:41Z",
-          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/2e6161e195435a3139f06d1ca950f486b981e069"
+          "sha": "c675ad5",
+          "message": "Merge pull request #7 from VoxDroid/feat/v2.1.0-2d-icons-and-features",
+          "date": "2026-12-19T02:45:31Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/c675ad5eda45df01dd351f6964d8f66541b019d7"
         },
         {
-          "sha": "a774521",
-          "message": "docs: create SUPPORT.md",
-          "date": "2025-04-28T08:05:05Z",
-          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/a774521454458a8706fb5dea276611c01e0526a8"
+          "sha": "a134479",
+          "message": "test: set args attribute on _FakePipProc for Windows subprocess.run c…",
+          "date": "2026-12-19T02:43:05Z",
+          "url": "https://github.com/VoxDroid/PyExe-Builder/commit/a134479d8dda68fdf25c59912e9a12b4ee83f2dd"
         }
       ],
       "readmePath": "VoxDroid/PyExe-Builder/README.md",
@@ -2484,7 +2471,7 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2024-12-05T22:43:43Z",
-      "pushedAt": "2026-12-17T08:57:49Z",
+      "pushedAt": "2026-12-19T07:43:32Z",
       "defaultBranch": "main",
       "language": "Python",
       "languages": [
@@ -2567,6 +2554,18 @@
       ],
       "commits": [
         {
+          "sha": "6843a3f",
+          "message": "Merge pull request #27 from VoxDroid/chore/add-social-preview",
+          "date": "2026-12-19T07:43:27Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/6843a3f3bcb9b483d7806f581f347e5c2c53ec51"
+        },
+        {
+          "sha": "6bc5ab7",
+          "message": "chore: add 1280x640 Sumi Ink & Celadon social preview",
+          "date": "2026-12-19T07:40:11Z",
+          "url": "https://github.com/VoxDroid/Tabloom/commit/6bc5ab7a93ef6665e7c3af1103d1ba7729fdd437"
+        },
+        {
           "sha": "2bd9020",
           "message": "fix(ci): check root workspace Cargo.toml in verify-version (#26)",
           "date": "2026-12-17T08:57:44Z",
@@ -2601,18 +2600,6 @@
           "message": "feat(v2): harden HTTP/2 engine, redesign UI with JetBrainsMono Nerd F…",
           "date": "2026-12-16T05:34:23Z",
           "url": "https://github.com/VoxDroid/Tabloom/commit/361f16b01409f4390fc876acaedeaeaca885099f"
-        },
-        {
-          "sha": "d17a8cd",
-          "message": "fix(engine): warm up H2 shards and drain stops cleanly without abort …",
-          "date": "2026-12-15T11:55:33Z",
-          "url": "https://github.com/VoxDroid/Tabloom/commit/d17a8cdcea293c861bf151fdd2a1fade291256aa"
-        },
-        {
-          "sha": "7dbaca4",
-          "message": "fix(engine,android): prevent H2 rapid-reset storms, slice retry budge…",
-          "date": "2026-12-15T10:56:57Z",
-          "url": "https://github.com/VoxDroid/Tabloom/commit/7dbaca4bd4dc446a0c22370bd20fc8eaa099055b"
         }
       ],
       "readmePath": "VoxDroid/Tabloom/README.md",
@@ -3054,14 +3041,14 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-18T08:45:27Z",
+      "pushedAt": "2026-12-19T04:53:25Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "bytes": 267030
+          "bytes": 267061
         },
         {
           "name": "HTML",
@@ -3104,6 +3091,24 @@
       "releases": [],
       "commits": [
         {
+          "sha": "6c7bbc7",
+          "message": "Merge pull request #13 from VoxDroid/chore/add-social-preview",
+          "date": "2026-12-19T04:53:23Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/6c7bbc7850d0984f79ab88abfa4e32ef6e9bdb00"
+        },
+        {
+          "sha": "210f1d4",
+          "message": "chore: add 1280x640 Two Inks social preview and wire OG metadata",
+          "date": "2026-12-19T04:50:28Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/210f1d448ba436fb48e661e811be56fe57636596"
+        },
+        {
+          "sha": "07bf002",
+          "message": "Update README with recent activity",
+          "date": "2026-12-18T19:15:31Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/07bf002cbe8e3e42845165acf2eceedd9a0604bb"
+        },
+        {
           "sha": "6ca082a",
           "message": "Update README with recent activity",
           "date": "2026-12-18T08:45:26Z",
@@ -3132,24 +3137,6 @@
           "message": "Merge pull request #12 from VoxDroid/reschedule-readme-refresh",
           "date": "2026-12-16T09:28:19Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/97b7600b75b2e228da2ae55bfe9f1fed5ee4861a"
-        },
-        {
-          "sha": "7598d6e",
-          "message": "Move the README refresh schedule to re-register it",
-          "date": "2026-12-16T09:25:00Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/7598d6ed9748a9ea7b91df03664d341e2c19c8c0"
-        },
-        {
-          "sha": "1f21d3d",
-          "message": "Merge pull request #11 from VoxDroid/fix-snapshot-format",
-          "date": "2026-12-15T17:23:03Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/1f21d3dfdc6b562b02e94fbe26152ebc351e49df"
-        },
-        {
-          "sha": "cde315c",
-          "message": "Follow the Advanced-Tab-Manager rename to Tabloom",
-          "date": "2026-12-15T17:20:15Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/cde315c76ec770aa48eaf0c11efd4a1947ed9db2"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",

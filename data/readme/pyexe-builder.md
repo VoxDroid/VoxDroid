@@ -1,266 +1,88 @@
-# PyExe Builder Professional
+# PyExe-Builder
 
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/VoxDroid/PyExe-Builder?label=Latest%20Release&style=flat-square)
-![GitHub license](https://img.shields.io/github/license/VoxDroid/PyExe-Builder?style=flat-square)
-![GitHub issues](https://img.shields.io/github/issues/VoxDroid/PyExe-Builder?style=flat-square)
-![GitHub stars](https://img.shields.io/github/stars/VoxDroid/PyExe-Builder?style=flat-square)
-![GitHub forks](https://img.shields.io/github/forks/VoxDroid/PyExe-Builder?style=flat-square)
-![Python Version](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-green?style=flat-square)
+<p align="center">
+  <img src="docs/assets/social_preview.png" alt="PyExe-Builder — PyQt6 Desktop Workbench and Headless CLI for PyInstaller 6+" width="100%" />
+</p>
 
----
+<p align="center">
+  <strong>Precision PyQt6 desktop workbench and headless CLI for compiling Python scripts into standalone executables with PyInstaller 6+.</strong>
+</p>
 
-## 📖 Overview
-
-**PyExe Builder Professional** is a powerful, user-friendly GUI application designed to simplify the process of converting Python scripts into standalone executable files (.exe) using PyInstaller. Built with PyQt6, this tool offers a sleek, modern interface with multilingual support, customizable themes, and advanced build options, making it ideal for developers of all skill levels. Whether you're packaging a simple script or a complex application with dependencies, PyExe Builder Professional streamlines the process with an intuitive workflow.
-
----
-
-## ✨ Features
-
-- **Graphical User Interface**: A clean, tabbed interface for easy navigation.
-- **Multilingual Support**: Available in English, Japanese, Korean, and Filipino.
-- **Custom Themes**: Six professionally designed dark themes for a personalized experience.
-- **Advanced Build Options**: Support for one-file builds, console/no-console modes, admin access, and more.
-- **Dependency Management**: Automatically install dependencies from `requirements.txt`.
-- **Metadata Customization**: Add company details, version info, and legal metadata to your executables.
-- **Real-Time Build Console**: Monitor the build process with color-coded logs.
-- **System Tray Integration**: Minimize to tray for convenience.
-- **Cross-Platform**: Compatible with Windows, Linux, and macOS (with minor adjustments).
+<p align="center">
+  <a href="https://github.com/VoxDroid/PyExe-Builder/actions/workflows/ci.yml"><img src="https://github.com/VoxDroid/PyExe-Builder/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/VoxDroid/PyExe-Builder/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/release-v2.1.0-AD4318" alt="Release v2.1.0" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-161614" alt="MIT License" /></a>
+  <a href="https://voxdroid.github.io/PyExe-Builder/"><img src="https://img.shields.io/badge/docs-GitHub%20Pages-4F4D46" alt="GitHub Pages" /></a>
+</p>
 
 ---
 
-## 🚀 Installation
+## Overview
 
-### Prerequisites
+PyExe-Builder v2.1.0 is a ground-up PyQt6 workbench and headless CLI for PyInstaller 6+ targeting Python 3.11–3.13 across Windows, macOS, and Linux.
 
-- **Python 3.8+**: Ensure Python is installed on your system.
-- **Pip**: Python package manager (usually included with Python).
-- **Dependencies**: Automatically installed via `start.py`.
+- **2D Outlined Iconography**: Crisp 2D outlined vector SVGs, HiDPI PNGs, and multi-size `.ico` generated reproducibly via `scripts/render_icons.py` (`cairosvg` + `Pillow`), including stateful icons for light/dark themes and interactive button states.
+- **Reusable JSON Build Profiles & Headless CLI**: Save and load versioned JSON build profiles (`schema_version: 1`), drag-and-drop scripts/icons/profiles into the workbench, and run deterministic `--version`, `--dry-run <profile.json>`, or `--build <profile.json>` builds via `pyexe-builder-cli` or `python -m pyexe_builder` in CI pipelines.
+- **Full PyInstaller 6+ Coverage**: Supports `--onefile` / `--onedir`, `--windowed` / `--console`, `--uac-admin`, `--clean`, `--strip`, `--noupx` / `--upx-dir`, `--debug`, `--icon`, `--disable-windowed-traceback`, `--hidden-import`, `--collect-all`, `--exclude-module`, `--runtime-hook`, `--splash`, custom `--workpath` / `--specpath`, `--add-data` / `--add-binary`, and Windows `VSVersionInfo` metadata (including Product Name and Legal Trademarks).
+- **Zero Shell Injection & Hardened Execution**: Commands are built as strict `argv` vectors and executed via `subprocess.Popen` without `shell=True`, with sanitized subprocess environments (`PYTHONSAFEPATH=1`, stripped `PYTHONPATH`/`LD_PRELOAD`/`PIP_*`), UNC/null-byte/symlink protections, and non-blocking process-group cancellation.
+- **WCAG 2.1 AA Themes & 7-Language Localization**: Drafting Paper (Light) and Graphite Bench (Dark) themes with self-hosted JetBrainsMono Nerd Font, keyboard focus rings, and 7 localized UI languages (`English`, `Español`, `Français`, `Deutsch`, `日本語`, `한국어`, `Filipino`).
+- **100% Line & Branch Test Coverage**: Enforced across the entire `pyexe_builder` package in CI on Ubuntu, Windows, and macOS.
 
-### Steps
+## Workbench Preview
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/VoxDroid/PyExe-Builder.git
-   cd PyExe-Builder
-   ```
+| Drafting Paper (Light) | Graphite Bench (Dark) |
+| :---: | :---: |
+| ![Drafting Paper Light Theme](docs/assets/ui_light.png) | ![Graphite Bench Dark Theme](docs/assets/ui_dark.png) |
 
-2. **Run the Application**:
-   ```bash
-   python start.py
-   ```
-   - This creates a virtual environment (`.builder_env`) and installs required packages (`PyQt6`, `psutil`, `pyinstaller`, `qtawesome`).
+## Quick Start
 
-3. **Launch the GUI**: The app will start automatically after setup.
+### Install from source
 
-### Alternative: Build the Executable
-
-To create a standalone `.exe`:
-
-1. Open the GUI by running `start.py`.
-2. In the **Main Tab**, select `start.py` as the "Python Script".
-3. In the **Dependencies Tab**, add:
-   ```
-   app.py;.
-   Poppins-Regular.ttf;.
-   ```
-4. Check "One File" and "Clean Build" options.
-5. Click "Build Executable" and specify an output directory.
-
----
-
-## 📋 Usage
-
-### Main Interface
-
-| Tab             | Description                                      |
-|-----------------|--------------------------------------------------|
-| **Main**        | Select script, set output options, and build.    |
-| **Metadata**    | Add company and product details.                |
-| **Dependencies**| Specify hidden imports, binaries, and data files.|
-| **Advanced**    | Configure build and runtime options.            |
-| **Settings**    | Customize theme, language, and UI preferences.  |
-
-### Building an Executable
-
-1. **Main Tab**:
-   - Choose your Python script.
-   - Set application name and output directory.
-   - Optionally select an icon.
-
-2. **Dependencies Tab** (if needed):
-   - Add external files or imports.
-
-3. **Build**:
-   - Click "Build Executable" and monitor progress in the console.
-
----
-
-## 🎨 Customization
-
-### Themes
-
-Choose from six dark themes:
-- **Dark Soft**
-- **Midnight Blue**
-- **Slate Gray**
-- **Deep Forest**
-- **Velvet Night**
-- **Charcoal Glow**
-
-Adjust in the **Settings Tab** under "Theme".
-
-### Languages
-
-Supported languages:
-- English
-- Japanese (日本語)
-- Korean (한국어)
-- Filipino (Tagalog)
-
-Set in the **Settings Tab** under "Language".
-
----
-
-## 🛠️ Technical Details
-
-### Dependencies
-
-| Package       | Version | Purpose                     |
-|---------------|---------|-----------------------------|
-| PyQt6         | Latest  | GUI framework              |
-| psutil        | Latest  | System information         |
-| PyInstaller   | Latest  | Executable packaging       |
-| qtawesome     | Latest  | Icon library               |
-
-### File Structure
-
-```
-PyExe-Builder/
-├── start.py              # Entry point and environment setup
-├── app.py                # Main GUI application
-├── Poppins-Regular.ttf   # Font file
-├── .builder_env/         # Virtual environment (auto-generated)
-├── build/                # Build artifacts (auto-generated)
-└── dist/                 # Output executables (auto-generated)
+```bash
+git clone https://github.com/VoxDroid/PyExe-Builder.git
+cd PyExe-Builder
+pip install -e .
 ```
 
----
+> **Linux Qt Prerequisite:** On headless or minimal Ubuntu/Debian systems, install the PyQt6 runtime libraries first:
+> `sudo apt-get install -y --no-install-recommends libegl1 libgl1 libxkbcommon0 libdbus-1-3 libxcb-cursor0`
 
-## 🌟 Contributing
+### Launch desktop workbench or headless CLI
 
-We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) for details on how to contribute, and review our [Code of Conduct](CODE_OF_CONDUCT.md) to ensure a positive and inclusive community.
+```bash
+# Desktop GUI
+pyexe-builder
 
-To get started:
+# Headless CLI (CI / automation)
+pyexe-builder-cli --version
+pyexe-builder-cli --dry-run pyexe-profile.json
+pyexe-builder-cli --build pyexe-profile.json
 
-1. **Fork the Repository**: Click "Fork" on GitHub.
-2. **Clone Your Fork**:
-   ```bash
-   git clone https://github.com/VoxDroid/PyExe-Builder.git
-   ```
-3. **Create a Branch**:
-   ```bash
-   git checkout -b feature/your-feature
-   ```
-4. **Make Changes**: Implement your feature or fix.
-5. **Commit and Push**:
-   ```bash
-   git add .
-   git commit -m "Add your feature description"
-   git push origin feature/your-feature
-   ```
-6. **Submit a Pull Request**: Open a PR on GitHub.
+# Or via Python module / bootstrap launcher
+python -m pyexe_builder
+python start.py
+```
 
-### Guidelines
+**CLI Exit Codes & Notes:** `0` = success, `1` = build/I/O error, `2` = profile or validation error, `130` = interrupted by user. In headless `--build` mode, `auto_deps` is ignored intentionally; install `requirements.txt` explicitly in your CI step before invoking `--build`.
 
-- Follow PEP 8 for Python code.
-- Test changes locally before submitting.
-- Update documentation if applicable.
+**Workbench Shortcuts:** `Ctrl+B` (Build), `Esc` (Cancel), `Ctrl+S` (Save Profile), `Ctrl+O` (Load Profile), `Ctrl+Shift+C` (Copy Command).
 
----
+## Development & Verification
 
-## 🐛 Issues and Support
+```bash
+pip install -e ".[dev]"
+ruff check src tests scripts app.py start.py
+mypy src tests
+QT_QPA_PLATFORM=offscreen pytest --cov --cov-report=term-missing
+```
 
-For support, please refer to our [Support Guide](SUPPORT.md). If you encounter security issues, please review our [Security Policy](SECURITY.md).
+### Regenerating 2D Outlined Icons
 
-Found a bug? Have a question?
+```bash
+pip install -e ".[icons]"
+python scripts/render_icons.py
+```
 
-- **Open an Issue**: Use the [Issues](https://github.com/VoxDroid/PyExe-Builder/issues) tab.
-- **Contact**: Reach out via GitHub Discussions or email (if provided).
+## License
 
----
-
-## 📜 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙌 Acknowledgments
-
-- **PyQt6 Team**: For an excellent GUI framework.
-- **PyInstaller Contributors**: For making Python packaging possible.
-- **qtawesome**: For beautiful icons.
-- **Poppins Font**: For a sleek typography experience.
-
----
-
-## 📈 Roadmap
-
-- [ ] Add support for additional languages.
-- [ ] Implement drag-and-drop for file inputs.
-- [ ] Enhance theme customization with light mode options.
-- [ ] Add pre-build validation checks.
-- [ ] Support for macOS-specific optimizations.
-
----
-
-## 📊 Stats
-
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/VoxDroid/PyExe-Builder?style=flat-square)
-![GitHub last commit](https://img.shields.io/github/last-commit/VoxDroid/PyExe-Builder?style=flat-square)
-![Contributors](https://img.shields.io/github/contributors/VoxDroid/PyExe-Builder?style=flat-square)
-
----
-
-## 💡 Tips and Tricks
-
-- **Speed Up Builds**: Enable "Clean Build" to avoid caching issues.
-- **Debugging**: Use the "Debug Mode" option to troubleshoot build errors.
-- **Portable Builds**: Use "One File" for easy distribution.
-
----
-
-## 📸 Screenshots
-
-### Main Tab
-![Main Tab](assets/img/Screenshots/Main.png)
-
-### Metadata Tab
-![Metadata Tab](assets/img/Screenshots/Metadata.png)
-
-### Dependencies Tab
-![Metadata Tab](assets/img/Screenshots/Dependencies.png)
-
-### Advanced Tab
-![Advanced Tab](assets/img/Screenshots/Advanced.png)
-
-### Settings Tab
-![Settings Tab](assets/img/Screenshots/Settings.png)
-
----
-
-## 🔗 Links
-
-- **Repository**: [github.com/VoxDroid/PyExe-Builder](https://github.com/VoxDroid/PyExe-Builder)
-- **Issues**: [github.com/VoxDroid/PyExe-Builder/issues](https://github.com/VoxDroid/PyExe-Builder/issues)
-- **Author**: [VoxDroid](https://github.com/VoxDroid)
-
----
-
-## 🎉 Final Words
-
-Thank you for checking out **PyExe Builder Professional**! We hope it simplifies your Python packaging needs. Star the repo if you find it useful, and happy coding! 🚀
-
----
+MIT License — see [LICENSE](LICENSE).

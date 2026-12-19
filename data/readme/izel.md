@@ -7,9 +7,10 @@
 <p align="center">
   <a href="https://voxdroid.github.io/izel/"><img src="https://img.shields.io/badge/website-voxdroid.github.io%2Fizel-1B68CE?style=flat-square" alt="Website" /></a>
   <a href="https://voxdroid.github.io/izel/playground/"><img src="https://img.shields.io/badge/playground-WASM%20Live-0F1B2E?style=flat-square" alt="WASM Playground" /></a>
-  <a href="https://github.com/VoxDroid/izel/releases/tag/v0.29.0"><img src="https://img.shields.io/badge/release-v0.29.0-1B68CE?style=flat-square" alt="Release v0.29.0" /></a>
-  <a href="https://github.com/VoxDroid/izel/actions"><img src="https://img.shields.io/badge/coverage-98%25%2B%20LCOV-0F1B2E?style=flat-square" alt="98%+ LCOV Coverage (95% CI Floor)" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-475569?style=flat-square" alt="MIT License" /></a>
+  <a href="https://github.com/VoxDroid/izel/releases/latest"><img src="https://img.shields.io/github/v/release/VoxDroid/izel?style=flat-square&color=1B68CE&label=release" alt="Latest Release" /></a>
+  <a href="https://github.com/VoxDroid/izel/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/VoxDroid/izel/ci.yml?branch=main&style=flat-square&label=ci" alt="CI Status" /></a>
+  <a href="https://github.com/VoxDroid/izel/actions/workflows/ci.yml"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fvoxdroid.github.io%2Fizel%2Fbadges%2Fcoverage.json&style=flat-square" alt="LCOV Coverage" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/VoxDroid/izel?style=flat-square&color=475569" alt="MIT License" /></a>
 </p>
 
 ---
@@ -82,6 +83,36 @@ Every compilation phase lives in its own isolated Rust crate with **98%+ LCOV li
 | **02 · Semantic & HIR** | `izel_ast_lower`, `izel_hir`, `izel_resolve`, `izel_typeck`, `izel_query` | Ward/module resolution, bidirectional type inference, effect rows, witness checking, incremental cycle-detecting query DB |
 | **03 · MIR & Analysis** | `izel_mir`, `izel_borrow`, `izel_opt` | Control-flow graph lowering, move/borrow enforcement across wards, copy propagation, constant folding, CFG simplification, DCE, inlining, LICM, TCO, SROA, GVN |
 | **04 · Codegen, Stdlib & Tooling** | `izel_codegen`, `izel_driver`, `izel_std`, `izel_lsp`, `izel_fmt`, `izel_lint`, `izel_doc`, `izel_pm` | LLVM 17 native codegen, CLI driver (`izelc`), standard library crate, Language Server, formatter, multi-pass AST linter, Markdown/HTML doc generator, package manager |
+
+---
+
+## Quick Install (Prebuilt Binaries)
+
+Install `izelc` and `izel` directly from GitHub Releases without building LLVM from source:
+
+```bash
+# Linux (x86_64 / aarch64) & macOS (Apple Silicon)
+curl -fsSL https://raw.githubusercontent.com/VoxDroid/izel/main/install.sh | bash
+```
+
+```powershell
+# Windows (x86_64 PowerShell)
+irm https://raw.githubusercontent.com/VoxDroid/izel/main/install.ps1 | iex
+```
+
+Start an interactive session or evaluate an expression immediately:
+
+```bash
+izel repl
+izel repl --eval "20 + 22"
+```
+
+Add Git-URL dependencies directly in `Izel.toml` with lockfile v2 SHA-256 verification:
+
+```toml
+[dependencies]
+http_utils = { git = "https://github.com/VoxDroid/izel-http.git", tag = "v0.1.0" }
+```
 
 ---
 

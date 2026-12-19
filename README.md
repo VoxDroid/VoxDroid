@@ -81,14 +81,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;19</td><td>Pushed 12 commits to <a href="https://github.com/VoxDroid/Event-Management-System">Event-Management-System</a></td></tr>
-<tr><td>Dec&nbsp;19</td><td>Merged 4 pull requests in <a href="https://github.com/VoxDroid/Event-Management-System">Event-Management-System</a>, latest <a href="https://github.com/VoxDroid/Event-Management-System/pull/6">#6</a> v2.2.1: Final Security, Multi-DB Portability, WCAG Accessibility &amp; Test…</td></tr>
-<tr><td>Dec&nbsp;18</td><td>Released 11 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.29.1">v0.29.1</a></td></tr>
-<tr><td>Dec&nbsp;18</td><td>Merged 33 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/107">#107</a> chore(release): bump to 0.29.1 and expand line coverage across core cra…</td></tr>
-<tr><td>Dec&nbsp;18</td><td>Merged <a href="https://github.com/VoxDroid/Image-Binder/pull/5">#5</a> docs: final archival polish before archiving in <a href="https://github.com/VoxDroid/Image-Binder">Image-Binder</a></td></tr>
-<tr><td>Dec&nbsp;18</td><td>Merged 3 pull requests in <a href="https://github.com/VoxDroid/Zylthra">Zylthra</a>, latest <a href="https://github.com/VoxDroid/Zylthra/pull/15">#15</a> chore: upgrade stack to latest, fix monospace alignment, refresh docs &amp;…</td></tr>
-<tr><td>Dec&nbsp;18</td><td>Pushed 455 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/113">#113</a> test(coverage): drive izel_pm to 99%, add std/http test, and enable nig… in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Pushed 498 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Pushed 45 commits to <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Pushed 22 commits to <a href="https://github.com/VoxDroid/Event-Management-System">Event-Management-System</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Pushed 15 commits to <a href="https://github.com/VoxDroid/PyExe-Builder">PyExe-Builder</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Released 13 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.30.0">v0.30.0</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Merged 36 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/112">#112</a> feat: v0.30.0 adoption &amp; developer ergonomics (installers, Git deps, iz…</td></tr>
 </table>
-<sub>Last 14 days: 1033 commits, 64 pull requests merged, 12 releases. Updated Dec 19, 2026, 4:14 AM GMT+9.</sub>
+<sub>Last 14 days: 1059 commits, 59 pull requests merged, 13 releases. Updated Dec 19, 2026, 5:31 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
