@@ -65,14 +65,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;19</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/113">#113</a> test(coverage): drive izel_pm to 99%, add std/http test, and enable nig… in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;19</td><td>Pushed 498 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Released 11 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.30.2">v0.30.2</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Merged 23 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/114">#114</a> test(coverage): drive nightly line, branch, region, and function covera…</td></tr>
+<tr><td>Dec&nbsp;19</td><td>Released <a href="https://github.com/VoxDroid/krnr/releases/tag/v2.0.0">v2.0.0</a> of <a href="https://github.com/VoxDroid/krnr">krnr</a></td></tr>
+<tr><td>Dec&nbsp;19</td><td>Merged 7 pull requests in <a href="https://github.com/VoxDroid/krnr">krnr</a>, latest <a href="https://github.com/VoxDroid/krnr/pull/20">#20</a> chore(deps): bump github.com/charmbracelet/bubbletea from 1.3.10 to 1.3…</td></tr>
+<tr><td>Dec&nbsp;19</td><td>Pushed 532 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
 <tr><td>Dec&nbsp;19</td><td>Pushed 45 commits to <a href="https://github.com/VoxDroid/Tabloom">Tabloom</a></td></tr>
 <tr><td>Dec&nbsp;19</td><td>Pushed 22 commits to <a href="https://github.com/VoxDroid/Event-Management-System">Event-Management-System</a></td></tr>
-<tr><td>Dec&nbsp;19</td><td>Pushed 15 commits to <a href="https://github.com/VoxDroid/PyExe-Builder">PyExe-Builder</a></td></tr>
-<tr><td>Dec&nbsp;19</td><td>Released 13 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.30.0">v0.30.0</a></td></tr>
-<tr><td>Dec&nbsp;19</td><td>Merged 36 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/112">#112</a> feat: v0.30.0 adoption &amp; developer ergonomics (installers, Git deps, iz…</td></tr>
 </table>
-<sub>Last 14 days: 1059 commits, 59 pull requests merged, 13 releases. Updated Dec 19, 2026, 5:31 PM GMT+9.</sub>
+<sub>Last 14 days: 1110 commits, 48 pull requests merged, 12 releases. Updated Dec 20, 2026, 3:48 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
