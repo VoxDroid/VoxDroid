@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:48:37.584Z",
+  "generatedAt": "2026-12-20T08:44:34.029Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
@@ -10,25 +10,25 @@
     "forks": 96
   },
   "contributions": {
-    "total": 7827,
-    "lastYear": 3887,
+    "total": 7876,
+    "lastYear": 3930,
     "weeks": [
-      81,
-      115,
-      175,
-      140,
-      43,
-      22,
-      32,
-      41,
+      85,
+      114,
+      188,
+      136,
+      30,
+      26,
+      26,
+      40,
       55,
       106,
-      57,
+      77,
+      98,
+      96,
       104,
-      108,
-      91,
-      99,
-      39,
+      88,
+      35,
       42,
       50,
       28,
@@ -44,10 +44,10 @@
       24,
       14,
       14,
-      14,
-      23,
-      14,
-      19,
+      22,
+      15,
+      18,
+      15,
       14,
       14,
       14,
@@ -59,29 +59,29 @@
       14,
       14,
       30,
-      71,
-      149,
-      132,
-      136,
-      500,
-      888,
-      129
+      72,
+      161,
+      125,
+      138,
+      693,
+      828,
+      35
     ],
-    "current": 640,
-    "longest": 640
+    "current": 641,
+    "longest": 641
   },
   "languages": [
     {
       "name": "PHP",
-      "share": 32.5
+      "share": 32.2
     },
     {
       "name": "Rust",
-      "share": 18.8
+      "share": 19.3
     },
     {
       "name": "TypeScript",
-      "share": 16.8
+      "share": 16.7
     },
     {
       "name": "Python",
@@ -106,14 +106,24 @@
   ],
   "activity": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
     },
     {
       "date": "2026-12-18",
-      "text": "Pushed to Event-Management-System",
-      "url": "https://github.com/VoxDroid/Event-Management-System"
+      "text": "Pushed to Image-Binder",
+      "url": "https://github.com/VoxDroid/Image-Binder"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Pushed to PyExe-Builder",
+      "url": "https://github.com/VoxDroid/PyExe-Builder"
     },
     {
       "date": "2026-12-19",
@@ -126,34 +136,24 @@
       "url": "https://github.com/VoxDroid/Zylthra"
     },
     {
+      "date": "2026-12-20",
+      "text": "Released v0.30.6 of izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
       "date": "2026-12-19",
+      "text": "Pushed to PyExe-Builder",
+      "url": "https://github.com/VoxDroid/PyExe-Builder"
+    },
+    {
+      "date": "2026-12-18",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-18",
-      "text": "Pushed to Event-Management-System",
-      "url": "https://github.com/VoxDroid/Event-Management-System"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Pushed to Event-Management-System",
-      "url": "https://github.com/VoxDroid/Event-Management-System"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Pushed to Zylthra",
-      "url": "https://github.com/VoxDroid/Zylthra"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Released v0.30.2 of izel",
-      "url": "https://github.com/VoxDroid/izel"
+      "date": "2026-12-20",
+      "text": "Released v1.0.0 of bldrx",
+      "url": "https://github.com/VoxDroid/bldrx"
     }
   ],
   "repos": {
@@ -369,37 +369,43 @@
       "slug": "bldrx",
       "repo": "VoxDroid/bldrx",
       "name": "bldrx",
-      "description": "A template-driven project scaffolder for creating reproducible CI/CD workflows and starter projects.",
+      "description": "Deterministic CLI scaffolder for injecting reusable CI/CD, lint, license, and project templates.",
       "url": "https://github.com/VoxDroid/bldrx",
-      "homepage": "https://pypi.org/project/bldrx/",
+      "homepage": "https://voxdroid.github.io/bldrx/",
       "stars": 4,
       "forks": 0,
       "archived": false,
       "createdAt": "2026-01-03T23:06:21Z",
-      "pushedAt": "2026-03-07T10:31:32Z",
+      "pushedAt": "2026-12-20T04:50:43Z",
       "defaultBranch": "main",
       "language": "Python",
       "languages": [
         {
           "name": "Python",
           "color": "#3572A5",
-          "bytes": 169300
+          "bytes": 214137
         },
         {
           "name": "Jinja",
           "color": "#a52a22",
-          "bytes": 4713
+          "bytes": 4264
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 247
         }
       ],
       "topics": [
         "automation",
-        "bldrx",
+        "boilerplate",
+        "ci-cd",
         "cli",
+        "code-generation",
         "code-quality",
         "continuous-integration",
-        "dev-tools",
+        "developer-tools",
         "github-actions",
-        "open-source",
         "packaging",
         "project-generator",
         "project-scaffold",
@@ -407,13 +413,18 @@
         "pyproject",
         "python",
         "release-management",
+        "reproducible-builds",
+        "scaffolding",
         "template-engine",
-        "templates",
-        "templating",
-        "test-automation",
-        "workflows"
+        "test-automation"
       ],
       "releases": [
+        {
+          "tag": "v1.0.0",
+          "name": "bldrx v1.0.0",
+          "date": "2026-12-20T04:52:38Z",
+          "url": "https://github.com/VoxDroid/bldrx/releases/tag/v1.0.0"
+        },
         {
           "tag": "v0.1.6",
           "name": "Release v0.1.6",
@@ -437,15 +448,45 @@
           "name": "Release v0.1.3",
           "date": "2026-01-05T00:09:36Z",
           "url": "https://github.com/VoxDroid/bldrx/releases/tag/v0.1.3"
-        },
-        {
-          "tag": "v0.1.2",
-          "name": "Release v0.1.2",
-          "date": "2026-01-04T12:49:31Z",
-          "url": "https://github.com/VoxDroid/bldrx/releases/tag/v0.1.2"
         }
       ],
       "commits": [
+        {
+          "sha": "2ce79ec",
+          "message": "chore(release): wire PYPI_API_TOKEN in publish workflow and sync v1.0…",
+          "date": "2026-12-20T04:50:11Z",
+          "url": "https://github.com/VoxDroid/bldrx/commit/2ce79ec8a230e54863d07e507f91411b2ea3151d"
+        },
+        {
+          "sha": "f9307ff",
+          "message": "Merge pull request #4 from VoxDroid/feat/pages-social-polish",
+          "date": "2026-12-20T04:23:47Z",
+          "url": "https://github.com/VoxDroid/bldrx/commit/f9307ff450dbedc1b40e074535b3087f7bc8ff48"
+        },
+        {
+          "sha": "c02e818",
+          "message": "feat(pages,brand): upgrade social preview to 1600x800 and rebuild hai…",
+          "date": "2026-12-20T04:22:10Z",
+          "url": "https://github.com/VoxDroid/bldrx/commit/c02e818da821526868c440da5c4fa00f6f5838f9"
+        },
+        {
+          "sha": "e2709e1",
+          "message": "Merge pull request #3 from VoxDroid/feat/v1-rebuild",
+          "date": "2026-12-20T02:59:45Z",
+          "url": "https://github.com/VoxDroid/bldrx/commit/e2709e15a12585524e0e20bc4175d2af1d19ec07"
+        },
+        {
+          "sha": "f30ddae",
+          "message": "fix(packaging): remove deprecated License classifier for PEP 639 comp…",
+          "date": "2026-12-20T02:57:57Z",
+          "url": "https://github.com/VoxDroid/bldrx/commit/f30ddae771208f66cadbb8750c10085dd5a3f156"
+        },
+        {
+          "sha": "7e2eb70",
+          "message": "feat!: rebuild bldrx v1.0.0 with deterministic planner, 100% coverage…",
+          "date": "2026-12-20T02:56:24Z",
+          "url": "https://github.com/VoxDroid/bldrx/commit/7e2eb704c1d9f06d423b4b14efdeb8629d657912"
+        },
         {
           "sha": "f622aaa",
           "message": "Add logo and logo_noshadow images",
@@ -457,42 +498,6 @@
           "message": "Add README logo and exclude assets from packages",
           "date": "2026-03-07T10:13:10Z",
           "url": "https://github.com/VoxDroid/bldrx/commit/f0d0e8cf762340a1fe4865931854f4990a1830cc"
-        },
-        {
-          "sha": "3c551a5",
-          "message": "Increase SVG logo scale to 1.7857",
-          "date": "2026-03-06T00:16:37Z",
-          "url": "https://github.com/VoxDroid/bldrx/commit/3c551a550ff355d0111c448ea2cd51efda46be25"
-        },
-        {
-          "sha": "8028290",
-          "message": "Add logo and logo_noshadow SVGs",
-          "date": "2026-03-05T08:49:24Z",
-          "url": "https://github.com/VoxDroid/bldrx/commit/8028290a99a9a53318afa1818c7fff08add84a7f"
-        },
-        {
-          "sha": "ff9bf7f",
-          "message": "v0.1.6",
-          "date": "2026-01-05T13:03:58Z",
-          "url": "https://github.com/VoxDroid/bldrx/commit/ff9bf7ff3e69531249c071c093f0cd7e7b0e7e3b"
-        },
-        {
-          "sha": "b462ce4",
-          "message": "Add getting started guide and related tests",
-          "date": "2026-01-05T12:13:10Z",
-          "url": "https://github.com/VoxDroid/bldrx/commit/b462ce46a8b7c3eafd2ffbfeb29f30be8783b39c"
-        },
-        {
-          "sha": "a9f423d",
-          "message": "Add pyright type checking and improve type annotations",
-          "date": "2026-01-05T11:57:42Z",
-          "url": "https://github.com/VoxDroid/bldrx/commit/a9f423d47b3193fea5cb70942aff30a51f94882f"
-        },
-        {
-          "sha": "c967b70",
-          "message": "Add mypy type-checking to CI and update docs",
-          "date": "2026-01-05T11:28:41Z",
-          "url": "https://github.com/VoxDroid/bldrx/commit/c967b70703fee82819accc44c3fe771815ca3f88"
         }
       ],
       "readmePath": "VoxDroid/bldrx/README.md",
@@ -1293,14 +1298,14 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-19T13:59:16Z",
+      "pushedAt": "2026-12-20T05:14:41Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 3557055
+          "bytes": 3875367
         },
         {
           "name": "Python",
@@ -1357,84 +1362,84 @@
       ],
       "releases": [
         {
+          "tag": "v0.30.6",
+          "name": "v0.30.6 — 100.00% Workspace Coverage (Functions, Branches, Lines, Regions)",
+          "date": "2026-12-20T05:11:50Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.30.6"
+        },
+        {
+          "tag": "v0.30.5",
+          "name": "v0.30.5 — Wave 10 Remaining Branch & Region Coverage Closure",
+          "date": "2026-12-20T01:31:59Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.30.5"
+        },
+        {
+          "tag": "v0.30.4",
+          "name": "Izel v0.30.4",
+          "date": "2026-12-19T23:53:38Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.30.4"
+        },
+        {
+          "tag": "v0.30.3",
+          "name": "Izel v0.30.3",
+          "date": "2026-12-19T22:28:39Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.30.3"
+        },
+        {
           "tag": "v0.30.2",
           "name": "v0.30.2",
           "date": "2026-12-19T13:55:57Z",
           "url": "https://github.com/VoxDroid/izel/releases/tag/v0.30.2"
-        },
-        {
-          "tag": "v0.30.1",
-          "name": "Izel v0.30.1",
-          "date": "2026-12-19T10:02:52Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.30.1"
-        },
-        {
-          "tag": "v0.30.0",
-          "name": "Izel v0.30.0 — Adoption & Developer Ergonomics",
-          "date": "2026-12-19T07:53:01Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.30.0"
-        },
-        {
-          "tag": "v0.29.2",
-          "name": "Izel v0.29.2",
-          "date": "2026-12-19T02:42:18Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.29.2"
-        },
-        {
-          "tag": "v0.29.1",
-          "name": "Izel v0.29.1 — Borrow Checker Fix & Coverage Expansion",
-          "date": "2026-12-18T14:10:47Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.29.1"
         }
       ],
       "commits": [
         {
-          "sha": "3b40b35",
-          "message": "Merge pull request #114 from VoxDroid/chore/v0.30.2-coverage-100",
-          "date": "2026-12-19T13:55:50Z",
-          "url": "https://github.com/VoxDroid/izel/commit/3b40b35dcfa9cf1812b4e2909930cbf1039ae38b"
+          "sha": "72394c2",
+          "message": "Merge pull request #118 from VoxDroid/chore/v0.30.6-coverage-100",
+          "date": "2026-12-20T05:11:44Z",
+          "url": "https://github.com/VoxDroid/izel/commit/72394c25e684fda1ceb71bfd63d95dad58fbd3ce"
         },
         {
-          "sha": "f140b29",
-          "message": "chore(release): bump version to v0.30.2",
-          "date": "2026-12-19T13:52:27Z",
-          "url": "https://github.com/VoxDroid/izel/commit/f140b29bc581cd2bb3b431770174675ab87fad0b"
+          "sha": "4408106",
+          "message": "chore(release): bump version to 0.30.6",
+          "date": "2026-12-20T05:07:40Z",
+          "url": "https://github.com/VoxDroid/izel/commit/44081066f29642e33e9670df38e62c2e7271466c"
         },
         {
-          "sha": "1d6b03a",
-          "message": "test(compiler): cover remaining lexer, ast_lower, mir, opt, and fmt b…",
-          "date": "2026-12-19T13:46:40Z",
-          "url": "https://github.com/VoxDroid/izel/commit/1d6b03ace4c3f87654479b0aec9cba9b614eaff6"
+          "sha": "ea4ba2d",
+          "message": "test(izel_pm): cover eval_izel_source_with_izelc exit paths in unit test",
+          "date": "2026-12-20T05:00:04Z",
+          "url": "https://github.com/VoxDroid/izel/commit/ea4ba2d5545b5fa9f0ba2f053321a2afe815fd68"
         },
         {
-          "sha": "afa939d",
-          "message": "test(izel_lsp): cover remaining lsp helper and client endpoint branches",
-          "date": "2026-12-19T13:38:56Z",
-          "url": "https://github.com/VoxDroid/izel/commit/afa939d0278f62ea922a0811bca1413c69cf11a5"
+          "sha": "77471bc",
+          "message": "test(coverage): close final 3 files for 100.00% coverage across all 4…",
+          "date": "2026-12-20T04:50:07Z",
+          "url": "https://github.com/VoxDroid/izel/commit/77471bceddde1c5ad9658ec1311efd6103c670fe"
         },
         {
-          "sha": "857c48e",
-          "message": "test(izel_lsp): cover remaining lsp helper and async endpoint unit br…",
-          "date": "2026-12-19T13:09:33Z",
-          "url": "https://github.com/VoxDroid/izel/commit/857c48ee75ada09e76034891a6a2d4f5df5c9f6c"
+          "sha": "18b2b74",
+          "message": "test(coverage): close final wave 11e misses across all 8 remaining files",
+          "date": "2026-12-20T04:41:37Z",
+          "url": "https://github.com/VoxDroid/izel/commit/18b2b74e62849a64343ef4e030647b4ecea7472e"
         },
         {
-          "sha": "824e1e8",
-          "message": "test(izel_codegen): cover remaining mir codegen and runtime unit bran…",
-          "date": "2026-12-19T13:01:30Z",
-          "url": "https://github.com/VoxDroid/izel/commit/824e1e87051deaa19809bce157af4e549335a177"
+          "sha": "5367534",
+          "message": "test(coverage): close final wave 11d misses across all 13 remaining f…",
+          "date": "2026-12-20T04:26:18Z",
+          "url": "https://github.com/VoxDroid/izel/commit/5367534e184c92c0c520a92fda9c6e99ee115094"
         },
         {
-          "sha": "17924ab",
-          "message": "test(cli): cover remaining driver and package manager unit branches",
-          "date": "2026-12-19T12:59:55Z",
-          "url": "https://github.com/VoxDroid/izel/commit/17924ab44b8d081345caa03839c369716df0328d"
+          "sha": "012c720",
+          "message": "fix(tests): isolate test failpoints with thread_local and remove cove…",
+          "date": "2026-12-20T02:13:05Z",
+          "url": "https://github.com/VoxDroid/izel/commit/012c72012e079929da1a97d3a17eb15f89d58c44"
         },
         {
-          "sha": "55e9a4c",
-          "message": "test(izel_typeck): cover remaining type checker unit branches and reg…",
-          "date": "2026-12-19T12:54:24Z",
-          "url": "https://github.com/VoxDroid/izel/commit/55e9a4ce68f0c7bf5a3d9c112faf2dcdc5642770"
+          "sha": "29f9a0a",
+          "message": "test(coverage): close all remaining gaps in izel_codegen",
+          "date": "2026-12-20T02:06:32Z",
+          "url": "https://github.com/VoxDroid/izel/commit/29f9a0ac50655c0711f4676297b8f69c1e0211d5"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -1703,7 +1708,7 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2026-01-06T06:52:40Z",
-      "pushedAt": "2026-12-19T15:12:36Z",
+      "pushedAt": "2026-12-20T02:06:28Z",
       "defaultBranch": "main",
       "language": "Go",
       "languages": [
@@ -1799,6 +1804,30 @@
       ],
       "commits": [
         {
+          "sha": "c919008",
+          "message": "Merge pull request #22 from VoxDroid/dependabot/go_modules/github.com…",
+          "date": "2026-12-20T02:06:26Z",
+          "url": "https://github.com/VoxDroid/krnr/commit/c919008cd4319810e5c9c6c00b9a91215419ea6c"
+        },
+        {
+          "sha": "e528310",
+          "message": "Merge pull request #21 from VoxDroid/dependabot/github_actions/action…",
+          "date": "2026-12-20T02:06:22Z",
+          "url": "https://github.com/VoxDroid/krnr/commit/e52831071425b3d15ede9e3b542fdaec167b056e"
+        },
+        {
+          "sha": "7a88fe7",
+          "message": "Bump github.com/spf13/pflag from 1.0.9 to 1.1.0",
+          "date": "2026-12-19T15:12:35Z",
+          "url": "https://github.com/VoxDroid/krnr/commit/7a88fe7d58f9b7ab37d6f48b9b2a536c8fe5f151"
+        },
+        {
+          "sha": "8ee485f",
+          "message": "Bump actions/setup-go from 6 to 7",
+          "date": "2026-12-19T15:12:19Z",
+          "url": "https://github.com/VoxDroid/krnr/commit/8ee485f404cebce2f297b22a32e0f36505bd0788"
+        },
+        {
           "sha": "4c209de",
           "message": "Merge pull request #20 from VoxDroid/chore/bump-bubbletea-1.3.11",
           "date": "2026-12-19T10:57:28Z",
@@ -1821,30 +1850,6 @@
           "message": "Merge pull request #5 from VoxDroid/dependabot/github_actions/actions…",
           "date": "2026-12-19T10:51:52Z",
           "url": "https://github.com/VoxDroid/krnr/commit/a2b0495a499c1ab3b646eabbe1f751acb00c2d52"
-        },
-        {
-          "sha": "967392f",
-          "message": "Merge pull request #19 from VoxDroid/fix/adversarial-audit-2",
-          "date": "2026-12-19T10:51:48Z",
-          "url": "https://github.com/VoxDroid/krnr/commit/967392f408d71177c985c877b15d5ac9046af605"
-        },
-        {
-          "sha": "e1cab1a",
-          "message": "fix: second 10-agent adversarial audit hardening, full docs sync, and…",
-          "date": "2026-12-19T10:49:20Z",
-          "url": "https://github.com/VoxDroid/krnr/commit/e1cab1a3f80d971f536d344dba8fe37ead84fbe3"
-        },
-        {
-          "sha": "e16df47",
-          "message": "Merge pull request #18 from VoxDroid/fix/deep-audit-hardening",
-          "date": "2026-12-19T10:29:20Z",
-          "url": "https://github.com/VoxDroid/krnr/commit/e16df471717fdbede8a3e38b13627849de308f73"
-        },
-        {
-          "sha": "5cc8d4b",
-          "message": "fix: full-viewport TUI modals, deep 10-agent audit hardening, and doc…",
-          "date": "2026-12-19T10:27:03Z",
-          "url": "https://github.com/VoxDroid/krnr/commit/5cc8d4bd0a13688742a8078af21c7ffa4e99cf5c"
         }
       ],
       "readmePath": "VoxDroid/krnr/README.md",
@@ -3076,7 +3081,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-19T08:32:25Z",
+      "pushedAt": "2026-12-19T18:48:42Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3126,6 +3131,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "e1c348d",
+          "message": "Update README with recent activity",
+          "date": "2026-12-19T18:48:41Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/e1c348dcd5cae661c3fc6b56f74cb85f59259e17"
+        },
+        {
           "sha": "e77563b",
           "message": "Update README with recent activity",
           "date": "2026-12-19T08:32:24Z",
@@ -3166,12 +3177,6 @@
           "message": "Update README with recent activity",
           "date": "2026-12-17T08:51:33Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/734bc9932b761f9a7d2bea04926dee1f0218a81c"
-        },
-        {
-          "sha": "16a52ce",
-          "message": "Update README with recent activity",
-          "date": "2026-12-16T22:21:07Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/16a52ce8c9fae11d41d07290da12cab33aca0306"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",
