@@ -95,14 +95,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;20</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/120">#120</a> feat(compiler): enforce scroll payloads and typeck soundness for v0.32.0 in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;20</td><td>Released 9 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.31.0">v0.31.0</a></td></tr>
-<tr><td>Dec&nbsp;20</td><td>Merged 12 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/119">#119</a> feat(release): ship v0.31.0 phase 1 production hardening</td></tr>
-<tr><td>Dec&nbsp;20</td><td>Pushed 567 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;21</td><td>Merged 23 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/142">#142</a> feat(hardening): v0.41.0 runtime deadlines, SemVer advisory &amp; VS Code f…</td></tr>
+<tr><td>Dec&nbsp;21</td><td>Pushed 622 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;21</td><td>Released 15 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.38.0">v0.38.0</a></td></tr>
 <tr><td>Dec&nbsp;20</td><td>Pushed 19 commits to <a href="https://github.com/VoxDroid/krnr">krnr</a></td></tr>
 <tr><td>Dec&nbsp;20</td><td>Pushed 6 commits to <a href="https://github.com/VoxDroid/bldrx">bldrx</a></td></tr>
 <tr><td>Dec&nbsp;20</td><td>Released <a href="https://github.com/VoxDroid/bldrx/releases/tag/v1.0.0">v1.0.0</a> of <a href="https://github.com/VoxDroid/bldrx">bldrx</a></td></tr>
+<tr><td>Dec&nbsp;20</td><td>Merged 3 pull requests in <a href="https://github.com/VoxDroid/bldrx">bldrx</a>, latest <a href="https://github.com/VoxDroid/bldrx/pull/5">#5</a> chore(release): wire PYPI_API_TOKEN in publish workflow and sync v1.0.0…</td></tr>
 </table>
-<sub>Last 14 days: 1148 commits, 32 pull requests merged, 11 releases. Updated Dec 21, 2026, 3:48 AM GMT+9.</sub>
+<sub>Last 14 days: 1187 commits, 37 pull requests merged, 17 releases. Updated Dec 21, 2026, 6:37 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
