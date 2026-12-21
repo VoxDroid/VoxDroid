@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-21T09:38:31.551Z",
+  "generatedAt": "2026-12-21T22:13:57.470Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
-    "followers": 24,
+    "followers": 25,
     "following": 8,
     "publicRepos": 73,
-    "stars": 706,
-    "forks": 96
+    "stars": 708,
+    "forks": 97
   },
   "contributions": {
-    "total": 7950,
-    "lastYear": 4001,
+    "total": 7975,
+    "lastYear": 4026,
     "weeks": [
       110,
       123,
@@ -65,7 +65,7 @@
       165,
       705,
       830,
-      66
+      91
     ],
     "current": 642,
     "longest": 642
@@ -73,11 +73,11 @@
   "languages": [
     {
       "name": "PHP",
-      "share": 32.1
+      "share": 32.3
     },
     {
       "name": "Rust",
-      "share": 19.5
+      "share": 19.6
     },
     {
       "name": "TypeScript",
@@ -85,15 +85,15 @@
     },
     {
       "name": "Python",
-      "share": 11.3
+      "share": 11.2
     },
     {
       "name": "Jupyter Notebook",
-      "share": 7.3
+      "share": 7.2
     },
     {
       "name": "Svelte",
-      "share": 2.8
+      "share": 2.7
     },
     {
       "name": "Kotlin",
@@ -106,6 +106,31 @@
   ],
   "activity": [
     {
+      "date": "2026-12-19",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Pushed to bldrx",
+      "url": "https://github.com/VoxDroid/bldrx"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
       "date": "2026-12-20",
       "text": "Pushed to bldrx",
       "url": "https://github.com/VoxDroid/bldrx"
@@ -113,46 +138,6 @@
     {
       "date": "2026-12-20",
       "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-20",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Pushed to Event-Management-System",
-      "url": "https://github.com/VoxDroid/Event-Management-System"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-21",
-      "text": "Released v0.38.0 of izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-21",
-      "text": "Released v0.37.0 of izel",
       "url": "https://github.com/VoxDroid/izel"
     }
   ],
@@ -1075,109 +1060,114 @@
       "slug": "eventra",
       "repo": "VoxDroid/Eventra",
       "name": "Eventra",
-      "description": "Eventra is an open-source, organization-focused event management system built on Laravel 12 and Filament v4.",
+      "description": "Open-source organization event management, venue scheduling, and approval workflow system built with Laravel 13, Filament 5, Livewire 4, Tailwind CSS 4, and FullCalendar 6.",
       "url": "https://github.com/VoxDroid/Eventra",
-      "homepage": "https://github.com/VoxDroid/Eventra",
+      "homepage": "https://voxdroid.github.io/Eventra/",
       "stars": 4,
       "forks": 0,
       "archived": false,
       "createdAt": "2026-03-27T04:39:13Z",
-      "pushedAt": "2026-04-14T19:48:26Z",
+      "pushedAt": "2026-12-21T12:43:51Z",
       "defaultBranch": "main",
       "language": "PHP",
       "languages": [
         {
           "name": "PHP",
           "color": "#4F5D95",
-          "bytes": 625050
+          "bytes": 748764
         },
         {
           "name": "Blade",
           "color": "#f7523f",
-          "bytes": 345468
+          "bytes": 289342
         },
         {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 6320
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 14789
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 3439
+          "bytes": 11333
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 7754
         }
       ],
       "topics": [
-        "admin-panel",
         "approval-workflow",
-        "blade",
         "event-management",
         "event-scheduling",
-        "facility-management",
         "filament",
-        "full-calendar",
-        "gpl-v3",
+        "filament-5",
+        "fullcalendar",
+        "icalendar",
         "laravel",
+        "laravel-13",
         "livewire",
-        "mysql",
-        "open-sourec",
-        "pest-testing",
+        "open-source",
+        "pest",
         "php",
-        "role-based-access-control",
-        "scheduling",
-        "spatie-permissions",
+        "php-84",
+        "phpstan",
+        "rbac",
+        "self-hosted",
         "tailwindcss",
-        "university"
+        "venue-booking",
+        "vite"
       ],
       "releases": [],
       "commits": [
         {
-          "sha": "db05564",
-          "message": "Create FUNDING.yml",
-          "date": "2026-04-14T19:48:22Z",
-          "url": "https://github.com/VoxDroid/Eventra/commit/db0556473eed2ebb8c7d6ff8ee9653da3392668d"
+          "sha": "a28d718",
+          "message": "Merge pull request #4 from VoxDroid/feat/v2-perfect-10-polish",
+          "date": "2026-12-21T12:43:49Z",
+          "url": "https://github.com/VoxDroid/Eventra/commit/a28d7180630a7179f0bb48b71079c93c79272c8b"
         },
         {
-          "sha": "ceeee8d",
-          "message": "Enhance validation, profile, reactions & UI",
-          "date": "2026-04-14T00:17:42Z",
-          "url": "https://github.com/VoxDroid/Eventra/commit/ceeee8ddaf011ef691a3e9ff369c435c5e019490"
+          "sha": "a3a737f",
+          "message": "polish: achieve unanimous 10/10 across UI, WCAG, security, assets, do…",
+          "date": "2026-12-21T12:39:34Z",
+          "url": "https://github.com/VoxDroid/Eventra/commit/a3a737f3b7b0e7f0d52584ba58764ddbdb29f6af"
         },
         {
-          "sha": "f51d79e",
-          "message": "Center save button and add bottom spacing",
-          "date": "2026-04-10T02:59:36Z",
-          "url": "https://github.com/VoxDroid/Eventra/commit/f51d79e1a1a1e86e9a0b8b03a46f74bb81b65072"
+          "sha": "c7b9b21",
+          "message": "Merge pull request #3 from VoxDroid/feat/v2-2d-outlined-blender-icons",
+          "date": "2026-12-21T12:12:35Z",
+          "url": "https://github.com/VoxDroid/Eventra/commit/c7b9b2115ab21c8f53cec12c47ef706cdad4a57d"
         },
         {
-          "sha": "66eaf91",
-          "message": "Use auto-fit responsive grid for index cards",
-          "date": "2026-04-10T02:54:21Z",
-          "url": "https://github.com/VoxDroid/Eventra/commit/66eaf917614304703861f248e52eb300e68f81da"
+          "sha": "51b277d",
+          "message": "feat: switch in-app Blender icon suite to flat 2D outlined icons and …",
+          "date": "2026-12-21T12:08:39Z",
+          "url": "https://github.com/VoxDroid/Eventra/commit/51b277d48df5d24b1ecbdeadae7c880adf3463b7"
         },
         {
-          "sha": "6162b2d",
-          "message": "Use in-memory SQLite for tests",
-          "date": "2026-04-10T02:49:54Z",
-          "url": "https://github.com/VoxDroid/Eventra/commit/6162b2dd514d559eb5a738fae94766237fe69238"
+          "sha": "0cc0669",
+          "message": "Merge pull request #2 from VoxDroid/feat/v2-lively-blender-icons",
+          "date": "2026-12-21T11:46:40Z",
+          "url": "https://github.com/VoxDroid/Eventra/commit/0cc066976caaa6127e67e6988ea55acbfc9cce0e"
         },
         {
-          "sha": "a16ee57",
-          "message": "Add DatabaseProvisioner and migrate hook",
-          "date": "2026-04-10T02:14:56Z",
-          "url": "https://github.com/VoxDroid/Eventra/commit/a16ee5715cdcd6537fdbbbee6558e376485633fc"
+          "sha": "64961e1",
+          "message": "feat: headless Blender 3D icon suite, lively UI craft, and 10-track a…",
+          "date": "2026-12-21T11:42:40Z",
+          "url": "https://github.com/VoxDroid/Eventra/commit/64961e1efc764ce28ff80018fc7129790fafc018"
         },
         {
-          "sha": "385eb95",
-          "message": "feat(events): implement organization attribution and update branding",
-          "date": "2026-04-05T03:39:11Z",
-          "url": "https://github.com/VoxDroid/Eventra/commit/385eb9572c580bac5977a76288c1ebd3e26bc70b"
+          "sha": "dc1eca2",
+          "message": "Merge pull request #1 from VoxDroid/feat/v2-revamp",
+          "date": "2026-12-21T10:14:34Z",
+          "url": "https://github.com/VoxDroid/Eventra/commit/dc1eca2d8548e2cd05e69d2b14555cb827c7b266"
         },
         {
-          "sha": "7334357",
-          "message": "Refactor admin maintenance flows and move DB ops into settings",
-          "date": "2026-04-05T02:22:56Z",
-          "url": "https://github.com/VoxDroid/Eventra/commit/7334357743eff22ddbb2e3b10ffd77c755826974"
+          "sha": "a1af452",
+          "message": "feat: Eventra v2 revamp with Laravel 13, Filament 5, anti-AI-slop UI,…",
+          "date": "2026-12-21T10:09:00Z",
+          "url": "https://github.com/VoxDroid/Eventra/commit/a1af45230b1810e763839b20d38eed966ed145b0"
         }
       ],
       "readmePath": "VoxDroid/Eventra/README.md",
@@ -1298,14 +1288,14 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-21T09:36:35Z",
+      "pushedAt": "2026-12-21T22:11:28Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 4014510
+          "bytes": 4100633
         },
         {
           "name": "Python",
@@ -1315,17 +1305,17 @@
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 56865
+          "bytes": 58713
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 34232
+          "bytes": 43804
         },
         {
           "name": "PowerShell",
           "color": "#012456",
-          "bytes": 4536
+          "bytes": 5217
         },
         {
           "name": "HTML",
@@ -1367,84 +1357,84 @@
       ],
       "releases": [
         {
-          "tag": "v0.40.0",
-          "name": "v0.40.0",
-          "date": "2026-12-21T09:02:33Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.40.0"
+          "tag": "v0.48.0",
+          "name": "v0.48.0",
+          "date": null,
+          "url": "https://github.com/VoxDroid/izel/releases/tag/untagged-7fe5094264d8c95c77ff"
         },
         {
-          "tag": "v0.39.4",
-          "name": "v0.39.4",
-          "date": "2026-12-21T05:59:13Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.39.4"
+          "tag": "v0.47.0",
+          "name": "v0.47.0",
+          "date": "2026-12-21T14:00:26Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.47.0"
         },
         {
-          "tag": "v0.38.0",
-          "name": "v0.38.0 — In-Repo Compiler, Runtime, PM, Tooling & Packaging Hardening",
-          "date": "2026-12-21T04:22:27Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.38.0"
+          "tag": "v0.46.0",
+          "name": "v0.46.0",
+          "date": "2026-12-21T13:13:56Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.46.0"
         },
         {
-          "tag": "v0.37.0",
-          "name": "v0.37.0 — Compiler Soundness, Types/Borrow/HIR & DWARF Codegen",
-          "date": "2026-12-21T01:59:47Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.37.0"
+          "tag": "v0.45.0",
+          "name": "v0.45.0",
+          "date": "2026-12-21T12:21:06Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.45.0"
         },
         {
-          "tag": "v0.36.0",
-          "name": "v0.36.0 — Runtime, Stdlib & Package Manager Productionization",
-          "date": "2026-12-21T01:33:49Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.36.0"
+          "tag": "v0.44.0",
+          "name": "v0.44.0",
+          "date": "2026-12-21T11:54:02Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.44.0"
         }
       ],
       "commits": [
+        {
+          "sha": "de6dc7e",
+          "message": "fix(compiler,runtime,tooling): harden v0.48.0 borrow, patterns, runti…",
+          "date": "2026-12-21T22:09:37Z",
+          "url": "https://github.com/VoxDroid/izel/commit/de6dc7e7da176cec426a5b2ab9a828713d4e4e36"
+        },
+        {
+          "sha": "a381bdd",
+          "message": "fix(v0.47.0): net deadlock, borrow/typeck/resolve soundness, HTTP IPv…",
+          "date": "2026-12-21T13:56:51Z",
+          "url": "https://github.com/VoxDroid/izel/commit/a381bdd8680039e0df9f72fc16c69c2c19227fe7"
+        },
+        {
+          "sha": "d636ff6",
+          "message": "feat(v0.46.0): fixpoint borrow flow, path resolution, semver/net/inst…",
+          "date": "2026-12-21T13:10:09Z",
+          "url": "https://github.com/VoxDroid/izel/commit/d636ff6e236aef29581cee0a22c387d7f954b381"
+        },
+        {
+          "sha": "414f9b7",
+          "message": "fix(compiler): harden borrow/MIR dataflow, HTTP/net, SemVer, and tool…",
+          "date": "2026-12-21T12:17:04Z",
+          "url": "https://github.com/VoxDroid/izel/commit/414f9b753170aba80e264f986ef3af54e06483d1"
+        },
+        {
+          "sha": "b51c943",
+          "message": "fix(borrow,net,pm,tooling): harden v0.44.0 phi borrow sets, net/http,…",
+          "date": "2026-12-21T11:50:24Z",
+          "url": "https://github.com/VoxDroid/izel/commit/b51c9436648f82cd230259b00c01cf91b83b503c"
+        },
+        {
+          "sha": "7ae14e2",
+          "message": "feat(v0.43.0): phi borrow aliasing, exact semver intervals, http/net/…",
+          "date": "2026-12-21T11:09:48Z",
+          "url": "https://github.com/VoxDroid/izel/commit/7ae14e22276c30d0bd6433bd374a2c1034eb4240"
+        },
+        {
+          "sha": "c1f5999",
+          "message": "feat(hardening): v0.42.0 SemVer 2.0 prerelease, strict HTTP/net & VS …",
+          "date": "2026-12-21T10:32:04Z",
+          "url": "https://github.com/VoxDroid/izel/commit/c1f5999a8de62306234b973cd45297c56fc9358b"
+        },
         {
           "sha": "d9528a5",
           "message": "feat(hardening): v0.41.0 runtime deadlines, SemVer advisory & VS Code…",
           "date": "2026-12-21T09:36:32Z",
           "url": "https://github.com/VoxDroid/izel/commit/d9528a53e5052e0991a64f5aaff57897b8fa9dee"
-        },
-        {
-          "sha": "805d4bd",
-          "message": "feat(hardening): v0.40.0 cross-platform MCJIT parity, HTTP/PM securit…",
-          "date": "2026-12-21T08:58:54Z",
-          "url": "https://github.com/VoxDroid/izel/commit/805d4bde07cea628fca3877a81ff8bb1d3b525f1"
-        },
-        {
-          "sha": "d103045",
-          "message": "fix(codegen): use get_function_address in benchmark JIT macro for Win…",
-          "date": "2026-12-21T05:55:33Z",
-          "url": "https://github.com/VoxDroid/izel/commit/d103045ec5e1caa406f375647685bd38218daf99"
-        },
-        {
-          "sha": "9542044",
-          "message": "Merge pull request #139 from VoxDroid/fix/v0.39.3-windows-mcjit-large",
-          "date": "2026-12-21T05:44:44Z",
-          "url": "https://github.com/VoxDroid/izel/commit/9542044eb32f16d38a3dce4188fe6820109a1dab"
-        },
-        {
-          "sha": "bc273ca",
-          "message": "fix(codegen): use LLVMCodeModelLarge MCJIT and map POSIX shims on Win…",
-          "date": "2026-12-21T05:41:42Z",
-          "url": "https://github.com/VoxDroid/izel/commit/bc273ca09570b7d3837b912090d94be59294174c"
-        },
-        {
-          "sha": "ddc0243",
-          "message": "Merge pull request #138 from VoxDroid/fix/v0.39.2-windows-libc",
-          "date": "2026-12-21T05:26:59Z",
-          "url": "https://github.com/VoxDroid/izel/commit/ddc0243b350a39ff75caea17a5ee23a46746f58f"
-        },
-        {
-          "sha": "e923f4a",
-          "message": "fix(codegen): add Windows libc dependency for MCJIT C symbol mapping …",
-          "date": "2026-12-21T05:03:19Z",
-          "url": "https://github.com/VoxDroid/izel/commit/e923f4acd442332c4bfa00010fb6b6b5b60b6c2b"
-        },
-        {
-          "sha": "aa0ec96",
-          "message": "Merge pull request #137 from VoxDroid/fix/v0.39.1-windows-jit-and-vsc…",
-          "date": "2026-12-21T04:55:58Z",
-          "url": "https://github.com/VoxDroid/izel/commit/aa0ec962f21ae56b393e6a3087217cc9e59718bc"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -3086,7 +3076,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-20T18:49:13Z",
+      "pushedAt": "2026-12-21T09:38:37Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3136,6 +3126,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "be2c413",
+          "message": "Update README with recent activity",
+          "date": "2026-12-21T09:38:35Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/be2c413c3f2cbbcd508fa7f2d6c80f7384264ce1"
+        },
+        {
           "sha": "59532aa",
           "message": "Update README with recent activity",
           "date": "2026-12-20T18:49:11Z",
@@ -3176,12 +3172,6 @@
           "message": "Update README with recent activity",
           "date": "2026-12-18T19:15:31Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/07bf002cbe8e3e42845165acf2eceedd9a0604bb"
-        },
-        {
-          "sha": "6ca082a",
-          "message": "Update README with recent activity",
-          "date": "2026-12-18T08:45:26Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/6ca082a1e559b476a035c647da873a9a2ff090ab"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",
