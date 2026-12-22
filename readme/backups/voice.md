@@ -95,14 +95,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;22</td><td>Merged 32 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/155">#155</a> fix: ship v0.54.0 audit remediation across T1-T10</td></tr>
-<tr><td>Dec&nbsp;22</td><td>Pushed 635 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Pushed 638 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Merged 33 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/158">#158</a> fix(release): v0.57.0 audit remediation</td></tr>
+<tr><td>Dec&nbsp;23</td><td>Opened <a href="https://github.com/VoxDroid/Galamay/pull/9">#9</a> Roadmap for 0.4: languages, four more sites, a second chat, hooks and q… in <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/34">#34</a> Redesign every page with square edges, strong colors and new icons in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/67">#67</a> Redesign the app with layout presets, and make downloads safer in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
 <tr><td>Dec&nbsp;22</td><td>Pushed 29 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
 <tr><td>Dec&nbsp;21</td><td>Merged 4 pull requests in <a href="https://github.com/VoxDroid/Eventra">Eventra</a>, latest <a href="https://github.com/VoxDroid/Eventra/pull/4">#4</a> polish: Eventra v2 10/10 refinement across UI, WCAG, security, assets,…</td></tr>
-<tr><td>Dec&nbsp;21</td><td>Pushed 8 commits to <a href="https://github.com/VoxDroid/Eventra">Eventra</a></td></tr>
-<tr><td>Dec&nbsp;21</td><td>Released 12 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.38.0">v0.38.0</a></td></tr>
-<tr><td>Dec&nbsp;20</td><td>Pushed 19 commits to <a href="https://github.com/VoxDroid/krnr">krnr</a></td></tr>
 </table>
-<sub>Last 14 days: 1212 commits, 39 pull requests merged, 13 releases. Updated Dec 22, 2026, 6:31 PM GMT+9.</sub>
+<sub>Last 14 days: 1215 commits, 40 pull requests merged, 11 releases. Updated Dec 23, 2026, 5:32 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
