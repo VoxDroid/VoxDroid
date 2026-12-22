@@ -65,14 +65,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;22</td><td>Pushed 629 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;22</td><td>Merged 27 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/149">#149</a> fix(compiler,runtime,tooling): v0.48.0 in-repo hardening</td></tr>
+<tr><td>Dec&nbsp;22</td><td>Merged 32 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/155">#155</a> fix: ship v0.54.0 audit remediation across T1-T10</td></tr>
+<tr><td>Dec&nbsp;22</td><td>Pushed 635 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;22</td><td>Pushed 29 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
 <tr><td>Dec&nbsp;21</td><td>Merged 4 pull requests in <a href="https://github.com/VoxDroid/Eventra">Eventra</a>, latest <a href="https://github.com/VoxDroid/Eventra/pull/4">#4</a> polish: Eventra v2 10/10 refinement across UI, WCAG, security, assets,…</td></tr>
 <tr><td>Dec&nbsp;21</td><td>Pushed 8 commits to <a href="https://github.com/VoxDroid/Eventra">Eventra</a></td></tr>
-<tr><td>Dec&nbsp;21</td><td>Released 13 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.38.0">v0.38.0</a></td></tr>
+<tr><td>Dec&nbsp;21</td><td>Released 12 versions of <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/releases/tag/v0.38.0">v0.38.0</a></td></tr>
 <tr><td>Dec&nbsp;20</td><td>Pushed 19 commits to <a href="https://github.com/VoxDroid/krnr">krnr</a></td></tr>
-<tr><td>Dec&nbsp;20</td><td>Pushed 6 commits to <a href="https://github.com/VoxDroid/bldrx">bldrx</a></td></tr>
 </table>
-<sub>Last 14 days: 1202 commits, 36 pull requests merged, 15 releases. Updated Dec 22, 2026, 7:13 AM GMT+9.</sub>
+<sub>Last 14 days: 1212 commits, 39 pull requests merged, 13 releases. Updated Dec 22, 2026, 6:31 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>

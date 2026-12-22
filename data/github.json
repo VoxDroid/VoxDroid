@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-21T22:13:57.470Z",
+  "generatedAt": "2026-12-22T09:32:06.882Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
     "followers": 25,
     "following": 8,
     "publicRepos": 73,
-    "stars": 708,
+    "stars": 709,
     "forks": 97
   },
   "contributions": {
-    "total": 7975,
-    "lastYear": 4026,
+    "total": 8018,
+    "lastYear": 4060,
     "weeks": [
-      110,
-      123,
-      195,
-      94,
-      30,
-      33,
-      19,
-      40,
-      58,
-      108,
+      104,
+      132,
+      194,
+      86,
+      31,
+      31,
+      32,
+      27,
+      67,
+      109,
+      86,
+      114,
+      80,
+      86,
       87,
-      95,
-      91,
-      102,
-      85,
-      33,
+      30,
       42,
-      50,
-      28,
+      56,
+      22,
       17,
       18,
       14,
@@ -58,30 +58,30 @@
       14,
       14,
       14,
-      30,
-      78,
-      155,
+      35,
+      75,
+      152,
       125,
       165,
-      705,
-      830,
-      91
+      766,
+      860,
+      42
     ],
-    "current": 642,
-    "longest": 642
+    "current": 643,
+    "longest": 643
   },
   "languages": [
     {
       "name": "PHP",
-      "share": 32.3
+      "share": 32.2
     },
     {
       "name": "Rust",
-      "share": 19.6
+      "share": 19.8
     },
     {
       "name": "TypeScript",
-      "share": 16.6
+      "share": 16.5
     },
     {
       "name": "Python",
@@ -106,22 +106,22 @@
   ],
   "activity": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-22",
+      "text": "Pushed to Galamay",
+      "url": "https://github.com/VoxDroid/Galamay"
+    },
+    {
+      "date": "2026-12-21",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
     },
     {
-      "date": "2026-12-20",
-      "text": "Pushed to bldrx",
-      "url": "https://github.com/VoxDroid/bldrx"
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2026-12-22",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
     },
@@ -132,13 +132,28 @@
     },
     {
       "date": "2026-12-20",
-      "text": "Pushed to bldrx",
-      "url": "https://github.com/VoxDroid/bldrx"
+      "text": "Pushed to krnr",
+      "url": "https://github.com/VoxDroid/krnr"
     },
     {
       "date": "2026-12-20",
       "text": "Pushed to izel",
       "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Pushed to bldrx",
+      "url": "https://github.com/VoxDroid/bldrx"
     }
   ],
   "repos": {
@@ -1288,14 +1303,14 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-21T22:11:28Z",
+      "pushedAt": "2026-12-22T08:19:28Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 4100633
+          "bytes": 4216504
         },
         {
           "name": "Python",
@@ -1305,17 +1320,17 @@
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 58713
+          "bytes": 60435
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 43804
+          "bytes": 44350
         },
         {
           "name": "PowerShell",
           "color": "#012456",
-          "bytes": 5217
+          "bytes": 5628
         },
         {
           "name": "HTML",
@@ -1357,37 +1372,73 @@
       ],
       "releases": [
         {
-          "tag": "v0.48.0",
-          "name": "v0.48.0",
-          "date": null,
-          "url": "https://github.com/VoxDroid/izel/releases/tag/untagged-7fe5094264d8c95c77ff"
+          "tag": "v0.54.0",
+          "name": "v0.54.0",
+          "date": "2026-12-22T08:20:59Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.54.0"
         },
         {
-          "tag": "v0.47.0",
-          "name": "v0.47.0",
-          "date": "2026-12-21T14:00:26Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.47.0"
+          "tag": "v0.53.0",
+          "name": "v0.53.0",
+          "date": "2026-12-22T06:30:27Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.53.0"
         },
         {
-          "tag": "v0.46.0",
-          "name": "v0.46.0",
-          "date": "2026-12-21T13:13:56Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.46.0"
+          "tag": "v0.52.0",
+          "name": "v0.52.0",
+          "date": "2026-12-22T03:55:41Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.52.0"
         },
         {
-          "tag": "v0.45.0",
-          "name": "v0.45.0",
-          "date": "2026-12-21T12:21:06Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.45.0"
+          "tag": "v0.51.0",
+          "name": "v0.51.0",
+          "date": "2026-12-22T02:09:36Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.51.0"
         },
         {
-          "tag": "v0.44.0",
-          "name": "v0.44.0",
-          "date": "2026-12-21T11:54:02Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.44.0"
+          "tag": "v0.50.0",
+          "name": "v0.50.0",
+          "date": "2026-12-22T00:58:11Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.50.0"
         }
       ],
       "commits": [
+        {
+          "sha": "2ec47cf",
+          "message": "fix: ship v0.54.0 audit remediation across T1-T10 (#155)",
+          "date": "2026-12-22T08:17:13Z",
+          "url": "https://github.com/VoxDroid/izel/commit/2ec47cf8957a0070d9769098c333dc0b51b32c9f"
+        },
+        {
+          "sha": "040d588",
+          "message": "fix: harden compiler, runtime, stdlib, pm, tooling, and CI for v0.53.…",
+          "date": "2026-12-22T06:26:38Z",
+          "url": "https://github.com/VoxDroid/izel/commit/040d588c35af64b1f17ba94161abd9e976aee864"
+        },
+        {
+          "sha": "e494048",
+          "message": "fix(compiler): remediate v0.51.0 audit bugs and release v0.52.0 (#153)",
+          "date": "2026-12-22T03:51:41Z",
+          "url": "https://github.com/VoxDroid/izel/commit/e494048fc25dea35282634c83a12844ad58ab6c6"
+        },
+        {
+          "sha": "7ba03fb",
+          "message": "fix(compiler,runtime,pm,ci): v0.51.0 in-repo hardening across T1-T10 …",
+          "date": "2026-12-22T02:06:08Z",
+          "url": "https://github.com/VoxDroid/izel/commit/7ba03fbbb39073a9d0f73576182f49c112b48513"
+        },
+        {
+          "sha": "1472662",
+          "message": "feat(release): v0.50.0 in-repo compiler, runtime, stdlib, pm, and too…",
+          "date": "2026-12-22T00:54:09Z",
+          "url": "https://github.com/VoxDroid/izel/commit/1472662f98c1414791a72830265d51851df9df30"
+        },
+        {
+          "sha": "9181ee9",
+          "message": "fix: harden v0.49.0 resolver, borrow checker, runtime, PM, stdlib, an…",
+          "date": "2026-12-21T22:37:56Z",
+          "url": "https://github.com/VoxDroid/izel/commit/9181ee92eadd1b9db68b7310919345d5acfb56b1"
+        },
         {
           "sha": "de6dc7e",
           "message": "fix(compiler,runtime,tooling): harden v0.48.0 borrow, patterns, runti…",
@@ -1399,42 +1450,6 @@
           "message": "fix(v0.47.0): net deadlock, borrow/typeck/resolve soundness, HTTP IPv…",
           "date": "2026-12-21T13:56:51Z",
           "url": "https://github.com/VoxDroid/izel/commit/a381bdd8680039e0df9f72fc16c69c2c19227fe7"
-        },
-        {
-          "sha": "d636ff6",
-          "message": "feat(v0.46.0): fixpoint borrow flow, path resolution, semver/net/inst…",
-          "date": "2026-12-21T13:10:09Z",
-          "url": "https://github.com/VoxDroid/izel/commit/d636ff6e236aef29581cee0a22c387d7f954b381"
-        },
-        {
-          "sha": "414f9b7",
-          "message": "fix(compiler): harden borrow/MIR dataflow, HTTP/net, SemVer, and tool…",
-          "date": "2026-12-21T12:17:04Z",
-          "url": "https://github.com/VoxDroid/izel/commit/414f9b753170aba80e264f986ef3af54e06483d1"
-        },
-        {
-          "sha": "b51c943",
-          "message": "fix(borrow,net,pm,tooling): harden v0.44.0 phi borrow sets, net/http,…",
-          "date": "2026-12-21T11:50:24Z",
-          "url": "https://github.com/VoxDroid/izel/commit/b51c9436648f82cd230259b00c01cf91b83b503c"
-        },
-        {
-          "sha": "7ae14e2",
-          "message": "feat(v0.43.0): phi borrow aliasing, exact semver intervals, http/net/…",
-          "date": "2026-12-21T11:09:48Z",
-          "url": "https://github.com/VoxDroid/izel/commit/7ae14e22276c30d0bd6433bd374a2c1034eb4240"
-        },
-        {
-          "sha": "c1f5999",
-          "message": "feat(hardening): v0.42.0 SemVer 2.0 prerelease, strict HTTP/net & VS …",
-          "date": "2026-12-21T10:32:04Z",
-          "url": "https://github.com/VoxDroid/izel/commit/c1f5999a8de62306234b973cd45297c56fc9358b"
-        },
-        {
-          "sha": "d9528a5",
-          "message": "feat(hardening): v0.41.0 runtime deadlines, SemVer advisory & VS Code…",
-          "date": "2026-12-21T09:36:32Z",
-          "url": "https://github.com/VoxDroid/izel/commit/d9528a53e5052e0991a64f5aaff57897b8fa9dee"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -3076,7 +3091,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-21T09:38:37Z",
+      "pushedAt": "2026-12-21T22:14:02Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3126,6 +3141,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "b35b3d9",
+          "message": "Update README with recent activity",
+          "date": "2026-12-21T22:14:01Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/b35b3d9f0cc391c4cabfbe544d0fa5d6241a7b72"
+        },
+        {
           "sha": "be2c413",
           "message": "Update README with recent activity",
           "date": "2026-12-21T09:38:35Z",
@@ -3166,12 +3187,6 @@
           "message": "chore: add 1280x640 Two Inks social preview and wire OG metadata",
           "date": "2026-12-19T04:50:28Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/210f1d448ba436fb48e661e811be56fe57636596"
-        },
-        {
-          "sha": "07bf002",
-          "message": "Update README with recent activity",
-          "date": "2026-12-18T19:15:31Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/07bf002cbe8e3e42845165acf2eceedd9a0604bb"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",
