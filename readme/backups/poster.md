@@ -65,14 +65,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;23</td><td>Pushed 638 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;23</td><td>Merged 33 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/158">#158</a> fix(release): v0.57.0 audit remediation</td></tr>
+<tr><td>Dec&nbsp;23</td><td>Merged <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/34">#34</a> Redesign every page with square edges, strong colors and new icons in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Merged <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/67">#67</a> Redesign the app with layout presets, and make downloads safer in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Pushed 641 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Pushed 108 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Pushed 7 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
+<tr><td>Dec&nbsp;23</td><td>Merged 35 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/161">#161</a> fix: remediate v0.60.0 audit findings across compiler, pm, lint, and to…</td></tr>
 <tr><td>Dec&nbsp;23</td><td>Opened <a href="https://github.com/VoxDroid/Galamay/pull/9">#9</a> Roadmap for 0.4: languages, four more sites, a second chat, hooks and q… in <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
-<tr><td>Dec&nbsp;23</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/34">#34</a> Redesign every page with square edges, strong colors and new icons in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
-<tr><td>Dec&nbsp;23</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/67">#67</a> Redesign the app with layout presets, and make downloads safer in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
-<tr><td>Dec&nbsp;22</td><td>Pushed 29 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
-<tr><td>Dec&nbsp;21</td><td>Merged 4 pull requests in <a href="https://github.com/VoxDroid/Eventra">Eventra</a>, latest <a href="https://github.com/VoxDroid/Eventra/pull/4">#4</a> polish: Eventra v2 10/10 refinement across UI, WCAG, security, assets,…</td></tr>
 </table>
-<sub>Last 14 days: 1215 commits, 40 pull requests merged, 11 releases. Updated Dec 23, 2026, 5:32 AM GMT+9.</sub>
+<sub>Last 14 days: 1172 commits, 43 pull requests merged, 10 releases. Updated Dec 23, 2026, 6:04 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>

@@ -218,7 +218,7 @@ forge main() -> int {
 
 ---
 
-## Stage-3 Fixed-Point Self-Hosting (`v0.57.0`)
+## Stage-3 Fixed-Point Self-Hosting (`v0.60.0`)
 
 Izel's pure-Izel compiler ([`compiler/izelc.iz`](compiler/izelc.iz), 3,116 lines) compiles itself to native LLVM IR and links standalone executables via `native_link_ll`, achieving **bit-for-bit fixed-point convergence** across Stages 3, 4, and 5 (`stage3.ll == stage4.ll == stage5.ll`):
 
@@ -229,7 +229,7 @@ Izel's pure-Izel compiler ([`compiler/izelc.iz`](compiler/izelc.iz), 3,116 lines
 | **Stage 3 → 4 → 5** | `izelc_stage3` | `compiler/izelc.iz` | `stage4.ll` == `stage5.ll` | **SHA-256 bit-for-bit identical to `stage3.ll`** |
 
 Supported by the pure-Izel Stage-3 compiler (verified end-to-end by [`tools/bootstrap/stage3_suite.sh`](tools/bootstrap/stage3_suite.sh)):
-- **Control Flow & Pattern Matching**: `while`, `for i in start..end` / `..=`, `break`, `continue`, `given`/`else given`/`else` ladders, and `match` with wildcard `_` arms.
+- **Control Flow & Pattern Matching**: `while`, `for i in start..end` / `..=`, `break`, `next`/`continue`, `given`/`else given`/`else` ladders, and `branch`/`match` with wildcard `_` arms.
 - **Data Structures & Expressions**: Collision-free 32-slot `shape` fields with chained `.field` / `.field[idx]` reads & mutable assignment (`=`, `+=`, `-=`, `*=`), `[e0, e1, ...]` array literals, Stage-1-aligned precedence for short-circuit `&&`/`||`, bitwise `& | ^ << >>`, unary `!`, `~`, `-`, and full 64-bit decimal, hex (`0x`), binary (`0b`), and underscore-separated literals (60/60 CI-gated suite).
 - **Systems & Numerics**: Native IEEE-754 `f64` builtins, Zone Arenas, `str_eq`, `mem_zero`, and single-command multi-file native linking (`izelc_stage3 main.iz out.ll -m mod.iz -o out_bin`).
 
