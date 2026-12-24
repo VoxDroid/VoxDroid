@@ -33,7 +33,7 @@ export function resolveReadmeUrl(
     : `https://github.com/${ctx.repo}/blob/${ctx.branch}/${file}${suffix}`;
 }
 
-function decodeURIComponentSafe(part: string) {
+export function decodeURIComponentSafe(part: string) {
   try {
     return decodeURIComponent(part);
   } catch {

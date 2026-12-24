@@ -116,7 +116,7 @@ describe("Markdown", () => {
         {"[Guide](docs/guide.md) ![Shot](img/a.png) [Top](#top)"}
       </Markdown>,
     );
-    const guide = screen.getByRole("link", { name: "Guide" });
+    const guide = screen.getByRole("link", { name: /^Guide/ });
     expect(guide.getAttribute("href")).toBe(
       "https://github.com/Owner/App/blob/main/docs/guide.md",
     );
@@ -149,6 +149,75 @@ describe("Markdown", () => {
       <Markdown>{'<img src="https://x.example/a.png">'}</Markdown>,
     );
     expect(container.querySelector("img")!.getAttribute("alt")).toBe("");
+  });
+
+  it("leads links to a README's own headings, never to a section of the page", () => {
+    const { container } = render(
+      <>
+        <h2 id="releases">Releases</h2>
+        <Markdown repo={repo}>
+          {
+            '[to releases](#releases) [to usage](#usage) [to café](#caf%C3%A9) [to raw](#raw) [nowhere](#gone) [odd](#100%)\n\n## Releases\n\n## Usage <a name="usage"></a>\n\n## Café\n\n<h2 id="raw">Raw</h2>'
+          }
+        </Markdown>
+      </>,
+    );
+    const target = (name: string) => {
+      const id = decodeURIComponent(
+        screen.getByRole("link", { name }).getAttribute("href")!.slice(1),
+      );
+      const found = container.querySelectorAll(`[id="${id}"], [name="${id}"]`);
+      expect(found.length).toBeLessThanOrEqual(1);
+      return found[0]?.closest("h4")?.textContent?.trim();
+    };
+    expect(target("to releases")).toBe("Releases");
+    expect(target("to usage")).toBe("Usage");
+    expect(target("to café")).toBe("Café");
+    expect(target("to raw")).toBe("Raw");
+    expect(target("nowhere")).toBeUndefined();
+    expect(target("odd")).toBeUndefined();
+    const ids = [...container.querySelectorAll("[id]")].map((el) => el.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("shows the light version of a picture, from the repository", () => {
+    const picture =
+      '<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="d.png"><source media="(prefers-color-scheme: dark)" srcset="dark.png"><source media="(min-width: 600px)" srcset="wide.png 1x, wide@2x.png 2x, javascript:x 3x"><source srcset="data:x"><source media="print"><img src="light.png" alt="Shot"></picture>';
+    const raw = "https://raw.githubusercontent.com/Owner/App/main";
+    const { container, unmount } = render(
+      <Markdown repo={repo}>{picture}</Markdown>,
+    );
+    const sources = () =>
+      [...container.ownerDocument.querySelectorAll("source")].map((el) =>
+        el.getAttribute("srcset"),
+      );
+    expect(sources()).toEqual([`${raw}/wide.png 1x, ${raw}/wide%402x.png 2x`]);
+    expect(screen.getByRole("img").getAttribute("src")).toBe(
+      `${raw}/light.png`,
+    );
+    unmount();
+    render(
+      <Markdown>
+        {
+          '<picture><source srcset="/a.webp"><img src="/a.png" alt=""></picture>'
+        }
+      </Markdown>,
+    );
+    expect(sources()).toEqual(["/a.webp"]);
+    expect(container).toBeTruthy();
+  });
+
+  it("says which links open in a new tab, and refuses addresses with no scheme", () => {
+    render(
+      <Markdown>
+        {"[out](https://x.example) [in](/cv) [sly](//evil.example)"}
+      </Markdown>,
+    );
+    expect(
+      screen.getByRole("link", { name: /^out ?\(opens in a new tab\)$/ }),
+    ).toBeTruthy();
+    expect(screen.getByRole("link", { name: "in" })).toBeTruthy();
+    expect(screen.getByText("sly").getAttribute("href")).toBe("");
   });
 
   it("lets the keyboard reach code and tables that scroll", () => {
