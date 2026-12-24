@@ -5,7 +5,7 @@
   <img src="readme/voice/hero.light.svg" width="100%" alt="VOXDROID drawn as sixty signal traces that rise where they cross the letters. Systems. Intelligence. Code.">
 </picture>
 
-[Portfolio](https://voxdroid.vercel.app) · [GitHub](https://github.com/VoxDroid) · [Kaggle](https://www.kaggle.com/VoxDroid) · [Hugging Face](https://huggingface.co/iZELX1)
+[Portfolio](https://www.voxdroid.me/) · [CV](https://www.voxdroid.me/cv) · [Kaggle](https://www.kaggle.com/VoxDroid) · [Hugging Face](https://huggingface.co/iZELX1) · [Email](mailto:izeno.contact@gmail.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/voice/h-about.dark.svg">
@@ -57,16 +57,16 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 
 | Project                                                                                                      | Kind            |
 | ------------------------------------------------------------------------------------------------------------ | --------------- |
-| [KemonoDownloader](https://github.com/VoxDroid/KemonoDownloader)                                             | Desktop app     |
-| [Construction-Site-Safety-PPE-Detection](https://github.com/VoxDroid/Construction-Site-Safety-PPE-Detection) | Computer vision |
-| [Eventra](https://github.com/VoxDroid/Eventra)                                                               | Web app         |
-| [CycleOne](https://github.com/VoxDroid/CycleOne)                                                             | iOS app         |
-| [krnr](https://github.com/VoxDroid/krnr)                                                                     | CLI tool        |
-| [VoxSpace](https://github.com/VoxDroid/VoxSpace)                                                             | Web app         |
-| [PyExe-Builder](https://github.com/VoxDroid/PyExe-Builder)                                                   | Desktop app     |
-| [bldrx](https://github.com/VoxDroid/bldrx)                                                                   | CLI tool        |
-| [Task-Tracker-Pro](https://github.com/VoxDroid/Task-Tracker-Pro)                                             | Desktop app     |
-| [Izel](https://github.com/VoxDroid/izel)                                                                     | Dev tool        |
+| [Pawchive Downloader](https://github.com/VoxDroid/PawchiveDownloader) | Desktop app |
+| [Galamay](https://github.com/VoxDroid/Galamay) | Desktop app |
+| [KemonoDownloader](https://github.com/VoxDroid/KemonoDownloader) | Desktop app |
+| [PPE Guard](https://github.com/VoxDroid/ppe-guard) | Computer vision |
+| [Izel](https://github.com/VoxDroid/izel) | Language |
+| [Eventra](https://github.com/VoxDroid/Eventra) | Web app |
+| [krnr](https://github.com/VoxDroid/krnr) | CLI tool |
+| [bldrx](https://github.com/VoxDroid/bldrx) | CLI tool |
+| [CycleOne](https://github.com/VoxDroid/CycleOne) | iOS app |
+| [PyExe-Builder](https://github.com/VoxDroid/PyExe-Builder) | Desktop app |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/voice/h-certified.dark.svg">

@@ -5,7 +5,7 @@
   <img src="readme/poster/hero.light.svg" width="100%" alt="VOX DROID in poster type beside a two-colour halftone portrait. Systems. Intelligence. Code.">
 </picture>
 
-[Portfolio](https://voxdroid.vercel.app) · [GitHub](https://github.com/VoxDroid) · [Kaggle](https://www.kaggle.com/VoxDroid) · [Hugging Face](https://huggingface.co/iZELX1)
+[Portfolio](https://www.voxdroid.me/) · [CV](https://www.voxdroid.me/cv) · [Kaggle](https://www.kaggle.com/VoxDroid) · [Hugging Face](https://huggingface.co/iZELX1) · [Email](mailto:izeno.contact@gmail.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/poster/h-about.dark.svg">
@@ -13,6 +13,21 @@
 </picture>
 
 Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I build command-line tools, web and desktop apps and machine-learning projects, and I run a self-hosted homelab.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme/poster/h-editions.dark.svg">
+  <img src="readme/poster/h-editions.light.svg" width="100%" alt="Three editions">
+</picture>
+
+My portfolio is printed three ways, and you can switch between them live at **[voxdroid.me](https://www.voxdroid.me/)**.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://www.voxdroid.me/?edition=two-inks"><img src="readme/editions/two-inks.webp" width="100%" alt="The Two Inks edition: a risograph zine in indigo and coral"></a><br><b>Two Inks</b></td>
+    <td width="33%" align="center"><a href="https://www.voxdroid.me/?edition=photocopy"><img src="readme/editions/photocopy.webp" width="100%" alt="The Photocopy edition: a cut-and-paste zine in toner and tape"></a><br><b>Photocopy</b></td>
+    <td width="33%" align="center"><a href="https://www.voxdroid.me/?edition=sun-print"><img src="readme/editions/sun-print.webp" width="100%" alt="The Sun Print edition: a cyanotype specimen book"></a><br><b>Sun Print</b></td>
+  </tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/poster/h-focus.dark.svg">
@@ -45,10 +60,21 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/poster/lineup.dark.svg">
-  <img src="readme/poster/lineup.light.svg" width="100%" alt="KemonoDownloader, Construction-Site-Safety-PPE-Detection, Eventra, CycleOne, krnr, VoxSpace, PyExe-Builder, bldrx, Task-Tracker-Pro, Izel">
+  <img src="readme/poster/lineup.light.svg" width="100%" alt="Line-up: Pawchive Downloader, Galamay, KemonoDownloader, PPE Guard, Izel, Eventra, krnr, bldrx, CycleOne, PyExe-Builder">
 </picture>
 
-<sub>[KemonoDownloader](https://github.com/VoxDroid/KemonoDownloader) · [Construction-Site-Safety-PPE-Detection](https://github.com/VoxDroid/Construction-Site-Safety-PPE-Detection) · [Eventra](https://github.com/VoxDroid/Eventra) · [CycleOne](https://github.com/VoxDroid/CycleOne) · [krnr](https://github.com/VoxDroid/krnr) · [VoxSpace](https://github.com/VoxDroid/VoxSpace) · [PyExe-Builder](https://github.com/VoxDroid/PyExe-Builder) · [bldrx](https://github.com/VoxDroid/bldrx) · [Task-Tracker-Pro](https://github.com/VoxDroid/Task-Tracker-Pro) · [Izel](https://github.com/VoxDroid/izel)</sub>
+<table>
+  <tr><td><b><a href="https://github.com/VoxDroid/PawchiveDownloader">Pawchive Downloader</a></b><br><sub>Rust, Tauri, Svelte</sub></td><td>Posts, attachments and whole creators from Pawchive, Kemono and Coomer, on desktop and Android.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/Galamay">Galamay</a></b><br><sub>Rust, Tauri, Svelte</sub></td><td>Turns web AI chats like ChatGPT and Gemini into agents on your computer, and asks you first.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a></b><br><sub>Python</sub></td><td>The PyQt6 app that started it all. Legacy, succeeded by Pawchive Downloader.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/ppe-guard">PPE Guard</a></b><br><sub>Python, YOLO26</sub></td><td>Checks every worker on a construction site camera for a hard hat, vest and mask, in real time.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/izel">Izel</a></b><br><sub>Rust, LLVM</sub></td><td>A compiled systems language with algebraic effects and proof-carrying witnesses.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/Eventra">Eventra</a></b><br><sub>PHP, Laravel</sub></td><td>Event management, venue scheduling and approval workflows for organizations.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/krnr">krnr</a></b><br><sub>Go</sub></td><td>A local-first registry and versioned runner for your command sets, with a terminal workbench.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/bldrx">bldrx</a></b><br><sub>Python</sub></td><td>Scaffolds reusable CI/CD, lint, license and project templates, the same way every time.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/CycleOne">CycleOne</a></b><br><sub>Swift</sub></td><td>A private period and cycle tracker: no cloud, no account, no subscription.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/PyExe-Builder">PyExe-Builder</a></b><br><sub>Python</sub></td><td>Packages Python scripts into standalone executables, from a workbench or the command line.</td></tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/poster/h-certified.dark.svg">
