@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import {
   useEffect,
   useRef,
@@ -37,6 +38,36 @@ export function EditionSwitcher({ current }: { current: Edition }) {
   const [, startTransition] = useTransition();
   const waiting = useRef<Waiting | null>(null);
   const [announcement, setAnnouncement] = useState("");
+  const [tucked, setTucked] = useState(false);
+
+  // On small screens the bar covers a good part of the page, so it slides away while the visitor
+  // scrolls down and returns when they scroll up (globals.css applies it to small screens only).
+  // A new page always starts with the bar out: the jump to its top is not the visitor scrolling.
+  const pathname = usePathname();
+  const [tuckedOn, setTuckedOn] = useState(pathname);
+  if (tuckedOn !== pathname) {
+    setTuckedOn(pathname);
+    setTucked(false);
+  }
+  useEffect(() => {
+    let last = window.scrollY;
+    const settledAt = performance.now() + 700;
+    function onScroll() {
+      const y = window.scrollY;
+      if (performance.now() < settledAt) {
+        last = y;
+        return;
+      }
+      const end =
+        y + window.innerHeight >= document.documentElement.scrollHeight - 120;
+      if (y < 80 || end) setTucked(false);
+      else if (Math.abs(y - last) < 8) return;
+      else setTucked(y > last);
+      last = y;
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [pathname]);
 
   useEffect(() => {
     const w = waiting.current;
@@ -64,17 +95,13 @@ export function EditionSwitcher({ current }: { current: Edition }) {
 
     const apply = () =>
       new Promise<void>((resolve) => {
-        const done = () => {
-          if (waiting.current?.resolve === done) waiting.current = null;
-          resolve();
-        };
-        waiting.current = { target, resolve: done };
+        waiting.current = { target, resolve };
         startTransition(async () => {
           await setEdition(data);
         });
-        // Never hold the page frozen if the server is slow.
+        // Never hold the page frozen if the server is slow; the switch is still announced when it lands.
         window.setTimeout(() => {
-          done();
+          resolve();
           setPendingEdition(null);
         }, 4000);
       });
@@ -99,7 +126,7 @@ export function EditionSwitcher({ current }: { current: Edition }) {
   }
 
   return (
-    <div className="switcher">
+    <div className="switcher" data-tucked={tucked || undefined}>
       <form action={setEdition} onSubmit={onSubmit}>
         <fieldset>
           <legend>Edition</legend>

@@ -3,10 +3,6 @@
     924,
     924
   ],
-  "/project_images/Advanced-Tab-Manager.png": [
-    500,
-    500
-  ],
   "/project_images/AutoTable.png": [
     512,
     512
@@ -35,13 +31,25 @@
     1024,
     1024
   ],
+  "/project_images/Event-Management-System.png": [
+    512,
+    512
+  ],
   "/project_images/Eventra.png": [
     4096,
     4096
   ],
+  "/project_images/Galamay.png": [
+    512,
+    512
+  ],
   "/project_images/ImageBinder.png": [
     1280,
     640
+  ],
+  "/project_images/Izel.png": [
+    512,
+    512
   ],
   "/project_images/Java-Quiz-App.png": [
     500,
@@ -55,6 +63,14 @@
     500,
     500
   ],
+  "/project_images/PPE-Guard.png": [
+    512,
+    512
+  ],
+  "/project_images/PawchiveDownloader.png": [
+    512,
+    512
+  ],
   "/project_images/PyExe.png": [
     500,
     500
@@ -62,6 +78,10 @@
   "/project_images/Shibaccus-Web.png": [
     500,
     500
+  ],
+  "/project_images/Tabloom.png": [
+    512,
+    512
   ],
   "/project_images/TaskTrackerPro.png": [
     512,
@@ -134,26 +154,6 @@
   "/project_screenshots/A300S/A300S-4.png": [
     1130,
     706
-  ],
-  "/project_screenshots/ATM/atm-1.png": [
-    1100,
-    956
-  ],
-  "/project_screenshots/ATM/atm-2.png": [
-    1098,
-    951
-  ],
-  "/project_screenshots/ATM/atm-3.png": [
-    1099,
-    956
-  ],
-  "/project_screenshots/ATM/atm-4.png": [
-    1095,
-    953
-  ],
-  "/project_screenshots/ATM/atm-5.png": [
-    1103,
-    952
   ],
   "/project_screenshots/AutoTable/at-1.png": [
     3730,
@@ -267,6 +267,30 @@
     1320,
     2868
   ],
+  "/project_screenshots/Event-Management-System/ems-1.webp": [
+    1600,
+    841
+  ],
+  "/project_screenshots/Event-Management-System/ems-2.webp": [
+    1600,
+    841
+  ],
+  "/project_screenshots/Event-Management-System/ems-3.webp": [
+    1600,
+    841
+  ],
+  "/project_screenshots/Galamay/galamay-1.webp": [
+    1600,
+    1114
+  ],
+  "/project_screenshots/Galamay/galamay-2.webp": [
+    1600,
+    1486
+  ],
+  "/project_screenshots/Galamay/galamay-3.webp": [
+    1600,
+    1114
+  ],
   "/project_screenshots/JavaQA/JQA-1.png": [
     868,
     746
@@ -311,6 +335,30 @@
     776,
     716
   ],
+  "/project_screenshots/PPE-Guard/ppe-1.webp": [
+    1440,
+    900
+  ],
+  "/project_screenshots/PPE-Guard/ppe-2.webp": [
+    1440,
+    900
+  ],
+  "/project_screenshots/PPE-Guard/ppe-3.webp": [
+    1440,
+    900
+  ],
+  "/project_screenshots/PawchiveDownloader/pawchive-1.webp": [
+    1600,
+    1000
+  ],
+  "/project_screenshots/PawchiveDownloader/pawchive-2.webp": [
+    1600,
+    1000
+  ],
+  "/project_screenshots/PawchiveDownloader/pawchive-3.webp": [
+    1600,
+    1000
+  ],
   "/project_screenshots/Shibaccus/s_home_d.png": [
     1920,
     1080
@@ -334,6 +382,18 @@
   "/project_screenshots/Shibaccus/s_services_w.png": [
     1920,
     1080
+  ],
+  "/project_screenshots/Tabloom/tabloom-1.webp": [
+    1600,
+    1023
+  ],
+  "/project_screenshots/Tabloom/tabloom-2.webp": [
+    1600,
+    1023
+  ],
+  "/project_screenshots/Tabloom/tabloom-3.webp": [
+    1600,
+    1023
   ],
   "/project_screenshots/VOXHASH/vh-1.png": [
     853,

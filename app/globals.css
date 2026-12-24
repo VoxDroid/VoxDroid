@@ -5,6 +5,13 @@
 }
 
 html {
+  /*
+   * Page scale: on very wide windows the whole print is enlarged instead of leaving 12px type on a
+   * wall-sized sheet. Viewport units inside a zoomed page must be divided by it.
+   */
+  --scale: 1;
+  /* Room each page leaves at its foot for the fixed edition switcher. */
+  --switcher-room: 92px;
   background: #ede8dd;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -15,8 +22,6 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  /* Room for the fixed edition switcher. */
-  padding-bottom: 88px;
 }
 
 img,
@@ -175,12 +180,43 @@ html[data-edition="sun-print"] {
   margin-left: -3px;
 }
 @media (max-width: 560px) {
+  .switcher {
+    transition: translate 260ms cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  .switcher[data-tucked]:not(:focus-within) {
+    translate: 0 calc(100% + 24px);
+  }
   .switcher legend {
     display: none;
   }
   .switcher button {
-    padding: 0 10px;
+    padding: 0 9px;
+    gap: 6px;
     font-size: 12px;
+    letter-spacing: 0;
+  }
+}
+@media (max-width: 380px) {
+  .switcher form {
+    padding: 4px;
+  }
+  .switcher button {
+    padding: 0 7px;
+  }
+}
+@media (max-width: 345px) {
+  .switcher-swatch {
+    display: none;
+  }
+}
+@media (min-width: 2400px) {
+  html {
+    --scale: 1.25;
+  }
+}
+@media (min-width: 3400px) {
+  html {
+    --scale: 1.7;
   }
 }
 @media print {
@@ -191,9 +227,6 @@ html[data-edition="sun-print"] {
   html,
   body {
     background: #fff !important;
-  }
-  body {
-    padding-bottom: 0;
   }
   /* Inks, highlighter and cyanotype fields are part of the design, so print them as shown. */
   * {
@@ -299,6 +332,9 @@ html[data-switching="sun-print"]::view-transition-new(root) {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .switcher {
+    transition: none;
   }
   ::view-transition-group(*),
   ::view-transition-old(*),

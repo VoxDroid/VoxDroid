@@ -76,12 +76,12 @@ for (const edition of EDITIONS) {
       const problems = watchPage(page, baseURL!);
       const res = await page.goto("/projects");
       expect(res?.status()).toBe(200);
-      await expect(page.locator("[data-project]")).toHaveCount(31);
+      await expect(page.locator("[data-project]")).toHaveCount(35);
       await expect(
         page.getByRole("search", { name: "Filter projects" }),
       ).toBeVisible();
       await expect(
-        page.getByRole("status").filter({ hasText: /31 projects/ }),
+        page.getByRole("status").filter({ hasText: /35 projects/ }),
       ).toBeVisible();
       await settle(page);
       expect(await horizontalOverflow(page)).toBeLessThanOrEqual(0);

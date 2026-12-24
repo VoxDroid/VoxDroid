@@ -62,7 +62,7 @@ export function Cv({ data }: { data: CvData }) {
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </li>
           <li>
-            <a href={siteUrl}>{siteUrl.replace(/^https?:\/\//, "")}</a>
+            <a href={siteUrl}>{siteUrl.replace(/^https?:\/\/(www\.)?/, "")}</a>
           </li>
           {site.links.map((l) => (
             <li key={l.href}>

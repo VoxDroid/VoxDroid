@@ -40,8 +40,8 @@ jobs:
       - name: Type-check
         run: npm run type-check
 
-      - name: Unit tests
-        run: npm run test
+      - name: Unit tests, which must reach all of the code
+        run: npm run test:coverage
 
       - name: Build
         run: npm run build

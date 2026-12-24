@@ -4,8 +4,10 @@ import rehypeRaw from "rehype-raw";
 import rehypeSanitize from "rehype-sanitize";
 import rehypeSlug from "rehype-slug";
 import remarkGfm from "remark-gfm";
+import { ReadmeImage } from "@/components/ReadmeImage";
 import { resolveReadmeUrl } from "@/lib/markdown-urls";
 import rehypeLabelLinks from "@/lib/rehype-label-links";
+import { plainMathText } from "@/lib/readme-math";
 import remarkAlerts from "@/lib/remark-alerts";
 
 type Props = {
@@ -58,16 +60,7 @@ export function Markdown({ children, className, repo }: Props) {
     },
     img: ({ node: _node, src, alt, width, height }) =>
       typeof src === "string" && src ? (
-        // README images come from many hosts with unknown sizes, so they cannot go through next/image.
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          src={src}
-          alt={alt ?? ""}
-          width={width}
-          height={height}
-          loading="lazy"
-          decoding="async"
-        />
+        <ReadmeImage src={src} alt={alt ?? ""} width={width} height={height} />
       ) : null,
   };
   return (
@@ -89,7 +82,7 @@ export function Markdown({ children, className, repo }: Props) {
               : ""
         }
       >
-        {children}
+        {plainMathText(children)}
       </ReactMarkdown>
     </div>
   );

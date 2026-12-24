@@ -5,9 +5,8 @@ import { site } from "@/content/site";
 import { editions } from "@/editions";
 import { getEdition } from "@/lib/edition-server";
 import { allFontVariables } from "@/lib/fonts";
+import { SITE_URL } from "@/lib/site-url";
 import "./globals.css";
-
-const SITE_URL = process.env.SITE_URL ?? "https://voxdroid.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

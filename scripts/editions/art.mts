@@ -170,7 +170,7 @@ async function logo(src: string, out: string, seed: number) {
     mask.data[
       Math.min(S - 1, Math.round(v * (S - 1))) * S +
         Math.min(S - 1, Math.round(u * (S - 1)))
-    ] ?? 0;
+    ]!;
   const key = halftoneLayer(
     S,
     7,
@@ -190,7 +190,7 @@ async function logo(src: string, out: string, seed: number) {
   write(
     path.join(out, "xerox.webp"),
     await webp(
-      toner(S, S, (x, y) => 1 - (mask.data[y * S + x] ?? 0), rndX, {
+      toner(S, S, (x, y) => 1 - mask.data[y * S + x]!, rndX, {
         grit: 0.34,
         specks: 0.0012,
       }),
@@ -205,7 +205,7 @@ async function logo(src: string, out: string, seed: number) {
   const padded = new Float32Array(T * T);
   for (let y = 0; y < S; y++)
     for (let x = 0; x < S; x++)
-      padded[(y + off) * T + x + off] = mask.data[y * S + x] ?? 0;
+      padded[(y + off) * T + x + off] = mask.data[y * S + x]!;
   const object = await blur({ width: T, height: T, data: padded }, 1.4);
   // A dense coat and a firm silhouette, so the white shape reads like a real photogram. Two tones:
   // the outline prints pale and the darker parts of the mark print fully white, so badges keep their detail.
@@ -217,7 +217,7 @@ async function logo(src: string, out: string, seed: number) {
     await webp(
       exposure(
         emulsion,
-        (_x, _y, i) => 1 - 0.97 * tones(object.data[i] ?? 0),
+        (_x, _y, i) => 1 - 0.97 * tones(object.data[i]!),
         rndC,
         70,
       ),
@@ -266,8 +266,7 @@ async function measureLogos() {
     const src = path.join(root, "public", data.logo);
     if (!fs.existsSync(src)) continue;
     const meta = await sharp(src).metadata();
-    if (meta.width && meta.height && isSquareEnough(meta.width, meta.height))
-      squareLogos.add(src);
+    if (isSquareEnough(meta.width, meta.height)) squareLogos.add(src);
   }
 }
 
@@ -374,8 +373,6 @@ async function recordImageSizes() {
     if (!fs.existsSync(file))
       throw new Error(`${p} is named in content but does not exist`);
     const meta = await sharp(file).metadata();
-    if (!meta.width || !meta.height)
-      throw new Error(`${p} has no readable size`);
     sizes[p] = [meta.width, meta.height];
   }
   const out = path.join(root, "data/image-sizes.json");

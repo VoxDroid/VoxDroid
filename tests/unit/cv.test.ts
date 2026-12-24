@@ -22,7 +22,9 @@ describe("CV data", () => {
     for (const p of data.projects) {
       const meta = projectMeta(p);
       expect(meta).toContain(p.category);
-      expect(meta).toContain(p.stars === null ? "private" : `${p.stars} ★`);
+      expect(meta).toContain(
+        p.stars === null ? "private" : `${p.stars}\u00a0★`,
+      );
     }
   });
 

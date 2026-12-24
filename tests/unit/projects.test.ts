@@ -135,6 +135,55 @@ describe("buildProjects", () => {
     expect(projects[1]!.art).toBe(false);
   });
 
+  it("shows a legacy project as legacy, however recent its last push", () => {
+    const [alpha] = buildProjects({
+      files: [
+        file(
+          "alpha",
+          'repo: "Owner/Alpha"\nname: "Alpha"\ncategory: "CLI Tool"\nlegacy: true',
+        ),
+      ],
+      snapshot: snapshot([repo("Alpha")]),
+      art: {},
+      now: NOW,
+    });
+    expect(alpha!.status).toBe("legacy");
+  });
+
+  it("shows the language the file names over GitHub's byte count", () => {
+    const [alpha] = buildProjects({
+      files: [
+        file(
+          "alpha",
+          'repo: "Owner/Alpha"\nname: "Alpha"\ncategory: "CLI Tool"\nlanguage: "Zig"',
+        ),
+      ],
+      snapshot: snapshot([repo("Alpha")]),
+      art: {},
+      now: NOW,
+    });
+    expect(alpha!.language).toBe("Zig");
+  });
+
+  it("copes with a repo GitHub knows little or nothing about", () => {
+    const projects = buildProjects({
+      files: [
+        file("gone", 'repo: "Owner/Gone"\nname: "Gone"\ncategory: "Other"'),
+        file("blank", 'repo: "Owner/Blank"\nname: "Blank"\ncategory: "Other"'),
+      ],
+      snapshot: snapshot([
+        repo("Blank", { language: "" }),
+        repo("Found", { language: "" }),
+      ]),
+      art: {},
+      now: NOW,
+    });
+    const bySlug = (slug: string) => projects.find((p) => p.slug === slug)!;
+    expect(bySlug("gone")).toMatchObject({ summary: "", stars: null });
+    expect(bySlug("blank").language).toBeNull();
+    expect(bySlug("found").language).toBeNull();
+  });
+
   it("adds repos found by topic that no file names", () => {
     const projects = buildProjects({
       files: [],
@@ -233,6 +282,16 @@ describe("buildProjects", () => {
 });
 
 describe("compareProjects", () => {
+  it("falls back to stars when two projects share a rank", () => {
+    const rank = (name: string, stars: number) =>
+      ({ name, featured: 1, stars }) as Project;
+    expect(
+      [rank("few", 1), rank("many", 9)]
+        .sort(compareProjects)
+        .map((x) => x.name),
+    ).toEqual(["many", "few"]);
+  });
+
   const p = (name: string, featured: number | null, stars: number | null) =>
     ({ name, featured, stars }) as Project;
   it("orders featured by rank, then stars, then name", () => {
@@ -243,6 +302,7 @@ describe("compareProjects", () => {
       p("y", 1, 0),
       p("c", null, 9),
       p("d", null, null),
+      p("e", null, null),
     ];
     expect(list.sort(compareProjects).map((x) => x.name)).toEqual([
       "y",
@@ -251,6 +311,7 @@ describe("compareProjects", () => {
       "a",
       "b",
       "d",
+      "e",
     ]);
   });
 });

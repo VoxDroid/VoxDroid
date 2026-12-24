@@ -17,9 +17,9 @@ export function resolveReadmeUrl(
   // readmePath is "owner/name/path/to/README.md"; the folder inside the repo is what matters.
   const inRepo = ctx.readmePath.split("/").slice(2, -1);
   const segments = value.startsWith("/") ? [] : [...inRepo];
-  const [beforeHash = "", ...hashParts] = value.replace(/^\//, "").split("#");
-  const [pathOnly = "", query] = beforeHash.split("?");
-  for (const part of pathOnly.split("/")) {
+  const [beforeHash, ...hashParts] = value.replace(/^\//, "").split("#");
+  const [pathOnly, query] = beforeHash!.split("?");
+  for (const part of pathOnly!.split("/")) {
     if (part === "" || part === ".") continue;
     if (part === "..") segments.pop();
     else segments.push(decodeURIComponentSafe(part));

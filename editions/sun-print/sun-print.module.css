@@ -15,7 +15,11 @@
 
   position: relative;
   isolation: isolate;
-  min-height: 100vh;
+  zoom: var(--scale);
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh / var(--scale));
+  padding-bottom: var(--switcher-room);
   overflow-x: clip;
   background: var(--rag);
   color: var(--ink);
@@ -46,9 +50,16 @@
   opacity: 0.16;
 }
 .wrap {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 clamp(18px, 3vw, 40px);
+}
+.wrap > main {
+  flex: 1 0 auto;
 }
 .mono {
   font-family: var(--mono);
@@ -84,6 +95,8 @@
 }
 .home {
   composes: mono;
+  display: inline-block;
+  padding: 6px 0;
   text-decoration: none;
   color: var(--ink) !important;
 }
@@ -99,6 +112,7 @@
 }
 .plates a {
   display: inline-block;
+  min-width: 24px;
   padding: 8px 0;
   text-decoration: none;
 }
@@ -125,7 +139,7 @@
 .title {
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(96px, 15vw, 232px);
+  font-size: clamp(min(96px, 25vw), 15vw, 232px);
   line-height: 0.82;
   letter-spacing: -0.02em;
 }
@@ -216,7 +230,7 @@
 /* ---------- measurements ---------- */
 .measures {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   border-top: 1px solid var(--ink);
   border-bottom: 1px solid var(--ink);
   list-style: none;
@@ -225,10 +239,12 @@
 }
 .measure {
   padding: 26px 22px 22px;
-  border-right: 1px solid var(--rule);
   display: flex;
   flex-direction: column-reverse;
   justify-content: flex-end;
+}
+.measure + .measure {
+  border-left: 1px solid var(--rule);
 }
 .measureValue {
   font-family: var(--serif);
@@ -251,7 +267,7 @@
 }
 .observations {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 36px 56px;
   padding: 40px 0 16px;
 }
@@ -297,9 +313,11 @@
   margin: 10px 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 4px 18px;
+  grid-template-columns: repeat(2, auto);
+  justify-content: space-between;
+  gap: 4px 14px;
   font-size: 15px;
+  white-space: nowrap;
 }
 .spectrumKey span {
   display: inline-block;
@@ -422,9 +440,9 @@
   font-family: var(--serif);
   font-weight: 400;
   font-style: italic;
-  font-size: 32px;
+  font-size: 29px;
   line-height: 1.05;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 .plateName a {
   color: var(--ink) !important;
@@ -520,6 +538,17 @@
 .rings svg {
   width: 100%;
   height: auto;
+}
+.ringYear {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 700;
+  fill: var(--ink);
+  /* A halo of bare paper keeps the year legible across the rings. */
+  paint-order: stroke;
+  stroke: var(--rag);
+  stroke-width: 5px;
+  stroke-linejoin: round;
 }
 .phases {
   list-style: none;
@@ -652,6 +681,9 @@
 }
 .page .letterPanel a {
   color: var(--on-blue);
+}
+.writeTitle {
+  font-size: clamp(34px, min(12.2vw, 40px + 4.6vw), 112px);
 }
 .email {
   font-family: var(--serif);
@@ -1284,5 +1316,138 @@
   .wrap {
     max-width: none;
     padding: 0;
+  }
+}
+
+/* ---------- the ten lead plates on the home page ---------- */
+@media (min-width: 1180px) {
+  .leadPlates {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 44px 24px;
+  }
+}
+@media (max-width: 1179.98px) {
+  /* Lying plates: the photogram on the left, its label on the right. */
+  .leadPlates {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+  .leadPlates .plate {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 0;
+    align-items: stretch;
+    background: var(--label);
+  }
+  .leadPlates .photogram {
+    align-self: center;
+  }
+}
+
+/* ---------- narrower pages ---------- */
+/* Tablets: the cover stays side by side, and the growth rings lie next to their phases. */
+@media (min-width: 700px) and (max-width: 1060px) {
+  .cover {
+    flex-wrap: nowrap;
+    gap: 40px;
+  }
+  .coverText {
+    flex: 1 1 0;
+  }
+  .mount {
+    flex: 0 0 40%;
+  }
+  .title {
+    font-size: clamp(96px, 14.4vw, 150px);
+  }
+  .rings {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-rows: auto 1fr;
+    gap: 14px 40px;
+    max-width: none;
+  }
+  .phases {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
+@media (max-width: 1100px) {
+  .observations {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .observations > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 860px) {
+  .measures {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .measure:nth-child(odd) {
+    border-left: none;
+  }
+  .measure:nth-child(n + 3) {
+    border-top: 1px solid var(--rule);
+  }
+}
+@media (max-width: 767.98px) {
+  .leadPlates {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  /* The headliner keeps a full-size plate. */
+  .leadPlates .plate:first-child {
+    display: flex;
+    gap: 14px;
+    background: none;
+  }
+  .leadPlates .plate:first-child .photogram {
+    align-self: stretch;
+  }
+}
+@media (max-width: 700px) {
+  .observations {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .measure {
+    padding: 18px 12px 16px;
+  }
+  .measureValue {
+    font-size: 58px;
+  }
+  .measureNote {
+    font-size: 12px;
+  }
+  .practiceBody {
+    padding-left: 0;
+  }
+  .filterBar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 16px;
+  }
+  .filterField:first-of-type {
+    grid-column: 1 / -1;
+  }
+  .detailFacts {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr));
+  }
+}
+@media screen and (max-width: 720px) {
+  .cvSheet {
+    padding: 30px 20px 36px;
+  }
+}
+@media print {
+  .page,
+  .wrap {
+    display: block;
+  }
+  .page {
+    zoom: 1;
+    padding-bottom: 0;
   }
 }

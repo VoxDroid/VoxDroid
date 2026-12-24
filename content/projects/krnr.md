@@ -2,6 +2,6 @@
 repo: "VoxDroid/krnr"
 name: "krnr"
 category: "CLI Tool"
-featured: 5
+featured: 7
 logo: "/project_images/krnr.png"
 ---

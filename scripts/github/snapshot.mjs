@@ -226,14 +226,18 @@ const EVENT_TEXT = {
 };
 
 async function loadActivity() {
-  const events = (await rest(`users/${login}/events/public?per_page=60`)) ?? [];
+  const events =
+    (await rest(`users/${login}/events/public?per_page=100`)) ?? [];
+  // The API returns events roughly, not strictly, newest first.
+  events.sort((a, b) => b.created_at.localeCompare(a.created_at));
   const items = [];
+  const seen = new Set(); // one line per repo, kind and day, however many pushes there were
   for (const e of events) {
     const text = EVENT_TEXT[e.type]?.(e);
     if (!text) continue;
     const day = e.created_at.slice(0, 10);
-    const last = items[items.length - 1];
-    if (last && last.text === text && last.date === day) continue; // collapse repeats on the same day
+    if (seen.has(`${day} ${text}`)) continue;
+    seen.add(`${day} ${text}`);
     items.push({ date: day, text, url: `https://github.com/${e.repo.name}` });
     if (items.length >= 10) break;
   }

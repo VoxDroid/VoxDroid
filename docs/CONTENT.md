@@ -19,6 +19,8 @@ logo: "/project_images/krnr.png" # optional: square-ish image under public/
 artwork: false # optional: never turn the logo into print artwork
 demo: "https://..." # optional
 private: true # optional: no source link, README or GitHub data
+language: "Rust" # optional: when GitHub counts another language as the main one
+legacy: true # optional: replaced by newer work, shown as "Legacy"
 screenshots: # optional: images under public/
   - "/project_screenshots/krnr/1.png"
 ---
@@ -51,7 +53,8 @@ Profile, about, skills, education, services and FAQ text live in `content/site.t
 
 ## Checks
 
-`npm run verify` runs formatting, lint, types, unit tests, the production build and the
+`npm run verify` runs formatting, lint, types, unit tests (which must reach every line, branch and
+function: `npm run test:coverage`), the production build and the
 end-to-end tests (Chrome). The pre-commit hooks run the same steps.
 
 ## CV

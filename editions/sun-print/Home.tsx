@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { InkMask } from "@/components/InkMask";
+import { SoftName } from "@/components/SoftName";
 import {
   artPaths,
   CYAN_PANEL,
@@ -229,7 +230,7 @@ function Plates({
           </Link>
         </p>
       </div>
-      <ul className={s.plateGrid}>
+      <ul className={`${s.plateGrid} ${s.leadPlates}`}>
         {featured.map((p, i) => (
           <li key={p.slug} className={s.plate}>
             <Photogram p={p} />
@@ -240,11 +241,15 @@ function Plates({
               <div className={s.plateTop}>
                 <span>PLATE {roman(i + 2).toUpperCase()}</span>
                 <span>
-                  {p.stars !== null ? `★ ${formatNumber(p.stars)}` : "private"}
+                  {p.stars !== null
+                    ? `★\u00a0${formatNumber(p.stars)}`
+                    : "private"}
                 </span>
               </div>
               <h3 className={s.plateName}>
-                <Link href={`/projects/${p.slug}`}>{p.name}</Link>
+                <Link href={`/projects/${p.slug}`}>
+                  <SoftName name={p.name} />
+                </Link>
               </h3>
               <p className={s.plateGenus}>
                 Genus: {p.category}
@@ -402,22 +407,10 @@ function FieldNotes({ site }: Pick<HomeData, "site">) {
               strokeWidth="1"
               strokeDasharray="2 4"
             />
-            <text
-              x="206"
-              y="196"
-              fontFamily="var(--mono)"
-              fontSize="11"
-              fill="var(--ink)"
-            >
+            <text x="206" y="196" className={s.ringYear}>
               {startYear}
             </text>
-            <text
-              x="352"
-              y="150"
-              fontFamily="var(--mono)"
-              fontSize="11"
-              fill="var(--ink)"
-            >
+            <text x="352" y="150" className={s.ringYear}>
               {endYear}
             </text>
           </svg>
@@ -510,11 +503,7 @@ function Correspondence({ site }: Pick<HomeData, "site">) {
           <InkMask src={CYAN_PANEL} ink="var(--blue)" />
           <div className={s.letterInner}>
             <p className={s.mono}>Plate V · echo $COLLABORATION_STATUS</p>
-            <h2
-              id="write-title"
-              className={s.h2}
-              style={{ fontSize: "clamp(58px, 7.4vw, 112px)" }}
-            >
+            <h2 id="write-title" className={`${s.h2} ${s.writeTitle}`}>
               Correspondence
             </h2>
             <p style={{ maxWidth: "48ch", fontSize: 18 }}>

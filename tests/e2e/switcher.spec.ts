@@ -78,6 +78,36 @@ test.describe("edition switcher", () => {
     expect(problems).toEqual([]);
   });
 
+  test("on phones it makes room while scrolling down and comes back", async ({
+    page,
+  }, info) => {
+    test.skip(info.project.name !== "mobile", "small screens only");
+    const button = page.getByRole("button", { name: "Two Inks" });
+    await page.goto("/");
+    await expect(button).toBeInViewport();
+    await page.waitForTimeout(800);
+    const scrollTo = (top: number) =>
+      page.evaluate(
+        (y) => window.scrollTo({ top: y, behavior: "instant" }),
+        top,
+      );
+    await scrollTo(1200);
+    await scrollTo(1600);
+    await expect(button).not.toBeInViewport();
+    await scrollTo(1300);
+    await expect(button).toBeInViewport();
+
+    // Leaving while it is tucked away: the next page starts with it in view.
+    await scrollTo(1700);
+    await expect(button).not.toBeInViewport();
+    await page
+      .getByRole("link", { name: /KemonoDownloader/i })
+      .first()
+      .click();
+    await expect(page).toHaveURL(/kemonodownloader$/);
+    await expect(button).toBeInViewport();
+  });
+
   test("a shared ?edition= link opens that edition and tidies the URL", async ({
     page,
     context,

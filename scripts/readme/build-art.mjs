@@ -47,21 +47,23 @@ function findChrome() {
   return hit;
 }
 
+// Looked up before anything starts, so a missing browser leaves no server or profile behind.
+const chrome = findChrome();
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), "readme-art-"));
 let browser,
-  profile,
   saved = 0;
 function finish(code, message) {
   console.log(message);
-  if (browser) browser.kill();
+  browser.kill();
   server.close();
-  if (profile)
-    setTimeout(() => {
-      try {
-        fs.rmSync(profile, { recursive: true, force: true });
-      } catch {}
-      process.exit(code);
-    }, 500);
-  else process.exit(code);
+  setTimeout(() => {
+    try {
+      fs.rmSync(profile, { recursive: true, force: true });
+    } catch {
+      // The browser may still hold a file; the system clears its temporary folder.
+    }
+    process.exit(code);
+  }, 500);
 }
 
 const server = http.createServer((req, res) => {
@@ -114,9 +116,8 @@ const server = http.createServer((req, res) => {
 
 server.listen(0, "127.0.0.1", () => {
   const port = server.address().port;
-  profile = fs.mkdtempSync(path.join(os.tmpdir(), "readme-art-"));
   browser = spawn(
-    findChrome(),
+    chrome,
     [
       "--headless=new",
       "--disable-gpu",

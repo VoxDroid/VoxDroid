@@ -17,13 +17,20 @@
 
   position: relative;
   isolation: isolate;
-  min-height: 100vh;
+  zoom: var(--scale);
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh / var(--scale));
+  padding-bottom: var(--switcher-room);
   overflow-x: clip;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--text);
   font-size: 17px;
   line-height: 1.55;
+}
+.page > main {
+  flex: 1 0 auto;
 }
 .page a {
   color: var(--ink);
@@ -103,6 +110,7 @@
 }
 .contents a {
   display: inline-block;
+  min-width: 24px;
   padding: 10px 0;
   text-decoration: none;
   font-family: var(--mono);
@@ -125,6 +133,9 @@
 .portrait {
   grid-column: 5 / 13;
   grid-row: 1 / 3;
+  justify-self: end;
+  /* Tall screens get the full bleed; the print never grows past the window. */
+  width: min(100% + var(--gutter), 105vh / var(--scale));
   margin-right: calc(-1 * var(--gutter));
   position: relative;
   aspect-ratio: 1;
@@ -162,11 +173,11 @@
   mix-blend-mode: multiply;
 }
 .titleA {
-  font-size: clamp(130px, 27vw, 430px);
+  font-size: max(130px, min(27vw, 48vh) / var(--scale));
   color: var(--ink-a);
 }
 .titleB {
-  font-size: clamp(100px, 20.6vw, 330px);
+  font-size: max(100px, min(20.6vw, 36.6vh) / var(--scale));
   color: var(--ink-b-type);
   margin-left: 0.1em;
 }
@@ -180,6 +191,9 @@
   flex-direction: column;
   gap: 16px;
   padding-top: 28px;
+}
+.coverText > :first-child {
+  max-width: 34ch;
 }
 .intro {
   font-size: clamp(20px, 1.7vw, 25px);
@@ -211,6 +225,13 @@
   }
   .title {
     margin-top: -38%;
+  }
+  /* Stacked, the cover scrolls anyway, so the title follows the width alone. */
+  .titleA {
+    font-size: max(130px, 27vw);
+  }
+  .titleB {
+    font-size: max(100px, 20.6vw);
   }
   .fig {
     display: none;
@@ -274,7 +295,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
-  gap: 24px 8px;
+  gap: 36px clamp(28px, 3.6vw, 64px);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -282,11 +303,12 @@
 .bigStat {
   display: flex;
   flex-direction: column-reverse;
-  margin-right: 0.3em;
+  /* Clears the comma of a four-figure number. */
+  gap: clamp(16px, 1.8vw, 26px);
 }
 .bigValue {
   font-family: var(--display);
-  font-size: clamp(96px, 14vw, 220px);
+  font-size: clamp(96px, 14vw, 260px);
   line-height: 0.82;
   mix-blend-mode: multiply;
 }
@@ -303,7 +325,7 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 10px 0 0 4px;
+  padding-left: 4px;
 }
 .bigNote {
   display: block;
@@ -315,9 +337,39 @@
 .ledger {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 32px 48px;
   margin-top: 48px;
+}
+@media (max-width: 1100px) {
+  .bigStats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  .bigValue {
+    font-size: clamp(64px, 18.5vw, 190px);
+  }
+  .ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ledger > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  .activity {
+    columns: 2;
+    column-gap: 48px;
+  }
+  .activity li {
+    break-inside: avoid;
+  }
+}
+@media (max-width: 700px) {
+  .ledger {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 .ledgerTitle {
   font-family: var(--mono);
@@ -425,12 +477,14 @@
 /* ---------- line-up ---------- */
 .lineup {
   position: relative;
+  --frame: clamp(10px, 1.6vw, 24px);
+  --bill-pad: calc(var(--frame) + clamp(16px, 2vw, 30px));
   background: var(--ink-b);
-  padding: 56px var(--gutter) 64px;
+  padding: 56px var(--bill-pad) 64px;
 }
 .lineupFrame {
   position: absolute;
-  inset: 22px 24px;
+  inset: var(--frame);
   border: 3px solid var(--ink-a);
   mix-blend-mode: multiply;
   transform: translate(calc(-1 * var(--shift)), var(--shift));
@@ -458,15 +512,24 @@
 .headliner a {
   display: inline-block;
   font-family: var(--display);
-  font-size: clamp(44px, 11.4vw, 172px);
-  line-height: 0.92;
+  /* Anton capitals run about half an em, so the name always fills one line and never breaks. */
+  font-size: min(
+    (100vw / var(--scale) - 2 * var(--bill-pad)) / (var(--chars, 12) * 0.51),
+    190px
+  );
+  line-height: 0.96;
+  white-space: nowrap;
   color: var(--overprint);
   text-decoration: none;
-  overflow-wrap: anywhere;
+}
+/* Hovering an act knocks the second ink out of register. */
+.headliner a,
+.act {
+  transition: text-shadow 160ms ease-out;
 }
 .headliner a:hover,
 .act:hover {
-  color: var(--ink);
+  text-shadow: 0.045em 0.035em 0 rgb(255 251 244 / 0.75);
 }
 .headMeta {
   font-family: var(--mono);
@@ -479,17 +542,18 @@
 .stages {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-  gap: 28px 40px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 28px clamp(18px, 2.8vw, 40px);
   text-align: center;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 .stage {
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 6px;
   border-top: 2px solid var(--ink);
   padding-top: 12px;
 }
@@ -506,16 +570,18 @@
   line-height: 1.02;
   color: var(--overprint);
   text-decoration: none;
-  overflow-wrap: anywhere;
+  /* A long name shrinks to its stage instead of breaking. */
+  font-size: min(var(--act), 100cqi / (var(--chars, 10) * 0.51));
+  white-space: nowrap;
 }
 .actL {
-  font-size: clamp(40px, 5vw, 76px);
+  --act: clamp(40px, 5vw, 76px);
 }
 .actM {
-  font-size: clamp(30px, 3.6vw, 54px);
+  --act: clamp(30px, 3.6vw, 54px);
 }
 .actS {
-  font-size: clamp(26px, 2.8vw, 40px);
+  --act: clamp(26px, 2.8vw, 40px);
 }
 .page .lineup a {
   color: var(--overprint);
@@ -605,10 +671,11 @@
 .quote {
   position: relative;
   font-family: var(--display);
-  font-size: clamp(60px, 8vw, 128px);
-  line-height: 0.9;
+  font-size: clamp(54px, 8vw, 128px);
+  line-height: 1.02;
   color: var(--ink-a);
   mix-blend-mode: multiply;
+  text-wrap: balance;
 }
 .qa {
   flex: 1 1 460px;
@@ -624,13 +691,17 @@
   margin-bottom: 4px;
 }
 .liner {
+  /* Balanced columns, so blocks of uneven length leave no holes. */
   flex: 1 1 100%;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-  gap: 24px 40px;
+  columns: 4 260px;
+  column-gap: 40px;
   border-top: 1.5px solid var(--ink);
   padding-top: 18px;
   font-size: 15px;
+}
+.liner > div {
+  break-inside: avoid;
+  padding-bottom: 26px;
 }
 .linerTitle {
   font-family: var(--mono);
@@ -753,6 +824,19 @@
   transform: rotate(-1.2deg);
   margin-top: 12px;
 }
+/* On one narrow column the sheet is so tall that any tilt would push it off the page. */
+@media (max-width: 900px) {
+  .sheetWrap {
+    flex-basis: 100%;
+    transform: none;
+  }
+}
+.setTitle {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(78px, 10vw, 160px);
+  line-height: 0.98;
+}
 .tape {
   position: absolute;
   top: -16px;
@@ -808,6 +892,7 @@
 }
 .songBody {
   grid-column: 2;
+  margin-top: 5px;
   font-size: 15px;
   color: #3a3d45;
 }
@@ -816,7 +901,16 @@
   font-family: var(--mono);
   font-size: 12px;
   color: var(--muted);
-  margin-top: 2px;
+  margin-top: 5px;
+}
+@media (max-width: 560px) {
+  .song {
+    grid-template-columns: 40px 1fr;
+    gap: 2px 8px;
+  }
+  .songNum {
+    font-size: 26px;
+  }
 }
 
 /* ---------- take one ---------- */
@@ -844,7 +938,7 @@
   font-family: var(--display);
   font-weight: 400;
   font-size: clamp(64px, 9.6vw, 150px);
-  line-height: 0.84;
+  line-height: 0.98;
   color: var(--ink-a);
 }
 .tabs {
@@ -878,6 +972,15 @@
   font-size: 12.5px;
   font-weight: 700;
   white-space: nowrap;
+}
+/* A phone-sized flyer has room for the first few tabs only. */
+@media (max-width: 500px) {
+  .tabs li:nth-child(n + 7) {
+    display: none;
+  }
+}
+.tabs a:hover {
+  background: color-mix(in srgb, var(--ink-b) 22%, transparent);
 }
 .torn {
   background: var(--paper);
@@ -944,7 +1047,8 @@
   font-family: var(--display);
   font-weight: 400;
   font-size: clamp(72px, 12vw, 200px);
-  line-height: 0.82;
+  line-height: 0.9;
+  margin-top: 14px;
   color: var(--ink-a);
 }
 .indexLede {
@@ -1125,7 +1229,7 @@
   font-weight: 400;
   /* Anton is narrow: about 0.5em a letter. Long names shrink to stay on one line. */
   font-size: clamp(44px, min(10vw, calc(118vw / var(--chars, 10))), 168px);
-  line-height: 0.86;
+  line-height: 1;
   color: var(--ink-a);
   overflow-wrap: anywhere;
 }
@@ -1192,7 +1296,7 @@
 }
 .detailFacts {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr));
   gap: 0 24px;
   margin: 0;
 }
@@ -1347,7 +1451,7 @@
   font-family: var(--display);
   font-weight: 400;
   font-size: clamp(120px, 22vw, 360px);
-  line-height: 0.8;
+  line-height: 0.96;
   color: var(--ink-a);
   mix-blend-mode: multiply;
 }
@@ -1405,7 +1509,7 @@
 .cvName {
   font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(40px, 6.6vw, 64px);
+  font-size: clamp(34px, 6.6vw, 64px);
   line-height: 0.92;
   color: var(--ink-a);
   margin-top: 6px;
@@ -1543,6 +1647,9 @@
   .cvPortrait {
     width: 80px;
   }
+  .cvSheet {
+    padding: 30px 20px 36px;
+  }
 }
 @media print {
   .cvWrap {
@@ -1588,7 +1695,10 @@
 /* On paper, the paper is the paper: no tinted page behind the printed sheet. */
 @media print {
   .page {
+    display: block;
+    zoom: 1;
     background: #fff;
     min-height: 0;
+    padding-bottom: 0;
   }
 }

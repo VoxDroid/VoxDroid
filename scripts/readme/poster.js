@@ -55,7 +55,7 @@
           q = pts[s[1] % n],
           dx = q[0] - p[0],
           dy = q[1] - p[1],
-          len = Math.hypot(dx, dy) || 1,
+          len = Math.hypot(dx, dy),
           mx = 0,
           at = -1;
         for (var k = s[0] + 1; k < s[1]; k++) {
@@ -288,7 +288,6 @@
           var v = value(sample(x / S, y / S));
           if (v <= 0.015) continue;
           var w = Math.round(pitch * 0.58 * Math.sqrt(v) * 2 * 8) / 8;
-          if (w < 0.25) continue;
           (bins[w] = bins[w] || []).push(
             "M" +
               Math.round((x + ox) * 10) / 10 +

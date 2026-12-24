@@ -16,13 +16,13 @@ if (!file || !out) {
 const meta = await sharp(file).metadata();
 const H = Number(height);
 let i = 0;
-for (let y = 0; y < (meta.height ?? 0); y += H, i++) {
+for (let y = 0; y < meta.height; y += H, i++) {
   await sharp(file)
     .extract({
       left: 0,
       top: y,
-      width: meta.width ?? 0,
-      height: Math.min(H, (meta.height ?? 0) - y),
+      width: meta.width,
+      height: Math.min(H, meta.height - y),
     })
     .resize({ width: 1100 })
     .png()

@@ -8,6 +8,7 @@ import {
   isSquareEnough,
   objectMask,
   prng,
+  sampler,
   smoothstep,
   toner,
   valueNoise,
@@ -156,5 +157,16 @@ describe("small helpers", () => {
     expect(a).toBeGreaterThanOrEqual(0);
     expect(a).toBeLessThanOrEqual(1);
     expect(Math.abs(a - b)).toBeLessThan(0.1);
+  });
+});
+
+describe("halftoneLayer and sampler on small inputs", () => {
+  it("leaves out dots too small to print", () => {
+    expect(halftoneLayer(20, 1, 0, () => 0.03)).toBe("");
+  });
+  it("reads the nearest pixel, clamped to the picture", () => {
+    const at = sampler(image(2, (x) => (x ? [255, 0, 0, 255] : [0, 0, 0, 0])));
+    expect(at(-1, 0)).toMatchObject({ lum: 0, sat: 0, alpha: 0 });
+    expect(at(2, 2)).toMatchObject({ warm: 1, cool: 0, sat: 1, alpha: 1 });
   });
 });

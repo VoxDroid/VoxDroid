@@ -2,6 +2,7 @@ import Link from "next/link";
 import { InkMask } from "@/components/InkMask";
 import { ProjectDetail } from "@/components/ProjectDetail";
 import { ProjectFilters } from "@/components/ProjectFilters";
+import { SoftName } from "@/components/SoftName";
 import { artPaths, type Project } from "@/lib/content";
 import { filterAttributes, filterItem } from "@/lib/filter-attributes";
 import { formatNumber, STATUS_LABEL } from "@/lib/format";
@@ -63,12 +64,14 @@ export function ProjectsIndex({
           <li key={p.slug} className={s.card} {...filterAttributes(p)}>
             <CardArt p={p} />
             <h2 className={s.cardName}>
-              <Link href={`/projects/${p.slug}`}>{p.name}</Link>
+              <Link href={`/projects/${p.slug}`}>
+                <SoftName name={p.name} />
+              </Link>
             </h2>
             <p className={s.cardMeta}>
               {p.category} · {STATUS_LABEL[p.status]}
               {p.language ? ` · ${p.language}` : ""}
-              {p.stars !== null ? ` · ${formatNumber(p.stars)} ★` : ""}
+              {p.stars !== null ? ` · ${formatNumber(p.stars)}\u00a0★` : ""}
               {p.featured !== null ? " · Featured" : ""}
             </p>
             {p.summary ? <p className={s.cardSummary}>{p.summary}</p> : null}

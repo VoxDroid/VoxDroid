@@ -3,6 +3,7 @@ import Link from "next/link";
 import type React from "react";
 import type { ReactNode } from "react";
 import { Markdown } from "@/components/Markdown";
+import { SoftName } from "@/components/SoftName";
 import { imageSize, type Project } from "@/lib/content";
 import { formatDate, formatNumber, STATUS_LABEL } from "@/lib/format";
 
@@ -82,7 +83,12 @@ export function ProjectDetail({
   const links: { href: string; label: string }[] = [];
   if (p.url) links.push({ href: p.url, label: "Source on GitHub" });
   if (p.demo) links.push({ href: p.demo, label: "Live demo" });
-  if (p.homepage && p.homepage !== p.demo)
+  // Some repos name themselves as their website; the source link already covers that.
+  if (
+    p.homepage &&
+    p.homepage !== p.demo &&
+    p.homepage.replace(/\/$/, "") !== p.url
+  )
     links.push({ href: p.homepage, label: "Website" });
   if (p.url && p.releases.length)
     links.push({ href: `${p.url}/releases`, label: "All releases" });
@@ -101,7 +107,7 @@ export function ProjectDetail({
               { "--chars": Math.max(p.name.length, 6) } as React.CSSProperties
             }
           >
-            {p.name}
+            <SoftName name={p.name} />
           </h1>
           {p.tagline ? <p className={c.summary}>{p.tagline}</p> : null}
           {p.summary ? <p className={c.summary}>{p.summary}</p> : null}
