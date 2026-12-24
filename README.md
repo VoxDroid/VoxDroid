@@ -13,21 +13,6 @@
 Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I build command-line tools, web and desktop apps and machine-learning projects, and I run a self-hosted homelab.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/poster/h-editions.dark.svg">
-  <img src="readme/poster/h-editions.light.svg" width="100%" alt="Three editions">
-</picture>
-
-My portfolio is printed three ways, and you can switch between them live at **[voxdroid.me](https://www.voxdroid.me/)**.
-
-<table>
-  <tr>
-    <td width="33%" align="center"><a href="https://www.voxdroid.me/?edition=two-inks"><img src="readme/editions/two-inks.webp" width="100%" alt="The Two Inks edition: a risograph zine in indigo and coral"></a><br><b>Two Inks</b></td>
-    <td width="33%" align="center"><a href="https://www.voxdroid.me/?edition=photocopy"><img src="readme/editions/photocopy.webp" width="100%" alt="The Photocopy edition: a cut-and-paste zine in toner and tape"></a><br><b>Photocopy</b></td>
-    <td width="33%" align="center"><a href="https://www.voxdroid.me/?edition=sun-print"><img src="readme/editions/sun-print.webp" width="100%" alt="The Sun Print edition: a cyanotype specimen book"></a><br><b>Sun Print</b></td>
-  </tr>
-</table>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/poster/h-focus.dark.svg">
   <img src="readme/poster/h-focus.light.svg" width="100%" alt="Focus">
 </picture>
@@ -58,12 +43,12 @@ My portfolio is printed three ways, and you can switch between them live at **[v
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/poster/lineup.dark.svg">
-  <img src="readme/poster/lineup.light.svg" width="100%" alt="Line-up: Pawchive Downloader, Galamay, KemonoDownloader, PPE Guard, Izel, Eventra, krnr, bldrx, CycleOne, PyExe-Builder">
+  <img src="readme/poster/lineup.light.svg" width="100%" alt="Line-up: Galamay, Pawchive Downloader, KemonoDownloader, PPE Guard, Izel, Eventra, krnr, bldrx, CycleOne, PyExe-Builder">
 </picture>
 
 <table>
-  <tr><td><b><a href="https://github.com/VoxDroid/PawchiveDownloader">Pawchive Downloader</a></b><br><sub>Rust, Tauri, Svelte</sub></td><td>Posts, attachments and whole creators from Pawchive, Kemono and Coomer, on desktop and Android.</td></tr>
   <tr><td><b><a href="https://github.com/VoxDroid/Galamay">Galamay</a></b><br><sub>Rust, Tauri, Svelte</sub></td><td>Turns web AI chats like ChatGPT and Gemini into agents on your computer, and asks you first.</td></tr>
+  <tr><td><b><a href="https://github.com/VoxDroid/PawchiveDownloader">Pawchive Downloader</a></b><br><sub>Rust, Tauri, Svelte</sub></td><td>A fast download manager for creators' posts and attachments, on desktop and Android.</td></tr>
   <tr><td><b><a href="https://github.com/VoxDroid/KemonoDownloader">KemonoDownloader</a></b><br><sub>Python</sub></td><td>The PyQt6 app that started it all. Legacy, succeeded by Pawchive Downloader.</td></tr>
   <tr><td><b><a href="https://github.com/VoxDroid/ppe-guard">PPE Guard</a></b><br><sub>Python, YOLO26</sub></td><td>Checks every worker on a construction site camera for a hard hat, vest and mask, in real time.</td></tr>
   <tr><td><b><a href="https://github.com/VoxDroid/izel">Izel</a></b><br><sub>Rust, LLVM</sub></td><td>A compiled systems language with algebraic effects and proof-carrying witnesses.</td></tr>

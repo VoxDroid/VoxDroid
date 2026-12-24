@@ -20,6 +20,7 @@ artwork: false # optional: never turn the logo into print artwork
 demo: "https://..." # optional
 private: true # optional: no source link, README or GitHub data
 language: "Rust" # optional: when GitHub counts another language as the main one
+topics: ["rust", "cli"] # optional: shown in place of the topics on GitHub
 legacy: true # optional: replaced by newer work, shown as "Legacy"
 screenshots: # optional: images under public/
   - "/project_screenshots/krnr/1.png"

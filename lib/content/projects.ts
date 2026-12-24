@@ -134,7 +134,7 @@ export function buildProjects(input: {
       forks: repo?.forks ?? null,
       language: fm.language ?? (repo?.language || null),
       languages: repo ? shares(repo) : [],
-      topics: repo?.topics ?? [],
+      topics: fm.topics ?? repo?.topics ?? [],
       releases: repo?.releases ?? [],
       commits: repo?.commits ?? [],
       createdAt: repo?.createdAt ?? null,

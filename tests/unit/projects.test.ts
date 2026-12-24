@@ -165,6 +165,23 @@ describe("buildProjects", () => {
     expect(alpha!.language).toBe("Zig");
   });
 
+  it("shows the topics the file names in place of GitHub's", () => {
+    const topicsWith = (extra: string) =>
+      buildProjects({
+        files: [
+          file(
+            "alpha",
+            `repo: "Owner/Alpha"\nname: "Alpha"\ncategory: "CLI Tool"${extra}`,
+          ),
+        ],
+        snapshot: snapshot([repo("Alpha", { topics: ["from-github"] })]),
+        art: {},
+        now: NOW,
+      })[0]!.topics;
+    expect(topicsWith("")).toEqual(["from-github"]);
+    expect(topicsWith('\ntopics: ["rust", "cli"]')).toEqual(["rust", "cli"]);
+  });
+
   it("copes with a repo GitHub knows little or nothing about", () => {
     const projects = buildProjects({
       files: [

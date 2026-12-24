@@ -57,8 +57,8 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 
 | Project                                                                                                      | Kind            |
 | ------------------------------------------------------------------------------------------------------------ | --------------- |
-| [Pawchive Downloader](https://github.com/VoxDroid/PawchiveDownloader) | Desktop app |
 | [Galamay](https://github.com/VoxDroid/Galamay) | Desktop app |
+| [Pawchive Downloader](https://github.com/VoxDroid/PawchiveDownloader) | Desktop app |
 | [KemonoDownloader](https://github.com/VoxDroid/KemonoDownloader) | Desktop app |
 | [PPE Guard](https://github.com/VoxDroid/ppe-guard) | Computer vision |
 | [Izel](https://github.com/VoxDroid/izel) | Language |
