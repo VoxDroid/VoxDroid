@@ -2,7 +2,7 @@
 repo: "VoxDroid/Galamay"
 name: "Galamay"
 category: "Desktop App"
-featured: 2
+featured: 1
 logo: "/project_images/Galamay.png"
 screenshots:
   - "/project_screenshots/Galamay/galamay-1.webp"

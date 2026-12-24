@@ -34,6 +34,8 @@ export const projectFrontmatter = z
     private: z.boolean().default(false),
     /** Main language, when GitHub's byte count names the wrong one (notebooks, old code). */
     language: z.string().min(1).optional(),
+    /** Shown and searched in place of the repository's topics on GitHub. */
+    topics: z.array(z.string().min(1)).optional(),
     /** Replaced by newer work: shown as "Legacy" whatever the last push says. */
     legacy: z.boolean().default(false),
   })
