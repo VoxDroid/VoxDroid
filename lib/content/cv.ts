@@ -1,5 +1,6 @@
 import { cv } from "@/content/cv";
 import { site } from "@/content/site";
+import { SITE_URL } from "@/lib/site-url";
 import { getSnapshot } from "./github";
 import { getProjects, type Project } from "./projects";
 
@@ -25,16 +26,17 @@ export function getCvData(): CvData {
       publicRepos: snapshot.profile.publicRepos,
       contributions: snapshot.contributions.lastYear,
     },
-    siteUrl: (process.env.SITE_URL ?? "https://voxdroid.vercel.app").replace(
-      /\/$/,
-      "",
-    ),
+    siteUrl: SITE_URL,
   };
 }
 
 /** "Python · 382 ★" style one-liners, shared by every CV edition. */
 export function projectMeta(p: Project) {
-  return [p.category, p.language, p.stars !== null ? `${p.stars} ★` : "private"]
+  return [
+    p.category,
+    p.language,
+    p.stars !== null ? `${p.stars}\u00a0★` : "private",
+  ]
     .filter(Boolean)
     .join(" · ");
 }

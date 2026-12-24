@@ -14,6 +14,8 @@ export default defineConfig({
   workers: process.env.CI ? 2 : 4,
   reporter: process.env.CI ? [["github"], ["list"]] : "list",
   timeout: 60_000,
+  // The tests check behaviour, not speed: a busy computer can take a while to draw a page.
+  expect: { timeout: 20_000 },
   use: {
     baseURL: `http://127.0.0.1:${PORT}`,
     trace: "retain-on-failure",

@@ -69,7 +69,7 @@
         b = pts[seg[1]],
         dx = b[0] - a[0],
         dy = b[1] - a[1],
-        len = Math.hypot(dx, dy) || 1,
+        len = Math.hypot(dx, dy),
         best = 0,
         at = -1;
       for (var i = seg[0] + 1; i < seg[1]; i++) {

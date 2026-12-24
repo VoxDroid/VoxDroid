@@ -1,5 +1,7 @@
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import { InkMask } from "@/components/InkMask";
+import { SoftName } from "@/components/SoftName";
 import { artPaths, type HomeData, type Project } from "@/lib/content";
 import {
   certificationMeta,
@@ -197,14 +199,17 @@ function Lineup({
         <span id="lineup-title">Selected work · {featured.length} acts</span>
         <span>Open source · all ages</span>
       </div>
-      <div className={s.headliner}>
+      <div
+        className={s.headliner}
+        style={{ "--chars": headliner.name.length } as CSSProperties}
+      >
         <Link href={`/projects/${headliner.slug}`}>
           {headliner.name.toUpperCase()}
         </Link>
         <p className={s.headMeta}>
           Headlining
           {headliner.stars !== null
-            ? ` · ${formatNumber(headliner.stars)} ★`
+            ? ` · ${formatNumber(headliner.stars)}\u00a0★`
             : ""}
           {headliner.language ? ` · ${headliner.language}` : ""} ·{" "}
           {headliner.category}
@@ -221,6 +226,7 @@ function Lineup({
                 key={p.slug}
                 href={`/projects/${p.slug}`}
                 className={`${s.act} ${sizes[Math.min(j, 2)]}`}
+                style={{ "--chars": p.name.length } as CSSProperties}
               >
                 {p.name.toUpperCase()}
               </Link>
@@ -262,14 +268,14 @@ function ProgrammeNotes({ featured }: { featured: Project[] }) {
                 {pad2(i + 1)}
               </span>
               <Link href={`/projects/${p.slug}`} className={s.noteName}>
-                {p.name}
+                <SoftName name={p.name} />
               </Link>
             </div>
             <span className={s.noteMeta}>
               {p.category}
               {p.language ? ` · ${p.language}` : ""}
               {p.stars !== null
-                ? ` · ${formatNumber(p.stars)} ★`
+                ? ` · ${formatNumber(p.stars)}\u00a0★`
                 : " · private"}
             </span>
             <p>{p.summary}</p>
@@ -455,11 +461,7 @@ function SetList({ site }: Pick<HomeData, "site">) {
     >
       <div className={s.setIntro}>
         <span className={s.mono}>07 · Services, taped to the stage</span>
-        <h2
-          id="setlist-title"
-          className={s.display}
-          style={{ fontSize: "clamp(78px, 10vw, 160px)", lineHeight: 0.84 }}
-        >
+        <h2 id="setlist-title" className={s.setTitle}>
           THE SET LIST
         </h2>
         <p style={{ fontSize: 18, maxWidth: "34ch" }}>

@@ -24,7 +24,8 @@ export function Cv({ data }: { data: CvData }) {
           <div>
             <p className={s.mono}>Curriculum vitae</p>
             <h1 id="cv-name" className={s.cvName}>
-              {cv.name}
+              {/* Keeps the middle initial with the name before it. */}
+              {cv.name.replace(/ (\S\.) /, "\u00a0$1 ")}
             </h1>
             <p className={s.cvHandle}>{site.handle.toUpperCase()}</p>
             <p className={s.cvHeadline}>{cv.headline}</p>
@@ -48,7 +49,7 @@ export function Cv({ data }: { data: CvData }) {
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </li>
           <li>
-            <a href={siteUrl}>{siteUrl.replace(/^https?:\/\//, "")}</a>
+            <a href={siteUrl}>{siteUrl.replace(/^https?:\/\/(www\.)?/, "")}</a>
           </li>
           {site.links.map((l) => (
             <li key={l.href}>

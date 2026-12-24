@@ -12,12 +12,14 @@ import {
   certificationMeta,
   formatDate,
   formatNumber,
+  nameParts,
   pad2,
   roman,
   yearOf,
 } from "@/lib/format";
 import { stagesFor } from "@/lib/lineup";
 import { resolveReadmeUrl } from "@/lib/markdown-urls";
+import { plainMathText } from "@/lib/readme-math";
 import { seedOf, tilt, tornEdge } from "@/lib/paste-up";
 import rehypeLabelLinks, { describeHref } from "@/lib/rehype-label-links";
 import { contentRepos, streaks } from "../../scripts/github/snapshot.mjs";
@@ -61,6 +63,12 @@ describe("editions", () => {
 });
 
 describe("format", () => {
+  it("splits project names only between their words", () => {
+    expect(nameParts("KemonoDownloader")).toEqual(["Kemono", "Downloader"]);
+    expect(nameParts("Task-Tracker-Pro")).toEqual(["Task-", "Tracker-", "Pro"]);
+    expect(nameParts("PyExe-Builder")).toEqual(["Py", "Exe-", "Builder"]);
+    expect(nameParts("krnr")).toEqual(["krnr"]);
+  });
   it("formats numbers and dates the same everywhere", () => {
     expect(formatNumber(1196812)).toBe("1,196,812");
     expect(formatDate("2026-11-20T23:30:00Z")).toBe("Nov 20, 2026");
@@ -131,6 +139,26 @@ describe("resolveReadmeUrl", () => {
   });
 });
 
+describe("resolveReadmeUrl on odd addresses", () => {
+  const ctx = {
+    repo: "VoxDroid/krnr",
+    branch: "main",
+    readmePath: "VoxDroid/krnr/README.md",
+  };
+  it("keeps a query, and a stray percent sign", () => {
+    expect(resolveReadmeUrl("a.md?plain=1#x", "link", ctx)).toBe(
+      "https://github.com/VoxDroid/krnr/blob/main/a.md?plain=1#x",
+    );
+    expect(resolveReadmeUrl("a.png?raw=true", "image", ctx)).toBe(
+      "https://raw.githubusercontent.com/VoxDroid/krnr/main/a.png?raw=true",
+    );
+    expect(resolveReadmeUrl("100%.png", "image", ctx)).toBe(
+      "https://raw.githubusercontent.com/VoxDroid/krnr/main/100%25.png",
+    );
+    expect(resolveReadmeUrl("  ", "link", ctx)).toBe("");
+  });
+});
+
 describe("project filters", () => {
   const items = [
     filterItem({
@@ -198,6 +226,21 @@ describe("project filters", () => {
       "c",
     ]);
   });
+  it("keeps server order between equals, and puts missing facts last", () => {
+    const twin = { ...items[2]!, slug: "d" };
+    const list = [items[2]!, twin, items[0]!];
+    for (const sort of ["stars", "updated"])
+      expect(applyFilters(list, { ...DEFAULT_FILTERS, sort })).toEqual([
+        "a",
+        "c",
+        "d",
+      ]);
+    expect(
+      applyFilters([twin, items[2]!], { ...DEFAULT_FILTERS, sort: "name" }),
+    ).toEqual(["d", "c"]);
+  });
+  it("starts from the defaults without an address", () =>
+    expect(filtersFromParams(null)).toEqual(DEFAULT_FILTERS));
   it("round-trips through the URL and ignores unknown sorts", () => {
     const state = {
       q: "x y",
@@ -223,9 +266,20 @@ describe("lineup stages", () => {
       { category: "iOS App" as const, id: 3 },
     ]);
     expect(stages.map((s) => [s.name, s.projects.map((p) => p.id)])).toEqual([
-      ["Apps", [2, 3]],
-      ["CLI & dev tools", [1]],
+      ["Web & mobile", [2, 3]],
+      ["Tools & lab", [1]],
     ]);
+  });
+});
+
+describe("plainMathText", () => {
+  it("keeps the words of a tinted GitHub heading", () => {
+    expect(
+      plainMathText("# $\\color{#58A6FF}{\\sf{\\text{Quick Start}}}$"),
+    ).toBe("# Quick Start");
+  });
+  it("leaves prices and other dollar signs alone", () => {
+    expect(plainMathText("$5 to $10")).toBe("$5 to $10");
   });
 });
 
@@ -292,6 +346,32 @@ describe("rehypeLabelLinks", () => {
   });
 });
 
+describe("rehypeLabelLinks on odd links", () => {
+  const link = (properties: Record<string, unknown> | undefined) => ({
+    type: "element",
+    tagName: "a",
+    properties,
+  });
+  const label = (node: ReturnType<typeof link> & { children?: unknown[] }) => {
+    rehypeLabelLinks()(
+      node as Parameters<ReturnType<typeof rehypeLabelLinks>>[0],
+    );
+    return node.properties?.ariaLabel;
+  };
+  it("leaves links with no address or their own label", () => {
+    expect(label(link(undefined))).toBeUndefined();
+    expect(label(link({}))).toBeUndefined();
+    expect(label(link({ href: "/a", ariaLabel: "Mine" }))).toBe("Mine");
+  });
+  it("treats empty text and images without a description as no text", () => {
+    const children = [{ type: "text" }, { type: "element", tagName: "img" }];
+    expect(label({ ...link({ href: "/docs" }), children })).toBe("/docs");
+  });
+  it("falls back to the address itself when it cannot be read", () => {
+    expect(describeHref("http://[")).toBe("http://[");
+  });
+});
+
 describe("snapshot helpers", () => {
   it("counts streaks, keeping today's open streak alive", () => {
     const days = [
@@ -353,5 +433,36 @@ describe("remarkAlerts", () => {
       { type: "text", value: "Legacy project." },
     ]);
     expect(second).toEqual([{ type: "text", value: "Just a quote." }]);
+  });
+});
+
+describe("remarkAlerts on odd quotes", () => {
+  it("drops an empty first line, and leaves quotes without text alone", async () => {
+    const { default: remarkAlerts } = await import("@/lib/remark-alerts");
+    const text = (value?: string) => ({ type: "text", value });
+    const quote = (...children: object[]) => ({ type: "blockquote", children });
+    const paragraph = (...children: object[]) => ({
+      type: "paragraph",
+      children,
+    });
+    const label = (value: string) => ({
+      type: "strong",
+      children: [{ type: "text", value }],
+    });
+    const run = (node: { type: string; children?: object[] }) => {
+      remarkAlerts()(node as Parameters<ReturnType<typeof remarkAlerts>>[0]);
+      return node;
+    };
+    expect(run(quote(paragraph(text("[!tip]"), { type: "break" })))).toEqual(
+      quote(paragraph(label("Tip: "), { type: "break" })),
+    );
+    for (const untouched of [
+      { type: "blockquote" },
+      quote({ type: "list" }),
+      quote({ type: "paragraph" }),
+      quote(paragraph({ type: "image" })),
+      quote(paragraph(text())),
+    ])
+      expect(run(structuredClone(untouched))).toEqual(untouched);
   });
 });

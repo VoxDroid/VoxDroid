@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ProjectDetail } from "@/components/ProjectDetail";
 import { ProjectFilters } from "@/components/ProjectFilters";
+import { SoftName } from "@/components/SoftName";
 import { artPaths, type Project } from "@/lib/content";
 import { filterAttributes, filterItem } from "@/lib/filter-attributes";
 import { formatNumber, STATUS_LABEL } from "@/lib/format";
@@ -82,16 +83,20 @@ export function ProjectsIndex({
                       className={s.clipStretch}
                     >
                       {p.featured !== null ? (
-                        <span className={s.hl}>{p.name}</span>
+                        <span className={s.hl}>
+                          <SoftName name={p.name} />
+                        </span>
                       ) : (
-                        p.name
+                        <SoftName name={p.name} />
                       )}
                     </Link>
                   </h2>
                   <p className={s.clipMeta}>
                     {p.category} · {STATUS_LABEL[p.status].toLowerCase()}
                     {p.language ? ` · ${p.language}` : ""}
-                    {p.stars !== null ? ` · ${formatNumber(p.stars)} ★` : ""}
+                    {p.stars !== null
+                      ? ` · ${formatNumber(p.stars)}\u00a0★`
+                      : ""}
                   </p>
                 </div>
               </div>

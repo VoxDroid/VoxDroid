@@ -21,7 +21,11 @@
 
   position: relative;
   isolation: isolate;
-  min-height: 100vh;
+  zoom: var(--scale);
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh / var(--scale));
+  padding-bottom: var(--switcher-room);
   overflow-x: clip;
   background: var(--paper);
   color: var(--toner);
@@ -42,8 +46,15 @@
   outline-offset: 3px;
 }
 .inner {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
   max-width: 1440px;
   margin: 0 auto;
+}
+.inner > main {
+  flex: 1 0 auto;
 }
 
 /* copier noise */
@@ -162,6 +173,7 @@
 }
 .nav a {
   display: inline-block;
+  min-width: 24px;
   padding: 10px 0;
   font-family: var(--typewriter);
   font-size: 15px;
@@ -179,15 +191,17 @@
 .coverMain {
   flex: 999 1 640px;
   min-width: 0;
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
   gap: 22px;
 }
 .ransom {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+  gap: 0.05em;
   align-items: center;
+  /* Eight cut-out letters always fit one line of the column. */
+  font-size: min(13.6cqi, 116px);
   line-height: 1;
   margin-top: 10px;
 }
@@ -287,7 +301,7 @@
 /* ---------- numbers ---------- */
 .counted {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 28px;
   list-style: none;
   margin: 0;
@@ -295,12 +309,12 @@
 }
 .count {
   position: relative;
-  padding: 26px 10px 8px;
   text-align: center;
   display: flex;
   flex-direction: column-reverse;
+  justify-content: flex-end;
 }
-.count svg {
+.scribble {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -308,8 +322,11 @@
 }
 .countValue {
   position: relative;
+  display: grid;
+  place-items: center;
+  height: 150px;
   font-family: var(--marker);
-  font-size: clamp(60px, 6vw, 84px);
+  font-size: clamp(54px, 6vw, 84px);
   line-height: 1;
 }
 .countLabel {
@@ -317,11 +334,11 @@
   display: block;
   font-family: var(--typewriter);
   font-size: 15px;
-  margin-top: 30px;
+  margin-top: 4px;
 }
 .brief {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 36px 48px;
   margin-top: 56px;
 }
@@ -356,6 +373,12 @@
   flex: 1 1 0;
   min-width: 2px;
   background: var(--toner);
+}
+.weeksCaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 6px;
 }
 .typedList {
   list-style: none;
@@ -432,10 +455,10 @@
 }
 .clipName {
   font-family: var(--block);
-  font-size: 22px;
-  line-height: 1.1;
+  font-size: 21px;
+  line-height: 1.12;
   text-transform: uppercase;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   font-weight: 400;
 }
 .clipName a {
@@ -504,6 +527,15 @@
   gap: 26px;
   font-size: 15px;
 }
+.letterFoot {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 48px;
+  margin-top: 52px;
+  padding-top: 30px;
+  border-top: 3px solid var(--toner);
+  font-size: 15px;
+}
 .ticks {
   list-style: none;
   margin: 12px 0 0;
@@ -539,10 +571,6 @@
 
 /* ---------- timeline ---------- */
 .timeline {
-  overflow-x: auto;
-}
-.timelineInner {
-  min-width: 900px;
   position: relative;
   padding-top: 64px;
 }
@@ -591,13 +619,15 @@
 }
 
 /* ---------- checklist ---------- */
-.checklist {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+/* The list and the "how it goes" note share one grid, so the note fills the cells left at the end. */
+.checkGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0 48px;
+}
+.checklist {
+  display: contents;
+  list-style: none;
 }
 .check {
   display: grid;
@@ -612,33 +642,59 @@
   text-transform: uppercase;
   line-height: 1.2;
   font-weight: 400;
+  margin-bottom: 6px;
 }
 .checkTech {
+  margin-top: 6px;
   font-family: var(--typewriter);
   font-size: 13.5px;
   color: var(--grey);
 }
 .process {
-  margin-top: 26px;
+  grid-column: span 2;
+  align-self: center;
+  margin: 24px 0 0;
+  padding: 20px 24px 22px;
+  background: var(--slip);
+  box-shadow: 1px 2px 0 rgb(20 20 20 / 0.18);
+  transform: rotate(-0.6deg);
+}
+.processTitle {
   font-family: var(--marker);
+  font-weight: 400;
   font-size: 26px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 14px;
-  align-items: center;
+  line-height: 1.1;
+  color: var(--red);
+  margin-bottom: 12px;
 }
 .processList {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 14px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 30px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
+.processList li {
+  position: relative;
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+.processList strong {
+  display: block;
+  font-family: var(--marker);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.25;
+}
 .processList li:not(:last-child)::after {
   content: "→";
+  position: absolute;
+  right: -25px;
+  top: 0;
+  font-family: var(--marker);
+  font-size: 22px;
   color: var(--red);
-  margin-left: 14px;
 }
 
 /* ---------- coupon ---------- */
@@ -1047,6 +1103,10 @@
   line-height: 1.2;
   margin: 1.4em 0 0.5em;
 }
+.prose :where(h5, h6) {
+  margin: 1.4em 0 0.5em;
+  font-size: 14px;
+}
 .prose :where(p, ul, ol, pre, table, blockquote) {
   margin: 0 0 1em;
 }
@@ -1312,5 +1372,156 @@
   .page {
     background: #fff;
     min-height: 0;
+  }
+}
+
+/* ---------- narrower pages ---------- */
+/* Tablets: the title runs across the page, the portrait sits beside the slip and the contents. */
+@media (min-width: 700px) and (max-width: 1123.98px) {
+  .cover {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr;
+    gap: 22px 40px;
+  }
+  .coverMain {
+    display: contents;
+  }
+  .ransom {
+    grid-column: 1 / -1;
+    font-size: min(12.6vw, 116px);
+  }
+  .tagline {
+    grid-column: 1 / -1;
+  }
+  .portrait {
+    grid-column: 2;
+    grid-row: 3 / span 2;
+    margin-top: 8px;
+  }
+}
+@media (max-width: 1100px) {
+  .brief,
+  .letterFoot,
+  .checkGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .briefCol:last-child,
+  .letterFoot > :first-child {
+    grid-column: 1 / -1;
+  }
+  .process {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 820px) {
+  .counted {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
+  }
+  /* The timeline turns upright: a line down the side instead of a strip to scroll. */
+  .timeline {
+    padding: 14px 0 0 8px;
+  }
+  .timelineLine {
+    display: none;
+  }
+  .stops {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .stop {
+    position: relative;
+    padding: 0 0 30px 38px;
+  }
+  .stop:last-child {
+    padding-bottom: 0;
+  }
+  .stop:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 9px;
+    top: 12px;
+    bottom: -8px;
+    width: 3px;
+    background: var(--toner);
+    border-radius: 40% 60% 50% 50%;
+    transform: rotate(0.6deg);
+  }
+  .dot {
+    position: absolute;
+    left: 0;
+    top: 4px;
+    margin: 0;
+  }
+}
+@media (max-width: 700px) {
+  .brief,
+  .letterFoot,
+  .checkGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .count .scribble,
+  .countValue {
+    height: 112px;
+  }
+  .process {
+    margin-top: 32px;
+  }
+  .processList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .processList li:nth-child(2)::after {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .countValue {
+    font-size: 50px;
+  }
+  .countLabel {
+    font-size: 13.5px;
+  }
+  .letterInner {
+    padding-left: 14px;
+    font-size: 17px;
+  }
+  .letter {
+    background: var(--slip)
+      linear-gradient(
+        90deg,
+        transparent 24px,
+        rgb(200 30 22 / 0.35) 24px 26px,
+        transparent 26px
+      );
+  }
+  .filterBar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 16px;
+  }
+  .filterField:first-of-type {
+    grid-column: 1 / -1;
+  }
+  .detailTitle {
+    font-size: clamp(34px, calc(92vw / var(--chars, 10)), 60px);
+  }
+  .detailFacts {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr));
+  }
+}
+@media screen and (max-width: 720px) {
+  .cvSheet {
+    padding: 28px 18px 34px;
+  }
+}
+@media print {
+  .page,
+  .inner {
+    display: block;
+  }
+  .page {
+    zoom: 1;
+    padding-bottom: 0;
   }
 }

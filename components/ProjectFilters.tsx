@@ -45,7 +45,7 @@ export function ProjectFilters({
     if (list) {
       const position = new Map(order.map((slug, i) => [slug, i]));
       for (const el of list.querySelectorAll<HTMLElement>("[data-project]")) {
-        const at = position.get(el.dataset.project ?? "");
+        const at = position.get(el.dataset.project!);
         el.hidden = at === undefined;
         el.style.order = at === undefined ? "" : String(at);
       }

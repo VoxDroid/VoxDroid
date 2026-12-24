@@ -2,7 +2,6 @@
 repo: "VoxDroid/CodeStash"
 name: "CodeStash"
 category: "Web App"
-featured: 8
 private: true
 summary: "A private, organization-scoped code snippet manager where team members can save, tag, search, and share reusable code snippets."
 logo: "/project_images/CodeStash.png"

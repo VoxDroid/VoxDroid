@@ -2,9 +2,10 @@
 repo: "VoxDroid/KemonoDownloader"
 name: "KemonoDownloader"
 category: "Desktop App"
-featured: 1
+featured: 3
+legacy: true
+summary: "The PyQt6 app that started it all: posts and whole creators from Kemono, Coomer and Pawchive on Windows, macOS and Linux. Pawchive Downloader is its successor."
 logo: "/project_images/KemonoDownloader.png"
-demo: "https://voxdroid.github.io/KemonoDownloader/"
 screenshots:
   - "/project_screenshots/KemonoDownloader/kemono-1.png"
   - "/project_screenshots/KemonoDownloader/kemono-2.png"

@@ -2,7 +2,7 @@
 repo: "VoxDroid/CycleOne"
 name: "CycleOne"
 category: "iOS App"
-featured: 3
+featured: 9
 logo: "/project_images/CycleOne.png"
 screenshots:
   - "/project_screenshots/CycleOne/Calendar-dark.png"

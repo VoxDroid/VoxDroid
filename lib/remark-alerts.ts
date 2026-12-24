@@ -25,7 +25,7 @@ function visit(node: MdNode) {
           )
         : null;
     if (paragraph && first && match) {
-      first.value = (first.value ?? "").slice(match[0].length);
+      first.value = first.value!.slice(match[0].length);
       const label = LABELS[match[1]!.toUpperCase()]!;
       paragraph.children!.unshift({
         type: "strong",

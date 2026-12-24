@@ -4,13 +4,13 @@ test.describe("project filters", () => {
   test("filter, search, sort, share and reset", async ({ page }) => {
     await page.goto("/projects");
     const cards = page.locator("[data-project]:visible");
-    await expect(cards).toHaveCount(31);
+    await expect(cards).toHaveCount(35);
 
     await page.getByLabel("Type").selectOption("CLI Tool");
     await expect(page).toHaveURL(/category=CLI\+Tool/);
     const cli = await cards.count();
     expect(cli).toBeGreaterThan(0);
-    expect(cli).toBeLessThan(31);
+    expect(cli).toBeLessThan(35);
     await expect(
       page.getByRole("status").filter({ hasText: `${cli} project` }),
     ).toBeVisible();
@@ -21,12 +21,9 @@ test.describe("project filters", () => {
     await expect(cards).toHaveCount(cli);
 
     await page.getByRole("button", { name: "Reset" }).click();
-    await page.getByLabel("Search").fill("kemono");
+    await page.getByLabel("Search").fill("cycleone");
     await expect(cards).toHaveCount(1);
-    await expect(cards.first()).toHaveAttribute(
-      "data-project",
-      "kemonodownloader",
-    );
+    await expect(cards.first()).toHaveAttribute("data-project", "cycleone");
 
     await page.getByLabel("Search").fill("zzzz no such project");
     await expect(
@@ -68,7 +65,7 @@ test.describe("old routes and metadata", () => {
     request,
   }) => {
     const sitemap = await (await request.get("/sitemap.xml")).text();
-    expect(sitemap.match(/<url>/g)?.length).toBe(34);
+    expect(sitemap.match(/<url>/g)?.length).toBe(38);
     expect(sitemap).toContain("/projects/kemonodownloader</loc>");
     const robots = await (await request.get("/robots.txt")).text();
     expect(robots).toMatch(/Sitemap: .*\/sitemap\.xml/);
@@ -122,7 +119,7 @@ test.describe("old routes and metadata", () => {
     await expect(page).toHaveTitle("krnr · VoxDroid");
     await expect(page.locator('meta[name="description"]')).toHaveAttribute(
       "content",
-      /command registry/i,
+      /command set registry/i,
     );
   });
 });

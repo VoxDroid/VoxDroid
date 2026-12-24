@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ProjectDetail } from "@/components/ProjectDetail";
 import { ProjectFilters } from "@/components/ProjectFilters";
+import { SoftName } from "@/components/SoftName";
 import type { Project } from "@/lib/content";
 import { filterAttributes, filterItem } from "@/lib/filter-attributes";
 import { formatNumber, roman, STATUS_LABEL } from "@/lib/format";
@@ -51,12 +52,14 @@ export function ProjectsIndex({
                 <span>No. {roman(i + 1)}</span>
                 <span>
                   {p.stars !== null
-                    ? `★ ${formatNumber(p.stars)}`
+                    ? `★\u00a0${formatNumber(p.stars)}`
                     : STATUS_LABEL[p.status].toLowerCase()}
                 </span>
               </div>
               <h2 className={s.plateName}>
-                <Link href={`/projects/${p.slug}`}>{p.name}</Link>
+                <Link href={`/projects/${p.slug}`}>
+                  <SoftName name={p.name} />
+                </Link>
               </h2>
               <p className={s.plateGenus}>
                 Genus: {p.category}

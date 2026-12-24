@@ -2,19 +2,16 @@ import type { Category } from "./content/schema";
 
 const STAGES: { name: string; categories: Category[] }[] = [
   {
-    name: "Apps",
-    categories: [
-      "Web App",
-      "Desktop App",
-      "iOS App",
-      "Android App",
-      "Web Template",
-    ],
+    name: "Desktop",
+    categories: ["Desktop App"],
   },
-  { name: "CLI & dev tools", categories: ["CLI Tool", "Dev Tool"] },
   {
-    name: "Learning & research",
-    categories: ["Educational", "AI/ML/DL", "Other"],
+    name: "Web & mobile",
+    categories: ["Web App", "iOS App", "Android App", "Web Template"],
+  },
+  {
+    name: "Tools & lab",
+    categories: ["CLI Tool", "Dev Tool", "AI/ML/DL", "Educational", "Other"],
   },
 ];
 

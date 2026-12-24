@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-23T20:11:07.127Z",
+  "generatedAt": "2026-12-24T00:29:34.187Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
     "followers": 25,
     "following": 8,
     "publicRepos": 73,
-    "stars": 709,
+    "stars": 710,
     "forks": 99
   },
   "contributions": {
-    "total": 8321,
-    "lastYear": 4340,
+    "total": 8585,
+    "lastYear": 4591,
     "weeks": [
-      100,
+      106,
       169,
-      145,
-      83,
+      140,
+      79,
+      21,
+      35,
       29,
-      34,
-      29,
-      30,
-      91,
+      37,
+      99,
       88,
-      95,
-      107,
-      87,
-      94,
-      69,
-      36,
-      32,
-      63,
+      85,
+      119,
+      86,
+      103,
+      48,
+      46,
+      21,
+      59,
       17,
       14,
       18,
       14,
       15,
       14,
-      14,
       29,
+      14,
       14,
       24,
       14,
@@ -58,38 +58,38 @@
       14,
       14,
       30,
-      23,
-      85,
-      180,
-      122,
-      259,
-      726,
-      945,
-      165
+      44,
+      95,
+      160,
+      110,
+      319,
+      776,
+      1254,
+      9
     ],
-    "current": 644,
-    "longest": 644
+    "current": 645,
+    "longest": 645
   },
   "languages": [
     {
       "name": "PHP",
-      "share": 31.1
+      "share": 28.7
     },
     {
       "name": "Rust",
-      "share": 20.8
+      "share": 23.8
     },
     {
       "name": "TypeScript",
-      "share": 17.5
+      "share": 18.9
     },
     {
       "name": "Python",
-      "share": 10.7
+      "share": 9.9
     },
     {
       "name": "Jupyter Notebook",
-      "share": 7
+      "share": 6.5
     },
     {
       "name": "Svelte",
@@ -97,39 +97,14 @@
     },
     {
       "name": "Kotlin",
-      "share": 1.9
+      "share": 1.7
     },
     {
       "name": "JavaScript",
-      "share": 1.9
+      "share": 1.7
     }
   ],
   "activity": [
-    {
-      "date": "2026-12-23",
-      "text": "Pushed to PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Pushed to PawchiveDownloader-BrowserExtension",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
-    },
     {
       "date": "2026-12-23",
       "text": "Released v1.3.0 of PawchiveDownloader-BrowserExtension",
@@ -142,8 +117,23 @@
     },
     {
       "date": "2026-12-23",
+      "text": "Pushed to PawchiveDownloader-BrowserExtension",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Pushed to PawchiveDownloader",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader"
+    },
+    {
+      "date": "2026-12-23",
       "text": "Pushed to Galamay",
       "url": "https://github.com/VoxDroid/Galamay"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
     },
     {
       "date": "2026-12-22",
@@ -152,8 +142,18 @@
     },
     {
       "date": "2026-12-22",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-22",
       "text": "Pushed to Galamay",
       "url": "https://github.com/VoxDroid/Galamay"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Pushed to PawchiveDownloader",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader"
     }
   ],
   "repos": {
@@ -1071,6 +1071,159 @@
       "readmePath": "VoxDroid/CycleOne/README.md",
       "hasReadme": true
     },
+    "event-management-system": {
+      "slug": "event-management-system",
+      "repo": "VoxDroid/Event-Management-System",
+      "name": "Event-Management-System",
+      "description": "Open-source PHP 8.2+ event scheduling & facility management platform with conflict detection, RBAC, iCal export, Apple HIG UI, 3D Blender icons, and 100% test coverage.",
+      "url": "https://github.com/VoxDroid/Event-Management-System",
+      "homepage": "https://voxdroid.github.io/Event-Management-System/",
+      "stars": 12,
+      "forks": 5,
+      "archived": false,
+      "createdAt": "2024-05-31T11:39:09Z",
+      "pushedAt": "2026-12-18T23:44:28Z",
+      "defaultBranch": "main",
+      "language": "PHP",
+      "languages": [
+        {
+          "name": "PHP",
+          "color": "#4F5D95",
+          "bytes": 208735
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 27495
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 23951
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 4865
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 1751
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 961
+        }
+      ],
+      "topics": [
+        "apple-hig",
+        "blender-icons",
+        "calendar",
+        "event-management",
+        "event-scheduling",
+        "facility-management",
+        "icalendar",
+        "jetbrains-mono",
+        "mysql",
+        "open-source",
+        "pdo",
+        "php",
+        "php8",
+        "phpunit",
+        "postgresql",
+        "rbac",
+        "security-hardened",
+        "sqlite",
+        "test-coverage",
+        "web-application"
+      ],
+      "releases": [
+        {
+          "tag": "v2.2.2",
+          "name": "EMS v2.2.2",
+          "date": "2026-12-18T23:28:28Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/releases/tag/v2.2.2"
+        },
+        {
+          "tag": "v2.2.1",
+          "name": "EMS v2.2.1",
+          "date": "2026-12-18T16:24:54Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/releases/tag/v2.2.1"
+        },
+        {
+          "tag": "v2.2.0",
+          "name": "EMS v2.2.0",
+          "date": "2026-12-18T14:00:59Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/releases/tag/v2.2.0"
+        },
+        {
+          "tag": "v2.1.0",
+          "name": "EMS v2.1.0",
+          "date": "2026-12-18T13:20:16Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/releases/tag/v2.1.0"
+        },
+        {
+          "tag": "v2.0.0",
+          "name": "EMS v2.0.0",
+          "date": "2026-12-18T12:54:48Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/releases/tag/v2.0.0"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "a329b15",
+          "message": "Merge pull request #9 from VoxDroid/docs/version-consistency",
+          "date": "2026-12-18T23:44:26Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/commit/a329b15e688513c847caed0025078d892ef17c93"
+        },
+        {
+          "sha": "027b317",
+          "message": "docs: use v2.2.x series labels in .env.example, SECURITY.md, and Blen…",
+          "date": "2026-12-18T23:42:59Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/commit/027b317f40a9d48518394460129b1ccae905da0f"
+        },
+        {
+          "sha": "53adbb0",
+          "message": "Merge pull request #8 from VoxDroid/chore/dependabot-phpunit-ignore",
+          "date": "2026-12-18T23:32:43Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/commit/53adbb0a213d5dc1fdc8cae8d26c2fecbab70364"
+        },
+        {
+          "sha": "87f115a",
+          "message": "chore(dependabot): ignore phpunit major bumps to preserve PHP 8.2-8.4…",
+          "date": "2026-12-18T23:31:35Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/commit/87f115ad5f210a09a73b18afb2d10ca5fe864310"
+        },
+        {
+          "sha": "79513d0",
+          "message": "Merge pull request #4 from VoxDroid/dependabot/github_actions/actions…",
+          "date": "2026-12-18T23:31:17Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/commit/79513d05a2f5397fb2d9ebc339d1fabb3316992f"
+        },
+        {
+          "sha": "3e0118d",
+          "message": "chore(deps): bump actions/checkout from 4.4.0 to 7.0.1",
+          "date": "2026-12-18T23:29:46Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/commit/3e0118d44b34cf7c5f523409c219b7e47c9ffff0"
+        },
+        {
+          "sha": "00e7db5",
+          "message": "Merge pull request #7 from VoxDroid/feat/v2.2.2-docker-and-multidb-ci",
+          "date": "2026-12-18T23:27:46Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/commit/00e7db5493998db4219998d02ebac85bdc868889"
+        },
+        {
+          "sha": "0347225",
+          "message": "fix(docker,ci): use Config::fromArray(getenv()) in multi-DB test and …",
+          "date": "2026-12-18T19:33:30Z",
+          "url": "https://github.com/VoxDroid/Event-Management-System/commit/0347225d13ae2bf12331b78e38886b9461126854"
+        }
+      ],
+      "readmePath": "VoxDroid/Event-Management-System/README.md",
+      "hasReadme": true
+    },
     "eventra": {
       "slug": "eventra",
       "repo": "VoxDroid/Eventra",
@@ -1188,6 +1341,157 @@
       "readmePath": "VoxDroid/Eventra/README.md",
       "hasReadme": true
     },
+    "galamay": {
+      "slug": "galamay",
+      "repo": "VoxDroid/Galamay",
+      "name": "Galamay",
+      "description": "Turn web AI chats like ChatGPT and Gemini into agents on your computer: files, commands, Blender, Roblox Studio and any MCP server. No API key. It asks you first, and file changes can be undone.",
+      "url": "https://github.com/VoxDroid/Galamay",
+      "homepage": "",
+      "stars": 3,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-12-08T00:17:26Z",
+      "pushedAt": "2026-12-23T23:42:58Z",
+      "defaultBranch": "main",
+      "language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "bytes": 7038762
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 5059153
+        },
+        {
+          "name": "Svelte",
+          "color": "#ff3e00",
+          "bytes": 592758
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 53343
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 48503
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 39319
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "bytes": 7786
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 1760
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "automation",
+        "blender",
+        "browser-extension",
+        "chatgpt",
+        "chrome-extension",
+        "claude",
+        "deepseek",
+        "desktop-app",
+        "firefox-addon",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "roblox-studio",
+        "rust",
+        "svelte",
+        "tauri"
+      ],
+      "releases": [
+        {
+          "tag": "v0.3.0",
+          "name": "Galamay 0.3.0",
+          "date": "2026-12-17T02:25:17Z",
+          "url": "https://github.com/VoxDroid/Galamay/releases/tag/v0.3.0"
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "Galamay 0.2.0",
+          "date": "2026-12-16T10:48:27Z",
+          "url": "https://github.com/VoxDroid/Galamay/releases/tag/v0.2.0"
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "Galamay 0.1.0",
+          "date": "2026-12-16T05:57:09Z",
+          "url": "https://github.com/VoxDroid/Galamay/releases/tag/v0.1.0"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "4db373b",
+          "message": "Release 0.4.0",
+          "date": "2026-12-23T23:00:13Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/4db373b369100a6711a7321c7eaf8770e8b390d1"
+        },
+        {
+          "sha": "f870b5e",
+          "message": "Changelog: the long test did run on the four new sites",
+          "date": "2026-12-23T22:59:21Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/f870b5e7d61408956e5f16e82a5f9e65801be385"
+        },
+        {
+          "sha": "9aa5483",
+          "message": "Merge pull request #9 from VoxDroid/roadmap-0.4",
+          "date": "2026-12-23T22:58:11Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/9aa5483a88467bd1ed8f0b599c444b165c672e89"
+        },
+        {
+          "sha": "5aab57d",
+          "message": "What the tests cover and what they leave out; signs of one shell in a…",
+          "date": "2026-12-23T16:42:39Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/5aab57dc5a336d7141623177bd929ad3d401a99c"
+        },
+        {
+          "sha": "613bd93",
+          "message": "The Windows checks have an hour like the others; the test of the long…",
+          "date": "2026-12-23T16:15:32Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/613bd93faf8b99910536f3b3431e587e840fe19a"
+        },
+        {
+          "sha": "59bd290",
+          "message": "Tests of the rare ways through the engine's core",
+          "date": "2026-12-23T16:12:17Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/59bd2903aa8d7b9439620cee9df143c4fd6dca6a"
+        },
+        {
+          "sha": "43a901e",
+          "message": "A test waits for the instructions it means, not for an older copy on …",
+          "date": "2026-12-23T15:10:23Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/43a901ebf7274daabd7c29d7e6fc24501b12d2b7"
+        },
+        {
+          "sha": "23580cd",
+          "message": "Tests of the engine's smaller parts, the sign-ins and the protocol; c…",
+          "date": "2026-12-23T14:39:48Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/23580cdd88fd4eab34f9cf7932d0adf4de2e8807"
+        }
+      ],
+      "readmePath": "VoxDroid/Galamay/README.md",
+      "hasReadme": true
+    },
     "image-binder": {
       "slug": "image-binder",
       "repo": "VoxDroid/Image-Binder",
@@ -1303,7 +1607,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-23T14:04:33Z",
+      "pushedAt": "2026-12-24T00:25:21Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
@@ -1372,6 +1676,12 @@
       ],
       "releases": [
         {
+          "tag": "v0.63.0",
+          "name": "v0.63.0",
+          "date": "2026-12-23T23:41:56Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.63.0"
+        },
+        {
           "tag": "v0.62.0",
           "name": "v0.62.0",
           "date": "2026-12-23T14:06:50Z",
@@ -1394,15 +1704,15 @@
           "name": "v0.59.0",
           "date": "2026-12-23T02:24:52Z",
           "url": "https://github.com/VoxDroid/izel/releases/tag/v0.59.0"
-        },
-        {
-          "tag": "v0.58.0",
-          "name": "v0.58.0",
-          "date": "2026-12-23T01:10:58Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.58.0"
         }
       ],
       "commits": [
+        {
+          "sha": "33194b9",
+          "message": "fix: v0.63.0 audit remediation across lexer, typeck, borrowck, hir, c…",
+          "date": "2026-12-23T23:37:41Z",
+          "url": "https://github.com/VoxDroid/izel/commit/33194b9d0ee4f9a9d8767595219560a7214fbfc0"
+        },
         {
           "sha": "81a523c",
           "message": "fix(compiler): v0.62.0 audit remediation across codegen, borrow, fron…",
@@ -1444,12 +1754,6 @@
           "message": "fix: resolve v0.56.0 audit findings across frontend, runtime, HTTP, P…",
           "date": "2026-12-22T12:58:21Z",
           "url": "https://github.com/VoxDroid/izel/commit/399360409f33dd3662048dc53dd37d3c04ba991c"
-        },
-        {
-          "sha": "309bf9f",
-          "message": "fix: remediate v0.54.0 audit findings and bump to v0.55.0 (#156)",
-          "date": "2026-12-22T12:08:53Z",
-          "url": "https://github.com/VoxDroid/izel/commit/309bf9fe9711a45f4a9566384d962cd06bd456f7"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -2176,6 +2480,309 @@
         }
       ],
       "readmePath": "VoxDroid/Number-Systems-Converter/README.md",
+      "hasReadme": true
+    },
+    "pawchivedownloader": {
+      "slug": "pawchivedownloader",
+      "repo": "VoxDroid/PawchiveDownloader",
+      "name": "PawchiveDownloader",
+      "description": "Desktop app for downloading posts, attachments and whole creators from Pawchive, Kemono and Coomer, with their Mega, Google Drive and Dropbox links. Windows, macOS, Linux and Android.",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader",
+      "homepage": "https://voxdroid.github.io/PawchiveDownloader/",
+      "stars": 28,
+      "forks": 6,
+      "archived": false,
+      "createdAt": "2026-11-18T01:05:03Z",
+      "pushedAt": "2026-12-23T22:58:33Z",
+      "defaultBranch": "main",
+      "language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "bytes": 1721588
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 707624
+        },
+        {
+          "name": "Svelte",
+          "color": "#ff3e00",
+          "bytes": 571346
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 166028
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 107532
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 60723
+        },
+        {
+          "name": "Kotlin",
+          "color": "#A97BFF",
+          "bytes": 42130
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 11744
+        }
+      ],
+      "topics": [
+        "coomer",
+        "coomer-downloader",
+        "cross-platform",
+        "desktop-app",
+        "downloader",
+        "dropbox-downloader",
+        "google-drive-downloader",
+        "kemono",
+        "kemono-downloader",
+        "kemonodownloader",
+        "mega-downloader",
+        "open-source",
+        "pawchive",
+        "pawchive-downloader",
+        "rust",
+        "svelte",
+        "svelte5",
+        "tauri",
+        "tauri-app",
+        "voxdroid"
+      ],
+      "releases": [
+        {
+          "tag": "v2.4.0",
+          "name": "Pawchive Downloader 2.4.0",
+          "date": "2026-12-23T14:22:56Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.4.0"
+        },
+        {
+          "tag": "v2.3.0",
+          "name": "Pawchive Downloader 2.3.0",
+          "date": "2026-12-06T11:21:21Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.3.0"
+        },
+        {
+          "tag": "v2.2.0",
+          "name": "Pawchive Downloader 2.2.0",
+          "date": "2026-12-04T06:31:18Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.2.0"
+        },
+        {
+          "tag": "v2.1.2",
+          "name": "Pawchive Downloader 2.1.2",
+          "date": "2026-12-01T02:18:46Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.1.2"
+        },
+        {
+          "tag": "v2.1.1",
+          "name": "Pawchive Downloader 2.1.1",
+          "date": "2026-11-25T05:19:25Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.1.1"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "9b6e4a9",
+          "message": "Merge pull request #69 from VoxDroid/release/2.4.0",
+          "date": "2026-12-23T13:31:40Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/commit/9b6e4a91d317bfaad9c221735a21cbb5a79e22bf"
+        },
+        {
+          "sha": "485f2c0",
+          "message": "Make the website's film again in the new design",
+          "date": "2026-12-23T13:20:36Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/commit/485f2c037a4a04600dc7d1a13b53bd74af5f2f28"
+        },
+        {
+          "sha": "fbfcd96",
+          "message": "Release 2.4.0, and the website in the app's new design",
+          "date": "2026-12-23T13:07:41Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/commit/fbfcd9668a3ad4e233ae6bb6035c0e57a452ec27"
+        },
+        {
+          "sha": "bcfc2d7",
+          "message": "Merge pull request #68 from VoxDroid/fix/settings-bar",
+          "date": "2026-12-23T12:20:07Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/commit/bcfc2d7e3f436551165cdfbebc77183138ac8a49"
+        },
+        {
+          "sha": "b8b7de4",
+          "message": "Test the swipes and the viewer's controls on their own",
+          "date": "2026-12-23T11:44:23Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/commit/b8b7de431c90e3d798f45a9ac9cd7092d1ddd2d3"
+        },
+        {
+          "sha": "9a95402",
+          "message": "Show pictures on the whole screen, and keep the Library light on Android",
+          "date": "2026-12-23T11:17:42Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/commit/9a95402fb38df9378e0c72b1d63af1ae9b9e8145"
+        },
+        {
+          "sha": "4475504",
+          "message": "Merge pull request #67 from VoxDroid/feat/layouts",
+          "date": "2026-12-23T08:08:56Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/commit/4475504d9e3727733b21d9eba1a54864bdd06a37"
+        },
+        {
+          "sha": "cc9154d",
+          "message": "Test the same request sent while one is planned on purpose",
+          "date": "2026-12-23T05:45:50Z",
+          "url": "https://github.com/VoxDroid/PawchiveDownloader/commit/cc9154ddd086051a0c61d3d1bbf0c2dcad72c46a"
+        }
+      ],
+      "readmePath": "VoxDroid/PawchiveDownloader/README.md",
+      "hasReadme": true
+    },
+    "ppe-guard": {
+      "slug": "ppe-guard",
+      "repo": "VoxDroid/ppe-guard",
+      "name": "ppe-guard",
+      "description": "Real-time construction site PPE monitoring: per-worker hard hat, vest and mask checks with YOLO26, zones, alerts, analytics and a web dashboard for any camera or video.",
+      "url": "https://github.com/VoxDroid/ppe-guard",
+      "homepage": "https://voxdroid.github.io/ppe-guard/",
+      "stars": 31,
+      "forks": 13,
+      "archived": false,
+      "createdAt": "2025-12-06T03:39:28Z",
+      "pushedAt": "2026-11-26T09:57:01Z",
+      "defaultBranch": "main",
+      "language": "Jupyter Notebook",
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "bytes": 3612717
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 237011
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 110670
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 50586
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 19072
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 1378
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 441
+        }
+      ],
+      "topics": [
+        "bytetrack",
+        "computer-vision",
+        "construction-safety",
+        "fastapi",
+        "hard-hat-detection",
+        "object-detection",
+        "object-tracking",
+        "ppe",
+        "ppe-detection",
+        "python",
+        "pytorch",
+        "real-time",
+        "roboflow",
+        "rtsp",
+        "safety-monitoring",
+        "ultralytics",
+        "video-analytics",
+        "workplace-safety",
+        "yolo26",
+        "yolov8"
+      ],
+      "releases": [
+        {
+          "tag": "v2.0.1",
+          "name": "PPE Guard 2.0.1",
+          "date": "2026-11-26T09:50:11Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/releases/tag/v2.0.1"
+        },
+        {
+          "tag": "v2.0.0",
+          "name": "PPE Guard 2.0.0",
+          "date": "2026-11-26T05:01:21Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/releases/tag/v2.0.0"
+        }
+      ],
+      "commits": [
+        {
+          "sha": "01c99c4",
+          "message": "Merge pull request #6 from VoxDroid/fix/landing-light-and-qa",
+          "date": "2026-11-26T09:49:16Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/commit/01c99c403b82c473c7af377e8b9d6b5ee4b14456"
+        },
+        {
+          "sha": "7ef56b5",
+          "message": "Open the dialog the way a user does in the navigation test",
+          "date": "2026-11-26T09:45:27Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/commit/7ef56b5308a890c07f9d3782c42478ed526986e3"
+        },
+        {
+          "sha": "4443e91",
+          "message": "Fix bugs found in a full review; light landing page; 2.0.1",
+          "date": "2026-11-26T09:39:52Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/commit/4443e913cb97b041305bec4275d097c26df20964"
+        },
+        {
+          "sha": "a76e3af",
+          "message": "Merge pull request #5 from VoxDroid/ci/pages-split",
+          "date": "2026-11-26T08:15:59Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/commit/a76e3afd61efa124eebbe271121850aa556f91c9"
+        },
+        {
+          "sha": "91d550e",
+          "message": "Deploy Pages from a separate job after the build",
+          "date": "2026-11-26T08:10:00Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/commit/91d550e692e561f2a2230435fae411a250c14586"
+        },
+        {
+          "sha": "6ac2ac5",
+          "message": "Merge pull request #4 from VoxDroid/design/drawing-set",
+          "date": "2026-11-26T08:08:06Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/commit/6ac2ac519d616788d00dde5d09c06ec625d60f80"
+        },
+        {
+          "sha": "ab32905",
+          "message": "Give PPE Guard its own visual identity: the drawing set",
+          "date": "2026-11-26T07:59:15Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/commit/ab3290578339e5d6e2b0b00e183d5655d053eae7"
+        },
+        {
+          "sha": "4e2f492",
+          "message": "PPE Guard 2.0 (#3)",
+          "date": "2026-11-26T07:14:17Z",
+          "url": "https://github.com/VoxDroid/ppe-guard/commit/4e2f492f4ebbdfd9186acedbb635e77fac8fece2"
+        }
+      ],
+      "readmePath": "VoxDroid/ppe-guard/README.md",
       "hasReadme": true
     },
     "pyexe-builder": {
@@ -3091,7 +3698,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-23T09:05:20Z",
+      "pushedAt": "2026-12-23T20:11:12Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3141,6 +3748,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "4c9ac7f",
+          "message": "Update README with recent activity",
+          "date": "2026-12-23T20:11:10Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/4c9ac7ffe2be012a6f70bc19a5bcff345ea677b7"
+        },
+        {
           "sha": "b08a86d",
           "message": "Update README with recent activity",
           "date": "2026-12-23T09:05:19Z",
@@ -3181,12 +3794,6 @@
           "message": "Update README with recent activity",
           "date": "2026-12-20T08:44:37Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/21c9dcd46d73852f498a224a7c678d57ecc336c3"
-        },
-        {
-          "sha": "e1c348d",
-          "message": "Update README with recent activity",
-          "date": "2026-12-19T18:48:41Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/e1c348dcd5cae661c3fc6b56f74cb85f59259e17"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",

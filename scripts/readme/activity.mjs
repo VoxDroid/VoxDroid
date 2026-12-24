@@ -178,7 +178,7 @@ function collect(events) {
         pulls.set(key, {
           state,
           repo,
-          when: seen && state !== "merged" ? seen.when : when,
+          when,
           number: p.number,
         });
     } else if (

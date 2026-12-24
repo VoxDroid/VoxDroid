@@ -24,7 +24,7 @@ repos:
 
       - id: test
         name: Test
-        entry: npm run test
+        entry: npm run test:coverage
         language: system
         files: \.(ts|tsx|mts|js|jsx|mjs|md|json)$
         pass_filenames: false

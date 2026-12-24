@@ -30,4 +30,5 @@ next-env.d.ts
 /.venv
 # test output
 /test-results
+/coverage
 /playwright-report

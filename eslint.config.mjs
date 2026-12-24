@@ -31,6 +31,7 @@ export default defineConfig([
     "next-env.d.ts",
     "design/**",
     "test-results/**",
+    "coverage/**",
     "playwright-report/**",
     "scripts/readme/**",
   ]),

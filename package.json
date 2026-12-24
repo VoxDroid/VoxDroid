@@ -20,8 +20,9 @@
     "format:check": "prettier --check .",
     "type-check": "tsc --noEmit",
     "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test",
-    "verify": "npm run format:check && npm run lint && npm run type-check && npm run test && npm run build && npm run test:e2e"
+    "verify": "npm run format:check && npm run lint && npm run type-check && npm run test:coverage && npm run build && npm run test:e2e"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -44,6 +45,7 @@
     "@types/node": "24.19.2",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.1",
     "eslint": "9.39.5",
     "eslint-config-next": "16.4.6",
     "jsdom": "31.0.1",

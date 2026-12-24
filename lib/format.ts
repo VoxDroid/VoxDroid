@@ -39,6 +39,7 @@ export const pad2 = (n: number) => String(n).padStart(2, "0");
 export const STATUS_LABEL = {
   active: "Active",
   maintained: "Maintained",
+  legacy: "Legacy",
   archived: "Archived",
   private: "Private",
 } as const;
@@ -51,4 +52,9 @@ export function certificationMeta(c: {
 }) {
   // A no-break space keeps "ID" on the same line as its number when the line wraps.
   return `${c.issuer} · ${c.date} · ID ${c.id}`;
+}
+
+/** Splits a project name where it may wrap: after hyphens and between camel-case words. */
+export function nameParts(name: string): string[] {
+  return name.split(/(?<=-)|(?<=[a-z])(?=[A-Z])/);
 }

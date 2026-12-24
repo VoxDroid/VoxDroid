@@ -71,9 +71,6 @@
       st: st || "",
     });
   };
-  Model.prototype.del = function (x, y, z) {
-    this.v.delete(x + "," + y + "," + z);
-  };
   Model.prototype.has = function (x, y, z) {
     return this.v.has(x + "," + y + "," + z);
   };
@@ -331,10 +328,8 @@
       for (y = Y0 + 1; y <= Y1 - 1; y++) floor.set(x, y, -1, PAL.under);
     function shadow(x0, x1, y0, y1) {
       for (var x = x0; x <= x1; x++)
-        for (var y = y0; y <= y1; y++) {
-          var t = floor.get(x, y, 0);
-          if (t && !t.glow) t.c = darken(tile(x, y), 0.32);
-        }
+        for (var y = y0; y <= y1; y++)
+          floor.get(x, y, 0).c = darken(tile(x, y), 0.32);
     }
     // a line of light in front of the wordmark, pulsing from the racks toward the droid
     for (y = 50; y >= 1; y--)

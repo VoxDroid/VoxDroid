@@ -2,6 +2,6 @@
 repo: "VoxDroid/bldrx"
 name: "bldrx"
 category: "CLI Tool"
-featured: 4
+featured: 8
 logo: "/project_images/bldrx.png"
 ---

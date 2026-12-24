@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getProjects } from "@/lib/content";
-
-const SITE_URL = process.env.SITE_URL ?? "https://voxdroid.vercel.app";
+import { SITE_URL } from "@/lib/site-url";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

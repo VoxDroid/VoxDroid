@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
+import { SoftName } from "@/components/SoftName";
 import { artPaths, type HomeData, type Project } from "@/lib/content";
 import {
   certificationMeta,
@@ -22,67 +23,67 @@ const RANSOM: {
 }[] = [
   {
     font: "var(--fat)",
-    size: "clamp(44px, 7.2vw, 116px)",
+    size: "1em",
     look: "black",
     rot: "-4deg",
-    dy: 4,
-    pad: "4px 12px",
+    dy: 0.038,
+    pad: "0.035em 0.1em",
   },
   {
     font: "var(--bungee)",
-    size: "clamp(40px, 6.6vw, 104px)",
+    size: "0.9em",
     look: "white",
     rot: "3deg",
-    dy: -6,
-    pad: "6px 10px",
+    dy: -0.058,
+    pad: "0.055em 0.095em",
   },
   {
     font: "var(--anton)",
-    size: "clamp(48px, 7.8vw, 124px)",
+    size: "1.07em",
     look: "hi",
     rot: "-2deg",
-    dy: 8,
-    pad: "2px 12px",
+    dy: 0.077,
+    pad: "0.02em 0.1em",
   },
   {
     font: "var(--rubik)",
-    size: "clamp(36px, 6vw, 96px)",
+    size: "0.83em",
     look: "black",
     rot: "5deg",
-    dy: -2,
-    pad: "8px 10px",
+    dy: -0.019,
+    pad: "0.08em 0.1em",
   },
   {
     font: "var(--serif)",
-    size: "clamp(46px, 7.4vw, 118px)",
+    size: "1.02em",
     look: "grey",
     rot: "-6deg",
-    dy: 6,
-    pad: "2px 12px",
+    dy: 0.058,
+    pad: "0.02em 0.1em",
   },
   {
     font: "var(--block)",
-    size: "clamp(40px, 6.6vw, 104px)",
+    size: "0.9em",
     look: "white",
     rot: "2deg",
-    dy: -8,
-    pad: "6px 10px",
+    dy: -0.077,
+    pad: "0.055em 0.095em",
   },
   {
     font: "var(--typewriter)",
-    size: "clamp(44px, 7vw, 112px)",
+    size: "0.97em",
     look: "red",
     rot: "-3deg",
-    dy: 2,
-    pad: "4px 12px",
+    dy: 0.019,
+    pad: "0.035em 0.1em",
   },
   {
     font: "var(--fat)",
-    size: "clamp(44px, 7.2vw, 116px)",
+    size: "1em",
     look: "black",
     rot: "4deg",
-    dy: -4,
-    pad: "4px 12px",
+    dy: -0.038,
+    pad: "0.035em 0.1em",
   },
 ];
 const LOOKS: Record<(typeof RANSOM)[number]["look"], CSSProperties> = {
@@ -142,7 +143,7 @@ function Cover({ site }: Pick<HomeData, "site">) {
                     fontFamily: r.font,
                     fontSize: r.size,
                     padding: r.pad,
-                    transform: `rotate(${r.rot}) translateY(${r.dy}px)`,
+                    transform: `rotate(${r.rot}) translateY(${r.dy}em)`,
                     ...LOOKS[r.look],
                   }}
                 >
@@ -168,7 +169,7 @@ function Cover({ site }: Pick<HomeData, "site">) {
         <nav aria-label="In this issue">
           <p
             className={s.markerNote}
-            style={{ transform: "rotate(-2deg)", marginBottom: 4 }}
+            style={{ transform: "rotate(-2deg)", marginBottom: 14 }}
           >
             inside this issue:
           </p>
@@ -288,6 +289,7 @@ function Numbers({ github }: Pick<HomeData, "github">) {
         {counts.map(([value, label], i) => (
           <li key={label} className={s.count}>
             <svg
+              className={s.scribble}
               viewBox="0 0 240 150"
               preserveAspectRatio="none"
               aria-hidden="true"
@@ -352,8 +354,10 @@ function Numbers({ github }: Pick<HomeData, "github">) {
               />
             ))}
           </div>
-          <p className={s.typed} style={{ marginTop: 6 }}>
-            ← a year ago · peak {peak} in a week · this week →
+          <p className={`${s.typed} ${s.weeksCaption}`}>
+            <span>← a year ago</span>
+            <span>peak {formatNumber(peak)}</span>
+            <span>this week →</span>
           </p>
         </div>
         <div className={s.briefCol}>
@@ -416,14 +420,16 @@ function Clip({ p, note }: { p: Project; note?: string }) {
                   p.featured !== null && p.featured % 3 === 1 ? s.hl : undefined
                 }
               >
-                {p.name}
+                <SoftName name={p.name} />
               </span>
             </Link>
           </h3>
           <p className={s.clipMeta}>
             {p.category}
             {p.language ? ` · ${p.language}` : ""}
-            {p.stars !== null ? ` · ${formatNumber(p.stars)} ★` : " · private"}
+            {p.stars !== null
+              ? ` · ${formatNumber(p.stars)}\u00a0★`
+              : " · private"}
           </p>
         </div>
       </div>
@@ -449,7 +455,7 @@ function Clippings({
 }: Pick<HomeData, "featured" | "projects">) {
   const [first, second] = [...featured]
     .filter((p) => p.stars !== null)
-    .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0));
+    .sort((a, b) => b.stars! - a.stars!);
   const notes: Record<string, string> = {};
   if (first?.stars)
     notes[first.slug] = `${formatNumber(first.stars)} stars!! the big one`;
@@ -527,69 +533,6 @@ function Letter({ site }: Pick<HomeData, "site">) {
             </ul>
           </div>
           <div>
-            <h3 className={s.label} style={{ transform: "rotate(1deg)" }}>
-              THE KIT
-            </h3>
-            <dl className={s.kit}>
-              {site.stack.map((g) => (
-                <div key={g.group}>
-                  <dt>{g.group.toUpperCase()}</dt>
-                  <dd>{g.items.join(", ")}</dd>
-                </div>
-              ))}
-              <div>
-                <dt>ALSO</dt>
-                <dd>{site.skills.programmingLanguages.join(", ")}</dd>
-              </div>
-              <div>
-                <dt>OS</dt>
-                <dd>
-                  {site.skills.operatingSystems
-                    .map((o) => `${o.name} (${o.level.toLowerCase()})`)
-                    .join(", ")}
-                </dd>
-              </div>
-              <div>
-                <dt>HARDWARE</dt>
-                <dd>{site.skills.hardware.join(", ")}</dd>
-              </div>
-              <div>
-                <dt>TOOLS</dt>
-                <dd>
-                  {[...site.skills.software, ...site.skills.other].join(", ")}
-                </dd>
-              </div>
-            </dl>
-          </div>
-          <div>
-            <h3 className={s.label} style={{ transform: "rotate(-1deg)" }}>
-              SCHOOL + CERTS
-            </h3>
-            <ul className={s.ticks} style={{ fontSize: 15 }}>
-              {site.education.map((e) => (
-                <li key={e.school}>
-                  <span>
-                    <strong>{e.school}</strong>, {e.degree}
-                    {e.detail ? ` (${e.detail})` : ""}, {e.period}.{" "}
-                    <span className={s.hl}>{e.honors.join(", ")}</span>
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <ul className={s.ticks} style={{ fontSize: 15 }}>
-              {site.certifications.map((c) => (
-                <li key={c.id}>
-                  <span>
-                    <strong>{c.name}</strong>
-                    <span className={s.typed} style={{ display: "block" }}>
-                      {certificationMeta(c)}
-                    </span>
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
             <h3 className={s.label}>OFF THE PAGE</h3>
             <p style={{ marginTop: 12 }}>
               Speaks{" "}
@@ -600,6 +543,76 @@ function Letter({ site }: Pick<HomeData, "site">) {
             </p>
           </div>
         </aside>
+      </div>
+      <div className={s.letterFoot}>
+        <div>
+          <h3 className={s.label} style={{ transform: "rotate(1deg)" }}>
+            THE KIT
+          </h3>
+          <dl className={s.kit}>
+            {site.stack.map((g) => (
+              <div key={g.group}>
+                <dt>{g.group.toUpperCase()}</dt>
+                <dd>{g.items.join(", ")}</dd>
+              </div>
+            ))}
+            <div>
+              <dt>ALSO</dt>
+              <dd>{site.skills.programmingLanguages.join(", ")}</dd>
+            </div>
+            <div>
+              <dt>OS</dt>
+              <dd>
+                {site.skills.operatingSystems
+                  .map((o) => `${o.name} (${o.level.toLowerCase()})`)
+                  .join(", ")}
+              </dd>
+            </div>
+            <div>
+              <dt>HARDWARE</dt>
+              <dd>{site.skills.hardware.join(", ")}</dd>
+            </div>
+            <div>
+              <dt>TOOLS</dt>
+              <dd>
+                {[...site.skills.software, ...site.skills.other].join(", ")}
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <h3 className={s.label} style={{ transform: "rotate(-1deg)" }}>
+            SCHOOL
+          </h3>
+          <ul className={s.ticks} style={{ fontSize: 15 }}>
+            {site.education.map((e) => (
+              <li key={e.school}>
+                <span>
+                  <strong>{e.school}</strong>, {e.degree}
+                  {e.detail ? ` (${e.detail})` : ""}, {e.period}.{" "}
+                  <span className={s.hl}>{e.honors.join(", ")}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h3 className={s.label} style={{ transform: "rotate(1.5deg)" }}>
+            CERTS
+          </h3>
+          <ul className={s.ticks} style={{ fontSize: 15 }}>
+            {site.certifications.map((c) => (
+              <li key={c.id}>
+                <span>
+                  <strong>{c.name}</strong>
+                  <span className={s.typed} style={{ display: "block" }}>
+                    {certificationMeta(c)}
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );
@@ -619,47 +632,40 @@ function Timeline({ site }: Pick<HomeData, "site">) {
       >
         How I got here
       </h2>
-      <div
-        className={s.timeline}
-        tabIndex={0}
-        role="region"
-        aria-label="Timeline, scrolls sideways on small screens"
-      >
-        <div className={s.timelineInner}>
-          <svg
-            className={s.timelineLine}
-            viewBox="0 0 1000 60"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-            focusable="false"
-          >
-            <path
-              d="M10 34 C 120 20, 200 44, 300 30 S 480 18, 560 34 S 760 44, 840 26 S 950 30, 990 22 l -16 -10 M990 22 l -14 12"
-              fill="none"
-              stroke="var(--toner)"
-              strokeWidth="3"
-              strokeLinecap="round"
-            />
-          </svg>
-          <ol className={s.stops}>
-            {site.journey.map((j, i) => (
-              <li key={j.title} className={s.stop}>
-                <span className={s.dot} aria-hidden="true" />
-                <span
-                  className={s.stopYear}
-                  style={{ transform: `rotate(${tilt(40 + i, 4)})` }}
-                >
-                  {j.period.replace(" – Present", "–now").replace(" – ", "–")}
-                </span>
-                <span className={s.typed}>
-                  <span className={s.hl}>{j.title}</span>
-                </span>
-                <span style={{ fontSize: 15.5 }}>{j.detail}</span>
-                <code className={s.stopCmd}>$ {j.command}</code>
-              </li>
-            ))}
-          </ol>
-        </div>
+      <div className={s.timeline}>
+        <svg
+          className={s.timelineLine}
+          viewBox="0 0 1000 60"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            d="M10 34 C 120 20, 200 44, 300 30 S 480 18, 560 34 S 760 44, 840 26 S 950 30, 990 22 l -16 -10 M990 22 l -14 12"
+            fill="none"
+            stroke="var(--toner)"
+            strokeWidth="3"
+            strokeLinecap="round"
+          />
+        </svg>
+        <ol className={s.stops}>
+          {site.journey.map((j, i) => (
+            <li key={j.title} className={s.stop}>
+              <span className={s.dot} aria-hidden="true" />
+              <span
+                className={s.stopYear}
+                style={{ transform: `rotate(${tilt(40 + i, 4)})` }}
+              >
+                {j.period.replace(" – Present", "–now").replace(" – ", "–")}
+              </span>
+              <span className={s.typed}>
+                <span className={s.hl}>{j.title}</span>
+              </span>
+              <span style={{ fontSize: 15.5 }}>{j.detail}</span>
+              <code className={s.stopCmd}>$ {j.command}</code>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );
@@ -693,51 +699,55 @@ function Checklist({ site }: Pick<HomeData, "site">) {
         </h2>
         <span className={s.typed}>(check all that apply)</span>
       </div>
-      <ul className={s.checklist}>
-        {site.services.map((svc, i) => (
-          <li key={svc.title} className={s.check}>
-            <svg
-              width="36"
-              height="36"
-              viewBox="0 0 36 36"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M4 5 L31 3 L33 32 L3 33 Z"
-                fill="none"
-                stroke="var(--toner)"
-                strokeWidth="2.2"
-              />
-              <path
-                d={CHECKS[i % CHECKS.length]}
-                fill="none"
-                stroke="var(--red)"
-                strokeWidth="4"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-            <div>
-              <h3 className={s.checkTitle}>{svc.title}</h3>
-              <p style={{ fontSize: 15.5 }}>
-                {svc.description} {svc.features.join("; ")}.
-              </p>
-              <p className={s.checkTech}>{svc.technologies.join(" · ")}</p>
-            </div>
-          </li>
-        ))}
-      </ul>
-      <div className={s.process}>
-        <span id="process-label">how it goes:</span>
-        <ol className={s.processList} aria-labelledby="process-label">
-          {site.process.map((p) => (
-            <li key={p.title}>
-              {p.title.toLowerCase()}
-              <span className="visually-hidden">: {p.detail}</span>
+      <div className={s.checkGrid}>
+        <ul className={s.checklist}>
+          {site.services.map((svc, i) => (
+            <li key={svc.title} className={s.check}>
+              <svg
+                width="36"
+                height="36"
+                viewBox="0 0 36 36"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M4 5 L31 3 L33 32 L3 33 Z"
+                  fill="none"
+                  stroke="var(--toner)"
+                  strokeWidth="2.2"
+                />
+                <path
+                  d={CHECKS[i % CHECKS.length]}
+                  fill="none"
+                  stroke="var(--red)"
+                  strokeWidth="4"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <div>
+                <h3 className={s.checkTitle}>{svc.title}</h3>
+                <p style={{ fontSize: 15.5 }}>
+                  {svc.description} {svc.features.join("; ")}.
+                </p>
+                <p className={s.checkTech}>{svc.technologies.join(" · ")}</p>
+              </div>
             </li>
           ))}
-        </ol>
+        </ul>
+        <div className={s.process}>
+          <h3 id="process-label" className={s.processTitle}>
+            how it goes:
+          </h3>
+          <ol className={s.processList} aria-labelledby="process-label">
+            {site.process.map((p) => (
+              <li key={p.title}>
+                <strong>{p.title.toLowerCase()}</strong>
+                <span>{p.detail}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
       </div>
     </section>
   );
@@ -754,7 +764,7 @@ function Coupon({ site }: Pick<HomeData, "site">) {
           <h2
             id="coupon-title"
             className={s.fatTitle}
-            style={{ fontSize: "clamp(40px, 5vw, 70px)", marginBottom: 6 }}
+            style={{ fontSize: "clamp(40px, 5vw, 70px)", marginBottom: 18 }}
           >
             YES! Let&apos;s build something.
           </h2>
@@ -764,7 +774,7 @@ function Coupon({ site }: Pick<HomeData, "site">) {
           {/* A plain mailto form: the visitor's own mail app sends it, so there is no server to fail. */}
           <form action={`mailto:${site.email}`} method="get">
             <div className={s.fields}>
-              <label className={s.field}>
+              <label className={`${s.field} ${s.fieldWide}`}>
                 THE PROJECT, IN A SENTENCE
                 <input
                   className={s.input}

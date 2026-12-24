@@ -32,6 +32,10 @@ export const projectFrontmatter = z
     demo: z.url().optional(),
     screenshots: z.array(publicPath).default([]),
     private: z.boolean().default(false),
+    /** Main language, when GitHub's byte count names the wrong one (notebooks, old code). */
+    language: z.string().min(1).optional(),
+    /** Replaced by newer work: shown as "Legacy" whatever the last push says. */
+    legacy: z.boolean().default(false),
   })
   .strict();
 export type ProjectFrontmatter = z.infer<typeof projectFrontmatter>;

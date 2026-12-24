@@ -50,7 +50,7 @@ export function valueNoise(
       y0 = Math.floor(fy);
     const tx = ease(fx - x0),
       ty = ease(fy - y0);
-    const at = (i: number, j: number) => grid[j * gw + i] ?? 0;
+    const at = (i: number, j: number) => grid[j * gw + i]!;
     const top = at(x0, y0) + (at(x0 + 1, y0) - at(x0, y0)) * tx;
     const bottom = at(x0, y0 + 1) + (at(x0 + 1, y0 + 1) - at(x0, y0 + 1)) * tx;
     return top + (bottom - top) * ty;
@@ -68,7 +68,7 @@ function cornerColour(img: Pixels) {
     [w - 2, h - 2],
   ].map(([x, y]) => (y! * w + x!) * 4);
   const avg = (k: number) =>
-    corners.reduce((s, i) => s + (d[i + k] ?? 0), 0) / corners.length;
+    corners.reduce((s, i) => s + d[i + k]!, 0) / corners.length;
   return [avg(0), avg(1), avg(2), avg(3)] as const;
 }
 

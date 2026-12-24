@@ -9,7 +9,8 @@ import {
 } from "./schema";
 import { getSnapshot } from "./github";
 
-export type ProjectStatus = "active" | "maintained" | "archived" | "private";
+export type ProjectStatus =
+  "active" | "maintained" | "legacy" | "archived" | "private";
 
 export type Project = {
   slug: string;
@@ -131,14 +132,14 @@ export function buildProjects(input: {
       screenshots: fm.screenshots,
       stars: repo?.stars ?? null,
       forks: repo?.forks ?? null,
-      language: repo?.language || null,
+      language: fm.language ?? (repo?.language || null),
       languages: repo ? shares(repo) : [],
       topics: repo?.topics ?? [],
       releases: repo?.releases ?? [],
       commits: repo?.commits ?? [],
       createdAt: repo?.createdAt ?? null,
       pushedAt: repo?.pushedAt ?? null,
-      status: statusOf(repo, now),
+      status: fm.legacy ? "legacy" : statusOf(repo, now),
       writeup: body,
       hasReadme: repo?.hasReadme ?? false,
       readmePath: repo?.readmePath ?? null,

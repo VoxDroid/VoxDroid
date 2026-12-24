@@ -25,6 +25,7 @@ export const STATUSES = [
   ["", "Any status"],
   ["active", "Active"],
   ["maintained", "Maintained"],
+  ["legacy", "Legacy"],
   ["archived", "Archived"],
   ["private", "Private"],
 ] as const;
