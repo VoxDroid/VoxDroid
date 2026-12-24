@@ -4,9 +4,11 @@ import rehypeRaw from "rehype-raw";
 import rehypeSanitize from "rehype-sanitize";
 import rehypeSlug from "rehype-slug";
 import remarkGfm from "remark-gfm";
+import { NewTabNote } from "@/components/NewTabNote";
 import { ReadmeImage } from "@/components/ReadmeImage";
 import { resolveReadmeUrl } from "@/lib/markdown-urls";
 import rehypeLabelLinks from "@/lib/rehype-label-links";
+import { rehypeAnchors, rehypePictures } from "@/lib/rehype-readme";
 import { plainMathText } from "@/lib/readme-math";
 import remarkAlerts from "@/lib/remark-alerts";
 
@@ -34,6 +36,8 @@ function shifted(level: number) {
 }
 
 export function Markdown({ children, className, repo }: Props) {
+  // Heading ids get a prefix, so a README's "Releases" cannot clash with the page's own section.
+  const prefix = repo ? "readme-" : "writeup-";
   const components: Components = {
     h1: shifted(1),
     h2: shifted(2),
@@ -55,6 +59,7 @@ export function Markdown({ children, className, repo }: Props) {
             : {})}
         >
           {label}
+          {external && !rest["aria-label"] ? <NewTabNote /> : null}
         </a>
       );
     },
@@ -70,14 +75,16 @@ export function Markdown({ children, className, repo }: Props) {
         rehypePlugins={[
           rehypeRaw,
           rehypeSanitize,
-          rehypeSlug,
+          [rehypeSlug, { prefix }],
           rehypeLabelLinks,
+          [rehypePictures, repo],
+          [rehypeAnchors, prefix],
         ]}
         components={components}
         urlTransform={(url, key) =>
           repo
             ? resolveReadmeUrl(url, key === "src" ? "image" : "link", repo)
-            : /^(https?:|mailto:|#|\/)/i.test(url)
+            : /^(https?:|mailto:|#|\/(?!\/))/i.test(url)
               ? url
               : ""
         }

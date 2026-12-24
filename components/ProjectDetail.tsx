@@ -3,6 +3,7 @@ import Link from "next/link";
 import type React from "react";
 import type { ReactNode } from "react";
 import { Markdown } from "@/components/Markdown";
+import { NewTabNote } from "@/components/NewTabNote";
 import { SoftName } from "@/components/SoftName";
 import { imageSize, type Project } from "@/lib/content";
 import { formatDate, formatNumber, STATUS_LABEL } from "@/lib/format";
@@ -122,10 +123,7 @@ export function ProjectDetail({
                     rel="noopener noreferrer"
                   >
                     {l.label} <span aria-hidden="true">↗</span>
-                    <span className="visually-hidden">
-                      {" "}
-                      (opens in a new tab)
-                    </span>
+                    <NewTabNote />
                   </a>
                 </li>
               ))}
@@ -229,6 +227,7 @@ export function ProjectDetail({
                       height={size.height}
                       sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 600px"
                     />
+                    <NewTabNote />
                   </a>
                 </li>
               );
@@ -265,6 +264,7 @@ export function ProjectDetail({
               <li key={r.tag} className={c.listItem}>
                 <a href={r.url} target="_blank" rel="noopener noreferrer">
                   {r.name}
+                  <NewTabNote />
                 </a>
                 <span className={c.listMeta}>
                   {r.tag} · {formatDate(r.date)}
@@ -285,6 +285,7 @@ export function ProjectDetail({
               <li key={commit.sha} className={c.listItem}>
                 <a href={commit.url} target="_blank" rel="noopener noreferrer">
                   {commit.message || commit.sha}
+                  <NewTabNote />
                 </a>
                 <span className={c.listMeta}>
                   {commit.sha} · {formatDate(commit.date)}

@@ -3,7 +3,7 @@
  * without an accessible name. This rehype step labels such links with where they go.
  */
 
-type HastNode = {
+export type HastNode = {
   type: string;
   tagName?: string;
   value?: string;
