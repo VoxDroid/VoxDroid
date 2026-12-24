@@ -334,7 +334,7 @@ the file tools.
 | `docs/protocol.md` | The contract between the parts. |
 | `docs/design.md` | The visual design guidelines. |
 | `docs/providers.md` | The chat sites: how far each is tested and what is known not to work. |
-| `docs/testing.md` | What the tests cover and what they leave out. |
+| `docs/testing.md` | How much of the program the tests go through, and what that number does not say. |
 | `docs/releasing.md` | How a release is made and how an update is trusted. |
 | `docs/roadmap.md` | What is done, what comes next and what waits. |
 | `docs/concept-v2.md`, `docs/concept-v3.md` | Earlier concept documents, kept as history. Where they differ from `docs/protocol.md`, the protocol is right. |
@@ -434,8 +434,8 @@ engine's 47615 to 47624 and the mock chat's 47690 (the extension's tests also
 use 47691). Run one suite at a time, with those ports free; a running Galamay
 app on one of them gets in the way.
 
-How much of the program the tests go through, and what they leave out, is in
-[docs/testing.md](docs/testing.md).
+How much of the program the tests go through, and what that number does not say,
+is in [docs/testing.md](docs/testing.md).
 
 </details>
 
@@ -448,7 +448,8 @@ How much of the program the tests go through, and what they leave out, is in
   the scope rules, the journal and the task rules. Code follows it.
 - [docs/roadmap.md](docs/roadmap.md) says what is being built and what waits.
 - [docs/providers.md](docs/providers.md) says how far each chat site is tested.
-- [docs/testing.md](docs/testing.md) says what the tests cover and leave out.
+- [docs/testing.md](docs/testing.md) says how much of the program the tests
+  go through, and what that number does not say.
 - [docs/translating.md](docs/translating.md) is how the languages work.
 - [docs/releasing.md](docs/releasing.md) is how a version is released.
 - [docs/design.md](docs/design.md) covers the icon, colour and type tokens,
