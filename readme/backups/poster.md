@@ -76,14 +76,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;25</td><td>Merged 43 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/177">#177</a> fix: remediate v0.74.0 audit regressions and release v0.75.0</td></tr>
-<tr><td>Dec&nbsp;25</td><td>Pushed 656 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;25</td><td>Pushed 542 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
-<tr><td>Dec&nbsp;25</td><td>Pushed 78 commits to <a href="https://github.com/VoxDroid/RoNoscez">RoNoscez</a></td></tr>
-<tr><td>Dec&nbsp;25</td><td>Pushed 4 commits to <a href="https://github.com/VoxDroid/amber">amber</a></td></tr>
-<tr><td>Dec&nbsp;25</td><td>Opened <a href="https://github.com/VoxDroid/Galamay/pull/14">#14</a> Fixes from the live tests, and a Stop that holds in <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
-<tr><td>Dec&nbsp;25</td><td>Released 2 versions of <a href="https://github.com/VoxDroid/Galamay">Galamay</a>, latest <a href="https://github.com/VoxDroid/Galamay/releases/tag/v0.4.1">v0.4.1</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Released 3 versions of <a href="https://github.com/VoxDroid/Galamay">Galamay</a>, latest <a href="https://github.com/VoxDroid/Galamay/releases/tag/v0.4.2">v0.4.2</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Closed <a href="https://github.com/VoxDroid/PawchiveDownloader/issues/66">#66</a> Add the function of downloading all posts in one creator folder instead… in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/38">#38</a> Release 1.4.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/73">#73</a> Release 2.5.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Merged 36 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/180">#180</a> fix: v0.77.0 audit fixes across lexer, resolver, codegen, lint, stdlib,…</td></tr>
+<tr><td>Dec&nbsp;25</td><td>Merged 7 pull requests in <a href="https://github.com/VoxDroid/Galamay">Galamay</a>, latest <a href="https://github.com/VoxDroid/Galamay/pull/15">#15</a> Release 0.4.2</td></tr>
+<tr><td>Dec&nbsp;25</td><td>Released <a href="https://github.com/VoxDroid/RoNoscez/releases/tag/v0.1.0">v0.1.0</a> of <a href="https://github.com/VoxDroid/RoNoscez">RoNoscez</a></td></tr>
 </table>
-<sub>Last 14 days: 1602 commits, 61 pull requests merged, 5 releases. Updated Dec 25, 2026, 6:29 PM GMT+9.</sub>
+<sub>Last 14 days: 1635 commits, 55 pull requests merged, 1 issue closed, 6 releases. Updated Dec 26, 2026, 5:05 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
