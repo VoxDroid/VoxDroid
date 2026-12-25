@@ -95,14 +95,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;24</td><td>Merged 4 pull requests in <a href="https://github.com/VoxDroid/Galamay">Galamay</a>, latest <a href="https://github.com/VoxDroid/Galamay/pull/12">#12</a> Every line, region, branch and function runs in a test</td></tr>
-<tr><td>Dec&nbsp;24</td><td>Merged 42 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/170">#170</a> fix(ci): match install.sh and install.ps1 version flags in release veri…</td></tr>
-<tr><td>Dec&nbsp;24</td><td>Pushed 650 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;24</td><td>Pushed 544 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
-<tr><td>Dec&nbsp;24</td><td>Pushed 3 commits to <a href="https://github.com/VoxDroid/amber">amber</a></td></tr>
-<tr><td>Dec&nbsp;24</td><td>Merged 3 pull requests in <a href="https://github.com/VoxDroid/VoxDroid">VoxDroid</a>, latest <a href="https://github.com/VoxDroid/VoxDroid/pull/16">#16</a> Lead with Galamay and shorten the README</td></tr>
-<tr><td>Dec&nbsp;24</td><td>Released <a href="https://github.com/VoxDroid/Galamay/releases/tag/v0.4.0">v0.4.0</a> of <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Merged 43 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/177">#177</a> fix: remediate v0.74.0 audit regressions and release v0.75.0</td></tr>
+<tr><td>Dec&nbsp;25</td><td>Pushed 656 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Pushed 542 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Pushed 78 commits to <a href="https://github.com/VoxDroid/RoNoscez">RoNoscez</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Pushed 4 commits to <a href="https://github.com/VoxDroid/amber">amber</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Opened <a href="https://github.com/VoxDroid/Galamay/pull/14">#14</a> Fixes from the live tests, and a Stop that holds in <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Dec&nbsp;25</td><td>Released 2 versions of <a href="https://github.com/VoxDroid/Galamay">Galamay</a>, latest <a href="https://github.com/VoxDroid/Galamay/releases/tag/v0.4.1">v0.4.1</a></td></tr>
 </table>
-<sub>Last 14 days: 1525 commits, 59 pull requests merged, 10 releases. Updated Dec 25, 2026, 5:13 AM GMT+9.</sub>
+<sub>Last 14 days: 1602 commits, 61 pull requests merged, 5 releases. Updated Dec 25, 2026, 6:29 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>

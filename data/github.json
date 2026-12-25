@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-24T20:14:02.371Z",
+  "generatedAt": "2026-12-25T09:29:36.700Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
     "followers": 25,
     "following": 8,
-    "publicRepos": 74,
+    "publicRepos": 75,
     "stars": 710,
     "forks": 98
   },
   "contributions": {
-    "total": 8744,
-    "lastYear": 4750,
+    "total": 8847,
+    "lastYear": 4843,
     "weeks": [
-      106,
-      169,
-      140,
-      79,
-      21,
-      35,
+      112,
+      177,
+      137,
+      61,
+      23,
+      32,
       29,
+      51,
+      117,
+      60,
+      89,
+      124,
+      82,
+      107,
       37,
-      99,
-      88,
-      85,
-      119,
-      86,
-      103,
-      48,
       46,
-      21,
-      59,
+      37,
+      41,
       17,
       14,
       18,
@@ -59,45 +59,45 @@
       14,
       30,
       44,
-      95,
-      160,
-      110,
-      319,
-      776,
-      1254,
-      168
+      111,
+      168,
+      108,
+      309,
+      900,
+      1340,
+      47
     ],
-    "current": 645,
-    "longest": 645
+    "current": 646,
+    "longest": 646
   },
   "languages": [
     {
       "name": "PHP",
-      "share": 28.2
+      "share": 27.4
     },
     {
       "name": "Rust",
-      "share": 24.5
+      "share": 23.9
     },
     {
       "name": "TypeScript",
-      "share": 18.9
+      "share": 21
     },
     {
       "name": "Python",
-      "share": 9.8
+      "share": 9.5
     },
     {
       "name": "Jupyter Notebook",
-      "share": 6.3
+      "share": 6.2
     },
     {
       "name": "Svelte",
-      "share": 2.8
+      "share": 2.7
     },
     {
       "name": "Kotlin",
-      "share": 1.9
+      "share": 1.8
     },
     {
       "name": "JavaScript",
@@ -105,6 +105,31 @@
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-25",
+      "text": "Released v0.4.1 of Galamay",
+      "url": "https://github.com/VoxDroid/Galamay"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Pushed to Galamay",
+      "url": "https://github.com/VoxDroid/Galamay"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Pushed to PawchiveDownloader",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Pushed to PawchiveDownloader-BrowserExtension",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
+    },
     {
       "date": "2026-12-24",
       "text": "Released v0.4.0 of Galamay",
@@ -122,26 +147,11 @@
     },
     {
       "date": "2026-12-23",
-      "text": "Released v2.4.0 of PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
-    },
-    {
-      "date": "2026-12-23",
       "text": "Pushed to PawchiveDownloader",
       "url": "https://github.com/VoxDroid/PawchiveDownloader"
     },
     {
       "date": "2026-12-23",
-      "text": "Pushed to PawchiveDownloader-BrowserExtension",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Pushed to izel",
-      "url": "https://github.com/VoxDroid/izel"
-    },
-    {
-      "date": "2026-12-22",
       "text": "Pushed to PawchiveDownloader-BrowserExtension",
       "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
     }
@@ -1342,7 +1352,7 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2026-12-08T00:17:26Z",
-      "pushedAt": "2026-12-24T11:40:16Z",
+      "pushedAt": "2026-12-25T09:10:57Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
@@ -1354,7 +1364,7 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "bytes": 5134813
+          "bytes": 5134947
         },
         {
           "name": "Svelte",
@@ -1411,6 +1421,12 @@
       ],
       "releases": [
         {
+          "tag": "v0.4.1",
+          "name": "Galamay 0.4.1",
+          "date": "2026-12-25T00:39:24Z",
+          "url": "https://github.com/VoxDroid/Galamay/releases/tag/v0.4.1"
+        },
+        {
           "tag": "v0.4.0",
           "name": "Galamay 0.4.0",
           "date": "2026-12-24T00:42:45Z",
@@ -1436,6 +1452,24 @@
         }
       ],
       "commits": [
+        {
+          "sha": "fddcf34",
+          "message": "Merge pull request #13 from VoxDroid/release-0.4.1",
+          "date": "2026-12-24T23:29:47Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/fddcf348e50c755cc934e74a54e54da4835c5faf"
+        },
+        {
+          "sha": "013eb2b",
+          "message": "Release 0.4.1",
+          "date": "2026-12-24T22:44:22Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/013eb2b6b399a65149317b5ab201c026a1637e0c"
+        },
+        {
+          "sha": "4e05278",
+          "message": "Extension: the test of one look for the app waits for the usual next …",
+          "date": "2026-12-24T22:43:47Z",
+          "url": "https://github.com/VoxDroid/Galamay/commit/4e05278a942487a07be75418dab02eb43c5974ef"
+        },
         {
           "sha": "1b01352",
           "message": "Merge pull request #12 from VoxDroid/full-coverage",
@@ -1465,24 +1499,6 @@
           "message": "Tests: the relay in the pairing test serves only its own extension, n…",
           "date": "2026-12-24T10:07:49Z",
           "url": "https://github.com/VoxDroid/Galamay/commit/fb5540ab5ec876b50c5f61f44763d4ca8ef6a04d"
-        },
-        {
-          "sha": "268e8d9",
-          "message": "Tests: a step with a command waits as long as the command may take on…",
-          "date": "2026-12-24T09:47:25Z",
-          "url": "https://github.com/VoxDroid/Galamay/commit/268e8d91b1cb84fa3a1d15e4f46dc734909fedaa"
-        },
-        {
-          "sha": "87973dc",
-          "message": "The Dock icon, a click on a notification and a missing notification p…",
-          "date": "2026-12-24T09:39:08Z",
-          "url": "https://github.com/VoxDroid/Galamay/commit/87973dc3f8ea30b92e777e984382e30bfbb34f50"
-        },
-        {
-          "sha": "5c2e479",
-          "message": "The program's real start, its second start, quitting and the folder d…",
-          "date": "2026-12-24T09:16:00Z",
-          "url": "https://github.com/VoxDroid/Galamay/commit/5c2e4798f5e29fb4a5d75119080217dbcbcdf68c"
         }
       ],
       "readmePath": "VoxDroid/Galamay/README.md",
@@ -1603,14 +1619,14 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-24T10:56:56Z",
+      "pushedAt": "2026-12-25T09:28:42Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 4464854
+          "bytes": 4542309
         },
         {
           "name": "Python",
@@ -1620,17 +1636,17 @@
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 66092
+          "bytes": 70585
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 48522
+          "bytes": 49841
         },
         {
           "name": "PowerShell",
           "color": "#012456",
-          "bytes": 5628
+          "bytes": 7699
         },
         {
           "name": "HTML",
@@ -1672,84 +1688,84 @@
       ],
       "releases": [
         {
-          "tag": "v0.68.0",
-          "name": "v0.68.0",
-          "date": "2026-12-24T10:46:28Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.68.0"
+          "tag": "v0.74.0",
+          "name": "v0.74.0",
+          "date": "2026-12-25T07:34:44Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.74.0"
         },
         {
-          "tag": "v0.67.0",
-          "name": "v0.67.0",
-          "date": "2026-12-24T09:21:05Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.67.0"
+          "tag": "v0.73.0",
+          "name": "v0.73.0",
+          "date": "2026-12-25T04:58:12Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.73.0"
         },
         {
-          "tag": "v0.66.0",
-          "name": "v0.66.0",
-          "date": "2026-12-24T05:42:00Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.66.0"
+          "tag": "v0.72.0",
+          "name": "v0.72.0",
+          "date": "2026-12-25T03:29:39Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.72.0"
         },
         {
-          "tag": "v0.65.0",
-          "name": "v0.65.0",
-          "date": "2026-12-24T01:19:59Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.65.0"
+          "tag": "v0.71.0",
+          "name": "v0.71.0",
+          "date": "2026-12-25T01:19:28Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.71.0"
         },
         {
-          "tag": "v0.64.0",
-          "name": "v0.64.0",
-          "date": "2026-12-24T00:34:49Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.64.0"
+          "tag": "v0.70.0",
+          "name": "v0.70.0",
+          "date": "2026-12-25T00:13:13Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.70.0"
         }
       ],
       "commits": [
+        {
+          "sha": "1c75c98",
+          "message": "fix: remediate v0.74.0 audit regressions and ship v0.75.0 (#177)",
+          "date": "2026-12-25T09:27:25Z",
+          "url": "https://github.com/VoxDroid/izel/commit/1c75c98dcc2b723709415009f92bcf42c5b3b39c"
+        },
+        {
+          "sha": "59e7ea9",
+          "message": "fix(release): remediate v0.73.0 audit findings and bump to v0.74.0 (#…",
+          "date": "2026-12-25T07:30:29Z",
+          "url": "https://github.com/VoxDroid/izel/commit/59e7ea92ddae1bd03837c81c9aefa7935553bd90"
+        },
+        {
+          "sha": "b756d06",
+          "message": "fix(audit): remediate v0.72.0 10-track findings and bump to v0.73.0 (…",
+          "date": "2026-12-25T04:54:28Z",
+          "url": "https://github.com/VoxDroid/izel/commit/b756d06a34d4edcdce59cb5e7c13fe406b302e9d"
+        },
+        {
+          "sha": "a5f8a94",
+          "message": "fix: remediate v0.72.0 audit findings across lexer, resolver, optimiz…",
+          "date": "2026-12-25T03:25:21Z",
+          "url": "https://github.com/VoxDroid/izel/commit/a5f8a9417bb1abecfb39532c4928e0de0036fb40"
+        },
+        {
+          "sha": "8241559",
+          "message": "fix(compiler,std,pm,tooling,docs): v0.71.0 concrete audit remediation…",
+          "date": "2026-12-25T01:15:09Z",
+          "url": "https://github.com/VoxDroid/izel/commit/8241559300d665dc8b02f420adcac18baf6e1fea"
+        },
+        {
+          "sha": "69298d7",
+          "message": "fix: v0.70.0 audit remediation across codegen, opt, diagnostics, type…",
+          "date": "2026-12-25T00:08:54Z",
+          "url": "https://github.com/VoxDroid/izel/commit/69298d741e9433b2f1c69a71be453d22bdfa6bc1"
+        },
+        {
+          "sha": "d7a929d",
+          "message": "fix(compiler,tooling,release): v0.69.0 audit remediation across T1-T1…",
+          "date": "2026-12-24T23:09:37Z",
+          "url": "https://github.com/VoxDroid/izel/commit/d7a929dbaa7f672b54d277e8a18c9efda789a713"
+        },
         {
           "sha": "76132af",
           "message": "fix(ci): match install.sh and install.ps1 version flags in release ve…",
           "date": "2026-12-24T10:42:45Z",
           "url": "https://github.com/VoxDroid/izel/commit/76132af138d9578fbf8654da752683f81db0ba9c"
-        },
-        {
-          "sha": "a709c23",
-          "message": "fix: remediate v0.68.0 10-track audit findings and release v0.68.0 (#…",
-          "date": "2026-12-24T10:37:57Z",
-          "url": "https://github.com/VoxDroid/izel/commit/a709c23f7c5da83fbcc504b107a72af1b35bce97"
-        },
-        {
-          "sha": "0b6efd6",
-          "message": "fix(compiler,pm,tooling): remediate v0.67.0 audit findings across T1-…",
-          "date": "2026-12-24T09:17:08Z",
-          "url": "https://github.com/VoxDroid/izel/commit/0b6efd6ac1fe30e425dee82b7a4d777d28178050"
-        },
-        {
-          "sha": "46c0727",
-          "message": "fix: remediate v0.66.0 audit findings across typeck, borrow, codegen,…",
-          "date": "2026-12-24T05:38:27Z",
-          "url": "https://github.com/VoxDroid/izel/commit/46c0727680887604eda0a0f6ebcbb1e447076417"
-        },
-        {
-          "sha": "4c709c8",
-          "message": "fix(compiler): v0.65.0 audit remediation across lexer, borrow, typeck…",
-          "date": "2026-12-24T01:16:34Z",
-          "url": "https://github.com/VoxDroid/izel/commit/4c709c88ad4082d637054522535584c3b0fdd493"
-        },
-        {
-          "sha": "76a781f",
-          "message": "fix(compiler): v0.64.0 audit remediation across frontend, codegen, pm…",
-          "date": "2026-12-24T00:30:32Z",
-          "url": "https://github.com/VoxDroid/izel/commit/76a781fc47e6bf9fd8c9ca4429bc1d6429fb4a50"
-        },
-        {
-          "sha": "33194b9",
-          "message": "fix: v0.63.0 audit remediation across lexer, typeck, borrowck, hir, c…",
-          "date": "2026-12-23T23:37:41Z",
-          "url": "https://github.com/VoxDroid/izel/commit/33194b9d0ee4f9a9d8767595219560a7214fbfc0"
-        },
-        {
-          "sha": "81a523c",
-          "message": "fix(compiler): v0.62.0 audit remediation across codegen, borrow, fron…",
-          "date": "2026-12-23T14:02:45Z",
-          "url": "https://github.com/VoxDroid/izel/commit/81a523c9d12cceb1098769230d5908b2b50eef88"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -2489,7 +2505,7 @@
       "forks": 6,
       "archived": false,
       "createdAt": "2026-11-18T01:05:03Z",
-      "pushedAt": "2026-12-24T08:51:14Z",
+      "pushedAt": "2026-12-25T09:03:24Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
@@ -3694,7 +3710,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-24T09:19:36Z",
+      "pushedAt": "2026-12-24T20:14:07Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3744,6 +3760,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "13f011c",
+          "message": "Update README with recent activity",
+          "date": "2026-12-24T20:14:06Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/13f011c491880fe03f074ad8e7ab18a92275368d"
+        },
+        {
           "sha": "1587e9d",
           "message": "Update README with recent activity",
           "date": "2026-12-24T09:19:35Z",
@@ -3784,12 +3806,6 @@
           "message": "Refresh the profile README",
           "date": "2026-12-24T01:31:24Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/c3a4644779e68750ef6e0b7b5a7972c275d3ba86"
-        },
-        {
-          "sha": "4ac162e",
-          "message": "Polish the portfolio at every screen size and test all of its code",
-          "date": "2026-12-24T01:27:40Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/4ac162ef6c0acd75c1ad8272e6b3e6f7af19819a"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",
