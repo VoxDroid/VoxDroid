@@ -208,12 +208,14 @@ folder and press Reload on the extensions page. Firefox has an add-on signed by 
 | --- | --- |
 | Gemini, Google AI Studio, claude.ai, T3 Chat | Passed the long test in full on 2026-12-15 |
 | DeepSeek, Kimi, Mistral Le Chat, OpenRouter | Ran on 2026-12-15 until the site's own limit for free use, which Galamay reports |
-| ChatGPT, Grok | Run by hand on 2026-12-09, not with the long test |
+| ChatGPT, Grok | Run by hand on 2026-12-09. On 2026-12-25 the ten single steps of the long test went through on ChatGPT and five of them on Grok, then each site's own limit came |
 | Perplexity, Z.ai, Duck.ai | Built from a recording of each page; the long test ran on 2026-12-23 until the site's own limit for free use, which Galamay reports |
 | Qwen | Built from a recording of the page on 2026-12-22 and corrected after its first runs; in the long test on 2026-12-23 five calls at once and ten single steps passed; the read of a long file first stopped at a long result and passed after a correction |
 
 The long test is ten files one step at a time, a 600-line read, five calls in
-one reply, an exact copy, and an edit with its undo. Most tools added after it
+one reply, an exact copy, and an edit with its undo. A picture and a text file
+attached to the chat were read back by the AI on ChatGPT, claude.ai, Google AI
+Studio, Mistral Le Chat, DeepSeek and Qwen on 2026-12-25. Most tools added after it
 have been tested with a stand-in chat only; the [roadmap](docs/roadmap.md)
 says which were tried on a real site.
 
@@ -259,6 +261,8 @@ edits, Auto and Bypass, which only you can turn on in the app, let more go
 ahead without asking; in Bypass only the clipboard and the screen still ask.
 An approval counts only for the exact call you were shown. Every change is
 journaled before it is made, so it can be undone, and deleted files go to Galamay's own trash.
+After you press Stop, nothing runs in that chat until something new is asked there,
+also when the AI was still writing.
 A reply from the AI is acted on at most once, and each call in it runs at
 most once, also after the app restarts: the engine records them on disk
 before it acts, and acts on nothing it cannot record. The rules are in [protocol section 7](docs/protocol.md#7-scopes-and-permissions)
