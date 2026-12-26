@@ -46,7 +46,7 @@ It is the successor of [KemonoDownloader](#coming-from-kemonodownloader), and it
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | **3 sites**            | Pawchive, Kemono (Discord servers, too) and Coomer, with old kemono.su and coomer.su links still opening                            |
 | **5 outside hosts**    | Mega (decrypted locally), Google Drive, Dropbox, Pixeldrain and MediaFire, and links straight to a file on hosts such as catbox.moe |
-| **6.6 MB**             | the Windows installer download (8.5 MB portable); native installers for Windows, macOS (universal) and Linux                        |
+| **6.5 MB**             | the Windows installer download (8.5 MB portable); native installers for Windows, macOS (universal) and Linux                        |
 | **Android too**        | the same app on phones and tablets, with a phone layout and downloads that go on in the background                                  |
 | **Files verified**     | every file from the sites is SHA-256 checked against the site's own hash, and resumed after any interruption                        |
 | **Never stuck**        | dead media servers detected in seconds, thumbnails as a fallback, failed files retried later                                        |
@@ -62,7 +62,7 @@ How it compares with the other Pawchive, Kemono and Coomer downloaders (checked 
 
 Pawchive Downloader is the successor of [KemonoDownloader](https://github.com/VoxDroid/KemonoDownloader). KemonoDownloader 5.16.0, released on 20 November 2026, is its final version: the project is now a legacy project. It stays available and open source, but new features and site updates go into Pawchive Downloader.
 
-**Why a new app.** KemonoDownloader is a Python and PyQt6 app that grew one tab at a time. Shipping Python and Qt made it 54 to 82 MB on Windows, and features such as downloads that survive a restart, one queue for everything, files on outside hosts and a watchlist did not fit its design. Pawchive Downloader was written from scratch instead, with a Rust download engine and a Svelte interface in Tauri, and is 6.6 MB.
+**Why a new app.** KemonoDownloader is a Python and PyQt6 app that grew one tab at a time. Shipping Python and Qt made it 54 to 82 MB on Windows, and features such as downloads that survive a restart, one queue for everything, files on outside hosts and a watchlist did not fit its design. Pawchive Downloader was written from scratch instead, with a Rust download engine and a Svelte interface in Tauri, and is 6.5 MB.
 
 **What carries over.**
 
