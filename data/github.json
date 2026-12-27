@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-26T19:05:56.121Z",
+  "generatedAt": "2026-12-27T09:25:50.155Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
     "followers": 25,
     "following": 8,
     "publicRepos": 76,
-    "stars": 720,
-    "forks": 98
+    "stars": 732,
+    "forks": 99
   },
   "contributions": {
-    "total": 9110,
-    "lastYear": 5089,
+    "total": 9400,
+    "lastYear": 5369,
     "weeks": [
-      115,
-      175,
-      140,
-      43,
-      22,
-      32,
-      41,
+      114,
+      188,
+      136,
+      30,
+      26,
+      26,
+      40,
       55,
       106,
-      57,
+      77,
+      98,
+      96,
       104,
-      108,
-      91,
-      99,
-      39,
+      88,
+      35,
       42,
       50,
       28,
@@ -43,10 +43,10 @@
       24,
       14,
       14,
-      14,
-      23,
-      14,
-      19,
+      22,
+      15,
+      18,
+      15,
       14,
       14,
       14,
@@ -58,42 +58,42 @@
       14,
       14,
       30,
-      71,
-      149,
-      132,
-      136,
-      500,
-      888,
-      1277,
-      135
+      72,
+      161,
+      125,
+      138,
+      693,
+      828,
+      1335,
+      224
     ],
-    "current": 647,
-    "longest": 647
+    "current": 648,
+    "longest": 648
   },
   "languages": [
     {
-      "name": "PHP",
-      "share": 26.1
+      "name": "Rust",
+      "share": 27.1
     },
     {
-      "name": "Rust",
-      "share": 25.4
+      "name": "PHP",
+      "share": 25.3
     },
     {
       "name": "TypeScript",
-      "share": 21.9
+      "share": 21.7
     },
     {
       "name": "Python",
-      "share": 9
+      "share": 8.8
     },
     {
       "name": "Jupyter Notebook",
-      "share": 5.9
+      "share": 5.7
     },
     {
       "name": "Svelte",
-      "share": 2.7
+      "share": 2.6
     },
     {
       "name": "Kotlin",
@@ -106,13 +106,33 @@
   ],
   "activity": [
     {
+      "date": "2026-12-27",
+      "text": "Released v0.4.0 of RoNoscez",
+      "url": "https://github.com/VoxDroid/RoNoscez"
+    },
+    {
       "date": "2026-12-26",
       "text": "Pushed to Suave",
       "url": "https://github.com/VoxDroid/Suave"
     },
     {
       "date": "2026-12-26",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Pushed to PawchiveDownloader",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader"
+    },
+    {
+      "date": "2026-12-26",
       "text": "Released v0.3.0 of RoNoscez",
+      "url": "https://github.com/VoxDroid/RoNoscez"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Pushed to RoNoscez",
       "url": "https://github.com/VoxDroid/RoNoscez"
     },
     {
@@ -122,28 +142,8 @@
     },
     {
       "date": "2026-12-26",
-      "text": "Released v2.5.0 of PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
-    },
-    {
-      "date": "2026-12-26",
-      "text": "Pushed to PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
-    },
-    {
-      "date": "2026-12-26",
-      "text": "Released v0.2.0 of RoNoscez",
-      "url": "https://github.com/VoxDroid/RoNoscez"
-    },
-    {
-      "date": "2026-12-26",
-      "text": "Pushed to RoNoscez",
-      "url": "https://github.com/VoxDroid/RoNoscez"
-    },
-    {
-      "date": "2026-12-25",
-      "text": "Pushed to PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
+      "text": "Pushed to PawchiveDownloader-BrowserExtension",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
     },
     {
       "date": "2026-12-25",
@@ -152,8 +152,8 @@
     },
     {
       "date": "2026-12-25",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
+      "text": "Pushed to PawchiveDownloader",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader"
     }
   ],
   "repos": {
@@ -1348,7 +1348,7 @@
       "description": "Turn web AI chats like ChatGPT and Gemini into agents on your computer: files, commands, Blender, Roblox Studio and any MCP server. No API key. It asks you first, and file changes can be undone.",
       "url": "https://github.com/VoxDroid/Galamay",
       "homepage": "https://voxdroid.github.io/Galamay/",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "archived": false,
       "createdAt": "2026-12-08T00:17:26Z",
@@ -1619,24 +1619,24 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-26T16:17:56Z",
+      "pushedAt": "2026-12-27T08:15:27Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 4713190
+          "bytes": 4793992
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "bytes": 148627
+          "bytes": 154611
         },
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 74578
+          "bytes": 77001
         },
         {
           "name": "JavaScript",
@@ -1688,6 +1688,24 @@
       ],
       "releases": [
         {
+          "tag": "v0.87.0",
+          "name": "v0.87.0",
+          "date": "2026-12-27T04:33:54Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.87.0"
+        },
+        {
+          "tag": "v0.86.0",
+          "name": "v0.86.0",
+          "date": "2026-12-27T01:16:59Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.86.0"
+        },
+        {
+          "tag": "v0.85.0",
+          "name": "v0.85.0",
+          "date": "2026-12-26T22:45:57Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.85.0"
+        },
+        {
           "tag": "v0.84.0",
           "name": "v0.84.0",
           "date": "2026-12-26T16:20:56Z",
@@ -1698,27 +1716,39 @@
           "name": "v0.83.0",
           "date": "2026-12-26T11:36:50Z",
           "url": "https://github.com/VoxDroid/izel/releases/tag/v0.83.0"
-        },
-        {
-          "tag": "v0.82.0",
-          "name": "v0.82.0",
-          "date": "2026-12-26T10:56:28Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.82.0"
-        },
-        {
-          "tag": "v0.81.0",
-          "name": "v0.81.0",
-          "date": "2026-12-26T06:08:38Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.81.0"
-        },
-        {
-          "tag": "v0.80.0",
-          "name": "v0.80.0",
-          "date": "2026-12-26T01:36:02Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.80.0"
         }
       ],
       "commits": [
+        {
+          "sha": "02e47cc",
+          "message": "fix(compiler,tooling): ship v0.88.0 audit fixes and version bump (#192)",
+          "date": "2026-12-27T08:11:28Z",
+          "url": "https://github.com/VoxDroid/izel/commit/02e47cc7c5dc1b29586eb1b4fbd0b0fd5a4ddea7"
+        },
+        {
+          "sha": "13b7dc5",
+          "message": "fix: harden MIR branch/switch lowering, typeck ops, LSP traversal, dr…",
+          "date": "2026-12-27T04:29:50Z",
+          "url": "https://github.com/VoxDroid/izel/commit/13b7dc54c25c7636195efd947e5918275cf6010e"
+        },
+        {
+          "sha": "21a0a63",
+          "message": "fix: v0.86.0 audit fixes, unified const eval, safe linking, and cover…",
+          "date": "2026-12-27T01:12:35Z",
+          "url": "https://github.com/VoxDroid/izel/commit/21a0a63fef024a7255c2ef8883b04dda95bfe474"
+        },
+        {
+          "sha": "2869edf",
+          "message": "docs(security): bump supported branch to 0.85.x for v0.85.0 release (…",
+          "date": "2026-12-26T22:42:20Z",
+          "url": "https://github.com/VoxDroid/izel/commit/2869edff05964de0fe913b95019802e530000bd6"
+        },
+        {
+          "sha": "a661edc",
+          "message": "fix: ship v0.85.0 audit remediation across compiler, stdlib, tooling,…",
+          "date": "2026-12-26T22:34:14Z",
+          "url": "https://github.com/VoxDroid/izel/commit/a661edc69695dd9b2943327b376ef450e94426c1"
+        },
         {
           "sha": "1f16e90",
           "message": "fix: ship v0.84.0 audit fixes across compiler, stdlib, tooling, and C…",
@@ -1736,36 +1766,6 @@
           "message": "fix: resolve 10 v0.81.0 audit findings and bump to v0.82.0 (#185)",
           "date": "2026-12-26T10:52:04Z",
           "url": "https://github.com/VoxDroid/izel/commit/d6e650fecfb8b77b3336e5cf4c26b72c482abc7c"
-        },
-        {
-          "sha": "6f196e8",
-          "message": "fix: ship v0.81.0 audit fixes across compiler, std/http, pm, playgrou…",
-          "date": "2026-12-26T06:03:44Z",
-          "url": "https://github.com/VoxDroid/izel/commit/6f196e89a9646b886096cfb68d27cfd5c82a2f1f"
-        },
-        {
-          "sha": "aa13849",
-          "message": "fix: resolve v0.80.0 10-track audit bugs and bump version to 0.80.0 (…",
-          "date": "2026-12-26T01:31:51Z",
-          "url": "https://github.com/VoxDroid/izel/commit/aa13849e7ddc55f1b1b2ca2fdb9be762bb8b9821"
-        },
-        {
-          "sha": "4b7837d",
-          "message": "fix(release): v0.79.0 10-track audit fixes (#182)",
-          "date": "2026-12-25T23:59:12Z",
-          "url": "https://github.com/VoxDroid/izel/commit/4b7837db103d31f30e0999d5e8ff6014059512d2"
-        },
-        {
-          "sha": "81a522a",
-          "message": "fix: resolve v0.77.0 audit findings and prepare v0.78.0 release (#181)",
-          "date": "2026-12-25T22:24:00Z",
-          "url": "https://github.com/VoxDroid/izel/commit/81a522af78913cb9ab24362123b1b8e2d3d4f398"
-        },
-        {
-          "sha": "4f187b0",
-          "message": "fix: resolve v0.77.0 audit bugs across lexer, resolver, codegen, lint…",
-          "date": "2026-12-25T12:29:48Z",
-          "url": "https://github.com/VoxDroid/izel/commit/4f187b0c3c8be2dc913f9da58ba03ee682394a42"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -2501,7 +2501,7 @@
       "description": "Desktop app for downloading posts, attachments and whole creators from Pawchive, Kemono and Coomer, with their Mega, Google Drive and Dropbox links. Windows, macOS, Linux and Android.",
       "url": "https://github.com/VoxDroid/PawchiveDownloader",
       "homepage": "https://voxdroid.github.io/PawchiveDownloader/",
-      "stars": 29,
+      "stars": 30,
       "forks": 6,
       "archived": false,
       "createdAt": "2026-11-18T01:05:03Z",
@@ -3710,7 +3710,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-26T09:02:33Z",
+      "pushedAt": "2026-12-26T19:06:01Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3760,6 +3760,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "649c94d",
+          "message": "Update README with recent activity",
+          "date": "2026-12-26T19:05:59Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/649c94dfb808212ed213b8a6695e9abbd03777c8"
+        },
+        {
           "sha": "3ebde4f",
           "message": "Update README with recent activity",
           "date": "2026-12-26T09:02:31Z",
@@ -3800,12 +3806,6 @@
           "message": "Lead with Galamay and shorten the README",
           "date": "2026-12-24T05:43:16Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/b000e91d4f48b6d22f46bd6d5772282a38c952b3"
-        },
-        {
-          "sha": "f363b05",
-          "message": "Merge pull request #15 from VoxDroid/fix-readme-links-and-dark-images",
-          "date": "2026-12-24T03:24:16Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/f363b05aca74d399dbb8b58382504893d62b92c6"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",

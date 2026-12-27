@@ -91,14 +91,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;26</td><td>Merged 4 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/73">#73</a> Release 2.5.0</td></tr>
-<tr><td>Dec&nbsp;26</td><td>Merged 4 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/38">#38</a> Release 1.4.0</td></tr>
-<tr><td>Dec&nbsp;26</td><td>Pushed 568 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
-<tr><td>Dec&nbsp;26</td><td>Pushed 563 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;26</td><td>Pushed 157 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
-<tr><td>Dec&nbsp;26</td><td>Pushed 108 commits to <a href="https://github.com/VoxDroid/RoNoscez">RoNoscez</a></td></tr>
-<tr><td>Dec&nbsp;26</td><td>Pushed 44 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
+<tr><td>Dec&nbsp;27</td><td>Pushed 566 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;27</td><td>Merged 32 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/187">#187</a> fix: v0.84.0 audit fixes across compiler, stdlib, tooling, and CI</td></tr>
+<tr><td>Dec&nbsp;26</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/77">#77</a> Release 2.6.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;26</td><td>Merged 6 pull requests in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/76">#76</a> Count finished downloads before the watcher of the queue starts</td></tr>
+<tr><td>Dec&nbsp;26</td><td>Released 5 versions of <a href="https://github.com/VoxDroid/RoNoscez">RoNoscez</a>, latest <a href="https://github.com/VoxDroid/RoNoscez/releases/tag/v0.3.0">v0.3.0</a></td></tr>
+<tr><td>Dec&nbsp;26</td><td>Released 2 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/releases/tag/v1.4.0">v1.4.0</a></td></tr>
+<tr><td>Dec&nbsp;26</td><td>Released 2 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.5.0">v2.5.0</a></td></tr>
 </table>
-<sub>Last 14 days: 1643 commits, 55 pull requests merged, 1 issue closed, 9 releases. Updated Dec 26, 2026, 6:01 PM GMT+9.</sub>
+<sub>Last 14 days: 1716 commits, 53 pull requests merged, 1 issue closed, 12 releases. Updated Dec 27, 2026, 4:05 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
