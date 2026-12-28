@@ -95,14 +95,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;27</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/193">#193</a> docs(release): align remaining v0.88.0 version references for verify-ve… in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;27</td><td>Merged 28 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/192">#192</a> fix(compiler,tooling): ship v0.88.0 audit fixes and version bump</td></tr>
-<tr><td>Dec&nbsp;27</td><td>Pushed 444 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;28</td><td>Merged 29 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/204">#204</a> feat(release): v0.91.0 mega audit wave (34 fixes across 12 crates, stdl…</td></tr>
+<tr><td>Dec&nbsp;28</td><td>Released 3 versions of <a href="https://github.com/VoxDroid/Suave">Suave</a>, latest <a href="https://github.com/VoxDroid/Suave/releases/tag/v0.3.11">v0.3.11</a></td></tr>
+<tr><td>Dec&nbsp;28</td><td>Pushed 439 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;28</td><td>Pushed 184 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
+<tr><td>Dec&nbsp;28</td><td>Closed <a href="https://github.com/VoxDroid/Suave/issues/2">#2</a> Rings stay behind when the clock panel moves the right island away (isl… in <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
+<tr><td>Dec&nbsp;28</td><td>Merged 2 pull requests in <a href="https://github.com/VoxDroid/Suave">Suave</a>, latest <a href="https://github.com/VoxDroid/Suave/pull/3">#3</a> Pieces of the bar that have made way are not painted in part any more</td></tr>
 <tr><td>Dec&nbsp;27</td><td>Pushed 282 commits to <a href="https://github.com/VoxDroid/RoNoscez">RoNoscez</a></td></tr>
-<tr><td>Dec&nbsp;27</td><td>Pushed 170 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
-<tr><td>Dec&nbsp;27</td><td>Released 6 versions of <a href="https://github.com/VoxDroid/RoNoscez">RoNoscez</a>, latest <a href="https://github.com/VoxDroid/RoNoscez/releases/tag/v0.4.0">v0.4.0</a></td></tr>
-<tr><td>Dec&nbsp;26</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/77">#77</a> Release 2.6.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
 </table>
-<sub>Last 14 days: 1842 commits, 42 pull requests merged, 1 issue closed, 11 releases. Updated Dec 28, 2026, 4:07 AM GMT+9.</sub>
+<sub>Last 14 days: 1837 commits, 40 pull requests merged, 2 issues closed, 13 releases. Updated Dec 28, 2026, 7:21 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
