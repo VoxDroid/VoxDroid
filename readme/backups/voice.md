@@ -95,14 +95,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;29</td><td>Pushed 443 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;29</td><td>Merged 31 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/208">#208</a> fix!: v0.95.0 mega-wave (26 audit fixes across Tracks 1-10)</td></tr>
-<tr><td>Dec&nbsp;28</td><td>Released 3 versions of <a href="https://github.com/VoxDroid/Suave">Suave</a>, latest <a href="https://github.com/VoxDroid/Suave/releases/tag/v0.3.11">v0.3.11</a></td></tr>
-<tr><td>Dec&nbsp;28</td><td>Pushed 184 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
-<tr><td>Dec&nbsp;28</td><td>Closed <a href="https://github.com/VoxDroid/Suave/issues/2">#2</a> Rings stay behind when the clock panel moves the right island away (isl… in <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
-<tr><td>Dec&nbsp;28</td><td>Merged 2 pull requests in <a href="https://github.com/VoxDroid/Suave">Suave</a>, latest <a href="https://github.com/VoxDroid/Suave/pull/3">#3</a> Pieces of the bar that have made way are not painted in part any more</td></tr>
-<tr><td>Dec&nbsp;27</td><td>Pushed 282 commits to <a href="https://github.com/VoxDroid/RoNoscez">RoNoscez</a></td></tr>
+<tr><td>Dec&nbsp;29</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/212">#212</a> feat(release): v0.99.0 mega-audit hardening wave (Tracks 1-10) in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;29</td><td>Pushed 397 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;29</td><td>Pushed 212 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
+<tr><td>Dec&nbsp;29</td><td>Pushed 191 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;29</td><td>Merged 27 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/211">#211</a> feat(release): v0.98.0 mega-audit wave across Tracks 1-10</td></tr>
+<tr><td>Dec&nbsp;29</td><td>Closed 2 issues in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/issues/78">#78</a> Change display font</td></tr>
+<tr><td>Dec&nbsp;29</td><td>Released 2 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.6.0">v2.6.0</a></td></tr>
 </table>
-<sub>Last 14 days: 1841 commits, 41 pull requests merged, 2 issues closed, 13 releases. Updated Dec 29, 2026, 8:56 AM GMT+9.</sub>
+<sub>Last 14 days: 1850 commits, 39 pull requests merged, 4 issues closed, 16 releases. Updated Dec 29, 2026, 6:59 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
