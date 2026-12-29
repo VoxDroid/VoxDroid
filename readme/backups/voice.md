@@ -95,14 +95,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;29</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/212">#212</a> feat(release): v0.99.0 mega-audit hardening wave (Tracks 1-10) in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;29</td><td>Pushed 397 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;29</td><td>Pushed 212 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
+<tr><td>Dec&nbsp;30</td><td>Pushed 336 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
+<tr><td>Dec&nbsp;30</td><td>Released 11 versions of <a href="https://github.com/VoxDroid/Suave">Suave</a>, latest <a href="https://github.com/VoxDroid/Suave/releases/tag/v0.7.1">v0.7.1</a></td></tr>
+<tr><td>Dec&nbsp;29</td><td>Merged 26 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/213">#213</a> docs(release): sync SECURITY.md and ROADMAP_TO_V1.md to v0.99.0</td></tr>
+<tr><td>Dec&nbsp;29</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/83">#83</a> 2.7.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;29</td><td>Pushed 399 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
 <tr><td>Dec&nbsp;29</td><td>Pushed 191 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
-<tr><td>Dec&nbsp;29</td><td>Merged 27 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/211">#211</a> feat(release): v0.98.0 mega-audit wave across Tracks 1-10</td></tr>
 <tr><td>Dec&nbsp;29</td><td>Closed 2 issues in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/issues/78">#78</a> Change display font</td></tr>
-<tr><td>Dec&nbsp;29</td><td>Released 2 versions of <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a>, latest <a href="https://github.com/VoxDroid/PawchiveDownloader/releases/tag/v2.6.0">v2.6.0</a></td></tr>
 </table>
-<sub>Last 14 days: 1850 commits, 39 pull requests merged, 4 issues closed, 16 releases. Updated Dec 29, 2026, 6:59 PM GMT+9.</sub>
+<sub>Last 14 days: 1976 commits, 36 pull requests merged, 4 issues closed, 20 releases. Updated Dec 30, 2026, 6:31 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
