@@ -76,14 +76,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;30</td><td>Released 13 versions of <a href="https://github.com/VoxDroid/Suave">Suave</a>, latest <a href="https://github.com/VoxDroid/Suave/releases/tag/v0.8.1">v0.8.1</a></td></tr>
-<tr><td>Dec&nbsp;30</td><td>Pushed 356 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
+<tr><td>Dec&nbsp;30</td><td>Released 14 versions of <a href="https://github.com/VoxDroid/Suave">Suave</a>, latest <a href="https://github.com/VoxDroid/Suave/releases/tag/v0.9.0">v0.9.0</a></td></tr>
+<tr><td>Dec&nbsp;30</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/218">#218</a> v0.104.0: Mega-wave fixes across Tracks 3, 4, 6, 7, 9, and 10 in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;30</td><td>Merged 30 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/217">#217</a> chore(release): v0.103.0 mega-wave fixes across tracks 1-10</td></tr>
+<tr><td>Dec&nbsp;30</td><td>Pushed 409 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
+<tr><td>Dec&nbsp;30</td><td>Pushed 399 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
 <tr><td>Dec&nbsp;30</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/41">#41</a> Version 1.5.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
-<tr><td>Dec&nbsp;29</td><td>Merged 26 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/213">#213</a> docs(release): sync SECURITY.md and ROADMAP_TO_V1.md to v0.99.0</td></tr>
 <tr><td>Dec&nbsp;29</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/83">#83</a> 2.7.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
-<tr><td>Dec&nbsp;29</td><td>Pushed 395 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;29</td><td>Pushed 191 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
 </table>
-<sub>Last 14 days: 1944 commits, 36 pull requests merged, 3 issues closed, 22 releases. Updated Dec 30, 2026, 6:51 PM GMT+9.</sub>
+<sub>Last 14 days: 2001 commits, 40 pull requests merged, 3 issues closed, 22 releases. Updated Dec 31, 2026, 5:52 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
