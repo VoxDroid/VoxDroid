@@ -76,14 +76,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;31</td><td>Pushed 566 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
-<tr><td>Dec&nbsp;31</td><td>Pushed 395 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;31</td><td>Pushed 389 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
-<tr><td>Dec&nbsp;31</td><td>Pushed 72 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
-<tr><td>Dec&nbsp;31</td><td>Released <a href="https://github.com/VoxDroid/Galamay/releases/tag/v0.5.0">v0.5.0</a> of <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
-<tr><td>Dec&nbsp;31</td><td>Merged 32 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/223">#223</a> release: v0.108.0 — 10-track hardening mega-wave</td></tr>
-<tr><td>Dec&nbsp;31</td><td>Merged <a href="https://github.com/VoxDroid/Galamay/pull/17">#17</a> Galamay 0.5.0 in <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Pushed 400 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Pushed 2 commits to <a href="https://github.com/dmtrKovalenko/fframes">dmtrKovalenko/fframes</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Merged 15 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/230">#230</a> v0.112.0: 10-track SIMD/codegen, typeck/MIR soundness, LSP, runtime &amp; b…</td></tr>
+<tr><td>Jan&nbsp;1</td><td>Merged <a href="https://github.com/dmtrKovalenko/fframes/pull/578">#578</a> fix(diagnostics): restore the thread-local collector after a panic in <a href="https://github.com/dmtrKovalenko/fframes">dmtrKovalenko/fframes</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Merged 2 pull requests in <a href="https://github.com/VoxDroid/oss-contributions">oss-contributions</a>, latest <a href="https://github.com/VoxDroid/oss-contributions/pull/2">#2</a> docs(matrix): mark PostCSS PRs withdrawn</td></tr>
+<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/hatoo/oha/issues/959">#959</a> oha --debug panics on incomplete HTTP/1 and HTTP/2 response bodies in <a href="https://github.com/hatoo/oha">hatoo/oha</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/postcss/autoprefixer/pull/1625">#1625</a> Skip comments before color stops in old WebKit gradients in <a href="https://github.com/postcss/autoprefixer">postcss/autoprefixer</a></td></tr>
 </table>
-<sub>Last 14 days: 2258 commits, 43 pull requests merged, 3 issues closed, 20 releases. Updated Dec 31, 2026, 6:50 PM GMT+9.</sub>
+<sub>Last 14 days: 2406 commits, 24 pull requests merged, 11 releases. Updated Jan 1, 2027, 6:01 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>

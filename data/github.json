@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-31T09:50:51.512Z",
+  "generatedAt": "2026-12-31T21:02:29.769Z",
   "login": "VoxDroid",
   "profile": {
     "createdAt": "2021-02-01T03:47:48Z",
     "followers": 25,
     "following": 8,
-    "publicRepos": 76,
+    "publicRepos": 96,
     "stars": 743,
     "forks": 104
   },
   "contributions": {
-    "total": 12415,
-    "lastYear": 6420,
+    "total": 12603,
+    "lastYear": 6608,
     "weeks": [
       176,
       147,
@@ -64,8 +64,8 @@
       328,
       786,
       1272,
-      1482,
-      87
+      1504,
+      253
     ],
     "current": 2160,
     "longest": 2160
@@ -73,31 +73,31 @@
   "languages": [
     {
       "name": "Rust",
-      "share": 30.6
+      "share": 30.8
     },
     {
       "name": "PHP",
-      "share": 23.6
+      "share": 23.2
     },
     {
       "name": "TypeScript",
-      "share": 21.2
+      "share": 21.1
     },
     {
       "name": "Python",
-      "share": 8.2
+      "share": 8.1
     },
     {
       "name": "Jupyter Notebook",
-      "share": 5.3
+      "share": 5.2
     },
     {
       "name": "Svelte",
-      "share": 2.8
+      "share": 2.9
     },
     {
       "name": "Kotlin",
-      "share": 1.6
+      "share": 1.5
     },
     {
       "name": "JavaScript",
@@ -107,33 +107,18 @@
   "activity": [
     {
       "date": "2026-12-31",
-      "text": "Released v0.5.0 of Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
-    },
-    {
-      "date": "2026-12-31",
-      "text": "Released v1.5.0 of PawchiveDownloader-BrowserExtension",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension"
-    },
-    {
-      "date": "2026-12-31",
-      "text": "Released v2.7.0 of PawchiveDownloader",
-      "url": "https://github.com/VoxDroid/PawchiveDownloader"
-    },
-    {
-      "date": "2026-12-30",
       "text": "Pushed to CycleOne",
       "url": "https://github.com/VoxDroid/CycleOne"
     },
     {
-      "date": "2026-12-30",
-      "text": "Pushed to Suave",
-      "url": "https://github.com/VoxDroid/Suave"
+      "date": "2026-12-31",
+      "text": "Pushed to PawchiveDownloader",
+      "url": "https://github.com/VoxDroid/PawchiveDownloader"
     },
     {
-      "date": "2026-12-30",
-      "text": "Released v0.9.0 of Suave",
-      "url": "https://github.com/VoxDroid/Suave"
+      "date": "2026-12-31",
+      "text": "Pushed to izel",
+      "url": "https://github.com/VoxDroid/izel"
     },
     {
       "date": "2026-12-30",
@@ -142,18 +127,18 @@
     },
     {
       "date": "2026-12-30",
-      "text": "Pushed to Galamay",
-      "url": "https://github.com/VoxDroid/Galamay"
-    },
-    {
-      "date": "2026-12-30",
-      "text": "Released v0.8.1 of Suave",
-      "url": "https://github.com/VoxDroid/Suave"
+      "text": "Pushed to CycleOne",
+      "url": "https://github.com/VoxDroid/CycleOne"
     },
     {
       "date": "2026-12-30",
       "text": "Pushed to PawchiveDownloader",
       "url": "https://github.com/VoxDroid/PawchiveDownloader"
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Pushed to Suave",
+      "url": "https://github.com/VoxDroid/Suave"
     }
   ],
   "repos": {
@@ -970,29 +955,29 @@
       "forks": 0,
       "archived": false,
       "createdAt": "2026-03-23T08:53:47Z",
-      "pushedAt": "2026-12-31T08:14:57Z",
+      "pushedAt": "2026-12-31T12:58:07Z",
       "defaultBranch": "main",
       "language": "Swift",
       "languages": [
         {
           "name": "Swift",
           "color": "#F05138",
-          "bytes": 364373
+          "bytes": 748783
         },
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 26138
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 1579
+          "bytes": 19026
         },
         {
           "name": "Makefile",
           "color": "#427819",
-          "bytes": 1541
+          "bytes": 2443
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 1787
         }
       ],
       "topics": [
@@ -1020,52 +1005,52 @@
       "releases": [],
       "commits": [
         {
-          "sha": "6d118ec",
-          "message": "Parametrize test timeouts and parallelism",
-          "date": "2026-04-09T01:16:46Z",
-          "url": "https://github.com/VoxDroid/CycleOne/commit/6d118ecfa674d73fccf3000287e59792d6e378f4"
+          "sha": "0b2bcbe",
+          "message": "CycleOne 2.0: new screens, new features, every line tested",
+          "date": "2026-12-31T12:58:01Z",
+          "url": "https://github.com/VoxDroid/CycleOne/commit/0b2bcbe77b05bd41055d8c5c9fd23a7c2ffb59be"
         },
         {
-          "sha": "9551523",
-          "message": "Improve UI tests stability and language selection",
-          "date": "2026-04-08T22:59:55Z",
-          "url": "https://github.com/VoxDroid/CycleOne/commit/9551523922b0179128844cb5c46fd7b67cd9abea"
+          "sha": "8a80e8e",
+          "message": "Try a failed UI test again before giving up",
+          "date": "2026-12-31T08:14:55Z",
+          "url": "https://github.com/VoxDroid/CycleOne/commit/8a80e8eea10e7e93d107f97d8314ba1ceee91cba"
         },
         {
-          "sha": "5c503cc",
-          "message": "Improve UI test synchronization for splash",
-          "date": "2026-04-08T07:28:34Z",
-          "url": "https://github.com/VoxDroid/CycleOne/commit/5c503cc12076998d6dd40774ac0d386011fada11"
+          "sha": "2bf32e3",
+          "message": "Measure the log's tiles once instead of several times",
+          "date": "2026-12-31T07:36:12Z",
+          "url": "https://github.com/VoxDroid/CycleOne/commit/2bf32e3ca12a4e09cb648ebd2af914c887dce801"
         },
         {
-          "sha": "cf4dd49",
-          "message": "Add accessibility IDs and UI test back helper",
-          "date": "2026-04-08T06:08:14Z",
-          "url": "https://github.com/VoxDroid/CycleOne/commit/cf4dd49f54334f62e1571c39852e41c9867639d9"
+          "sha": "535c955",
+          "message": "Give the share sheet time to close in UI tests",
+          "date": "2026-12-31T07:13:17Z",
+          "url": "https://github.com/VoxDroid/CycleOne/commit/535c9553366ed0ba63beacdcc2edd71cadc41cd8"
         },
         {
-          "sha": "7762c13",
-          "message": "Add accessibility IDs to calendar legend",
-          "date": "2026-04-08T04:55:42Z",
-          "url": "https://github.com/VoxDroid/CycleOne/commit/7762c1316f2cfee8c7bbba4c88b9db712cd9e6ed"
+          "sha": "90d5f51",
+          "message": "Keep the compiler quiet about the loader",
+          "date": "2026-12-31T06:54:13Z",
+          "url": "https://github.com/VoxDroid/CycleOne/commit/90d5f5160eca8e6162ad4265b800ab85c01cceab"
         },
         {
-          "sha": "b829663",
-          "message": "Refactor localization, add tests, update docs",
-          "date": "2026-04-08T02:12:57Z",
-          "url": "https://github.com/VoxDroid/CycleOne/commit/b8296636ddeef79ef66383fc3dbacceddbe7a4e6"
+          "sha": "91e364c",
+          "message": "Open a backup from the keyboard, and steadier UI tests",
+          "date": "2026-12-31T06:38:23Z",
+          "url": "https://github.com/VoxDroid/CycleOne/commit/91e364c05272aca5ecdff0e17382a65900e40b3c"
         },
         {
-          "sha": "59958ea",
-          "message": "Add Xcode schemes and streamline CI/Makefile",
-          "date": "2026-04-08T01:06:01Z",
-          "url": "https://github.com/VoxDroid/CycleOne/commit/59958ea2d950a1ef9da4bba40a61e1b94d793a55"
+          "sha": "08836db",
+          "message": "Split the longest group of UI tests",
+          "date": "2026-12-31T06:30:21Z",
+          "url": "https://github.com/VoxDroid/CycleOne/commit/08836db88c21561df87e7473616b17ee92a5525a"
         },
         {
-          "sha": "a64c64d",
-          "message": "Add Chinese (Simplified & Traditional) locales",
-          "date": "2026-04-07T07:58:32Z",
-          "url": "https://github.com/VoxDroid/CycleOne/commit/a64c64d930510abbea66d7ca9cf729544bb2f63c"
+          "sha": "6452eba",
+          "message": "Press a tab again when a closing page got in the way",
+          "date": "2026-12-31T06:18:12Z",
+          "url": "https://github.com/VoxDroid/CycleOne/commit/6452eba14c5abb1a158dbe77c44400b2a505f171"
         }
       ],
       "readmePath": "VoxDroid/CycleOne/README.md",
@@ -1619,34 +1604,34 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2026-03-15T13:37:42Z",
-      "pushedAt": "2026-12-31T06:09:21Z",
+      "pushedAt": "2026-12-31T16:50:40Z",
       "defaultBranch": "main",
       "language": "Rust",
       "languages": [
         {
           "name": "Rust",
           "color": "#dea584",
-          "bytes": 5293990
+          "bytes": 5387767
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "bytes": 156540
+          "bytes": 176807
         },
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 77170
+          "bytes": 77628
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 69112
+          "bytes": 69287
         },
         {
           "name": "PowerShell",
           "color": "#012456",
-          "bytes": 8782
+          "bytes": 9287
         },
         {
           "name": "HTML",
@@ -1661,7 +1646,7 @@
         {
           "name": "Nix",
           "color": "#7e7eff",
-          "bytes": 1583
+          "bytes": 1627
         }
       ],
       "topics": [
@@ -1688,6 +1673,24 @@
       ],
       "releases": [
         {
+          "tag": "v0.111.0",
+          "name": "v0.111.0",
+          "date": "2026-12-31T15:49:48Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.111.0"
+        },
+        {
+          "tag": "v0.110.0",
+          "name": "v0.110.0",
+          "date": "2026-12-31T14:41:52Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.110.0"
+        },
+        {
+          "tag": "v0.109.0",
+          "name": "v0.109.0",
+          "date": "2026-12-31T13:25:38Z",
+          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.109.0"
+        },
+        {
           "tag": "v0.108.0",
           "name": "v0.108.0",
           "date": "2026-12-31T06:19:22Z",
@@ -1698,74 +1701,56 @@
           "name": "v0.107.0",
           "date": "2026-12-31T04:46:57Z",
           "url": "https://github.com/VoxDroid/izel/releases/tag/v0.107.0"
-        },
-        {
-          "tag": "v0.106.0",
-          "name": "v0.106.0",
-          "date": "2026-12-31T01:23:31Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.106.0"
-        },
-        {
-          "tag": "v0.105.0",
-          "name": "v0.105.0",
-          "date": "2026-12-31T00:21:42Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.105.0"
-        },
-        {
-          "tag": "v0.104.0",
-          "name": "v0.104.0",
-          "date": "2026-12-30T23:33:58Z",
-          "url": "https://github.com/VoxDroid/izel/releases/tag/v0.104.0"
         }
       ],
       "commits": [
+        {
+          "sha": "9f6add9",
+          "message": "feat(v0.112.0): 10-track compiler, SIMD/codegen, LSP, runtime, and be…",
+          "date": "2026-12-31T16:48:30Z",
+          "url": "https://github.com/VoxDroid/izel/commit/9f6add98e67b09fcec760852cc26d9b660819238"
+        },
+        {
+          "sha": "1a458a0",
+          "message": "chore(deps): bump tokio from 1.55.0 to 1.55.1 (#229)",
+          "date": "2026-12-31T15:52:49Z",
+          "url": "https://github.com/VoxDroid/izel/commit/1a458a0770d459f8dc0be192838ba538000eb71b"
+        },
+        {
+          "sha": "2161a1f",
+          "message": "chore(deps): bump llvm-sys from 170.4.0 to 170.4.1 (#228)",
+          "date": "2026-12-31T15:52:45Z",
+          "url": "https://github.com/VoxDroid/izel/commit/2161a1ff32d816f339f282f5aebb740296ba4167"
+        },
+        {
+          "sha": "718f9b3",
+          "message": "chore(deps): bump softprops/action-gh-release from 3.1.0 to 3.1.1 (#227)",
+          "date": "2026-12-31T15:52:41Z",
+          "url": "https://github.com/VoxDroid/izel/commit/718f9b3fd22cda1d6c6d1315c21db838085c2d8b"
+        },
+        {
+          "sha": "376e61d",
+          "message": "feat: v0.111.0 10-track mega-wave (typeck/borrow, DSE, SIMD codegen, …",
+          "date": "2026-12-31T15:40:33Z",
+          "url": "https://github.com/VoxDroid/izel/commit/376e61d7cf211291705f97550b2f82e7ddc7788f"
+        },
+        {
+          "sha": "d1b994e",
+          "message": "feat(v0.110.0): 10-track mega-wave — Blood challenger benchmarks, AOT…",
+          "date": "2026-12-31T14:37:58Z",
+          "url": "https://github.com/VoxDroid/izel/commit/d1b994e08f339735f471d37223276d073778474a"
+        },
+        {
+          "sha": "07e1803",
+          "message": "chore(release): v0.109.0 10-track hardening mega-wave (#224)",
+          "date": "2026-12-31T13:00:41Z",
+          "url": "https://github.com/VoxDroid/izel/commit/07e1803ddb891638d11148836ff503741dd2e790"
+        },
         {
           "sha": "b8eff59",
           "message": "chore(release): v0.108.0 — 10-track hardening mega-wave (#223)",
           "date": "2026-12-31T06:07:02Z",
           "url": "https://github.com/VoxDroid/izel/commit/b8eff5906777da3ac55b4ca84c6f50bbb03190f0"
-        },
-        {
-          "sha": "734632a",
-          "message": "docs: sync SECURITY.md and ROADMAP_TO_V1.md for v0.107.0 verify-versi…",
-          "date": "2026-12-31T04:35:28Z",
-          "url": "https://github.com/VoxDroid/izel/commit/734632ad88e8102eb1207eaba968becafae7a432"
-        },
-        {
-          "sha": "cf8c205",
-          "message": "feat: v0.107.0 mega-wave across typeck catalog, MIR/parser const-eval…",
-          "date": "2026-12-31T04:27:09Z",
-          "url": "https://github.com/VoxDroid/izel/commit/cf8c205d87c8fcebd9458104282539cfc79ba129"
-        },
-        {
-          "sha": "5e0806c",
-          "message": "feat: v0.106.0 mega-wave across const casts, MIR/doc/diagnostics, gra…",
-          "date": "2026-12-31T01:09:25Z",
-          "url": "https://github.com/VoxDroid/izel/commit/5e0806c25c93de782b49734f657f177bcc1bec8d"
-        },
-        {
-          "sha": "1a40652",
-          "message": "feat(driver,stdlib,grammar): v0.105.0 mega-wave — drawn-module diagno…",
-          "date": "2026-12-30T23:59:39Z",
-          "url": "https://github.com/VoxDroid/izel/commit/1a406523a3034e9f9ac7e91c30c3b68b92849cae"
-        },
-        {
-          "sha": "f0580a7",
-          "message": "feat: v0.104.0 mega-wave across tracks 3, 4, 6, 7, 9, and 10 (#218)",
-          "date": "2026-12-30T23:17:02Z",
-          "url": "https://github.com/VoxDroid/izel/commit/f0580a7a8a7b3b78ae0994cf453303499be4057e"
-        },
-        {
-          "sha": "b5b177d",
-          "message": "chore(release): v0.103.0 mega-wave fixes across tracks 1-10 (#217)",
-          "date": "2026-12-30T13:50:57Z",
-          "url": "https://github.com/VoxDroid/izel/commit/b5b177d04fc5f527e094dec4ba8abad2656f99b5"
-        },
-        {
-          "sha": "ade4e60",
-          "message": "chore(release): v0.102.0 mega-wave fixes across tracks 1-10 (#216)",
-          "date": "2026-12-30T13:23:00Z",
-          "url": "https://github.com/VoxDroid/izel/commit/ade4e6018cd765e05dcad55055a9332a048248a3"
         }
       ],
       "readmePath": "VoxDroid/izel/README.md",
@@ -3710,7 +3695,7 @@
       "forks": 2,
       "archived": false,
       "createdAt": "2024-10-31T05:59:54Z",
-      "pushedAt": "2026-12-31T09:14:24Z",
+      "pushedAt": "2026-12-31T09:50:56Z",
       "defaultBranch": "main",
       "language": "TypeScript",
       "languages": [
@@ -3760,6 +3745,12 @@
       "releases": [],
       "commits": [
         {
+          "sha": "f0274f0",
+          "message": "Update README with recent activity",
+          "date": "2026-12-31T09:50:55Z",
+          "url": "https://github.com/VoxDroid/VoxDroid/commit/f0274f0dc847640cd85675b60cd34c08f41b9bef"
+        },
+        {
           "sha": "49f5853",
           "message": "Update README with recent activity",
           "date": "2026-12-31T09:14:22Z",
@@ -3800,12 +3791,6 @@
           "message": "Update README with recent activity",
           "date": "2026-12-28T10:21:59Z",
           "url": "https://github.com/VoxDroid/VoxDroid/commit/65878d64197ba82ae02f97656f9068460bdedb55"
-        },
-        {
-          "sha": "74ee4bf",
-          "message": "Update README with recent activity",
-          "date": "2026-12-27T19:08:38Z",
-          "url": "https://github.com/VoxDroid/VoxDroid/commit/74ee4bfa04f5590a6317d6824caffc58b9311ca9"
         }
       ],
       "readmePath": "VoxDroid/VoxDroid/README.md",

@@ -1,177 +1,87 @@
-# CycleOne
-
 <p align="center">
-  <img src="CycleOne/Assets.xcassets/AppIcon.appiconset/appicon_1024.png" width="128" height="128" alt="CycleOne App Icon">
-  <br>
-  <b>A privacy-first, sophisticated menstrual cycle & fertility tracker for iOS.</b>
-  <br>
-  <br>
-  <img src="https://img.shields.io/badge/Platform-iOS%2016.0%2B-blue" alt="Platform">
-  <img src="https://img.shields.io/badge/Swift-5.9%2B-orange" alt="Swift">
-  <img src="https://img.shields.io/badge/License-GPL--3.0-green" alt="License">
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Local-success" alt="Privacy">
+  <img src="CycleOne/Assets.xcassets/AppIcon.appiconset/appicon_1024.png" width="128" height="128" alt="CycleOne app icon">
 </p>
 
----
+<h1 align="center">CycleOne</h1>
 
-## Overview
+<p align="center">
+  A period tracker for iPhone that keeps everything on the phone.
+  <br>
+  No account, no server, no subscription. The app never goes online.
+</p>
 
-**CycleOne** is a high-performance, open-source period tracker designed for users who value **privacy above all else**.
+<p align="center">
+  <img src="https://img.shields.io/badge/iOS-17.0%2B-26262A" alt="iOS 17 or later">
+  <img src="https://img.shields.io/badge/License-GPL--3.0-26262A" alt="GPL 3.0">
+  <img src="https://github.com/VoxDroid/CycleOne/actions/workflows/ci.yml/badge.svg" alt="CI status">
+</p>
 
-In an era of cloud-connected health apps, CycleOne takes a stand: **Your health data is yours alone.** Built with a strict "local-only" architecture, it provides professional-grade cycle prediction, symptom tracking, and historical analysis without ever requesting network access, requiring an account, or charging a subscription fee.
-
-## Core Features
-
-### Visual Preview
-
-| Light Mode | Dark Mode |
+| | |
 | --- | --- |
-| <img src="CycleOneAssets/demo-preview/Calendar-light.png" width="400"> | <img src="CycleOneAssets/demo-preview/Calendar-dark.png" width="400"> |
-| <img src="CycleOneAssets/demo-preview/Logview-light.png" width="400"> | <img src="CycleOneAssets/demo-preview/Logview-dark.png" width="400"> |
-| <img src="CycleOneAssets/demo-preview/Insights-light.png" width="400"> | <img src="CycleOneAssets/demo-preview/Insights-dark.png" width="400"> |
-| <img src="CycleOneAssets/demo-preview/Settings-light.png" width="400"> | <img src="CycleOneAssets/demo-preview/Settings-dark.png" width="400"> |
+| <img src="CycleOneAssets/demo-preview/Today-light.png" width="320" alt="Today page, light"> | <img src="CycleOneAssets/demo-preview/Today-dark.png" width="320" alt="Today page, dark"> |
+| <img src="CycleOneAssets/demo-preview/Logview-light.png" width="320" alt="Log, light"> | <img src="CycleOneAssets/demo-preview/Logview-dark.png" width="320" alt="Log, dark"> |
+| <img src="CycleOneAssets/demo-preview/Calendar-light.png" width="320" alt="Calendar, light"> | <img src="CycleOneAssets/demo-preview/Calendar-dark.png" width="320" alt="Calendar, dark"> |
+| <img src="CycleOneAssets/demo-preview/Insights-light.png" width="320" alt="Insights, light"> | <img src="CycleOneAssets/demo-preview/Insights-dark.png" width="320" alt="Insights, dark"> |
 
-### Advanced Prediction Engine
-- **Period Projection**: Intelligent estimations for start dates and duration based on historical averages.
-- **Ovulation Tracking**: Automatic calculation of ovulation and fertile windows.
-- **Irregularity Alerts**: Identifies significant cycle variances to help you remain aware of physiological shifts.
+## What it does
 
-### Holistic Logging
-- **Flow Intensity**: Categorical tracking from spotting to heavy flow.
-- **Symptom Database**: Track physical, emotional, and digestive indicators.
-- **Mood & Energy**: Document biometric indicators with a streamlined, premium UI.
-- **Notes**: Local-only annotations for detailed record-keeping.
+**Logging.** Flow, pain, mood, energy, notes and 27 symptoms, plus any you add yourself. Temperature, cervical fluid, ovulation and pregnancy tests, sex and sleep are there too, switched off until you want them. The everyday things take one tap on the Today page, and a wrong tap can be undone.
 
-### Premium User Experience
-- **Native Calendar**: Leveraging `UICalendarView` for a high-contrast, interactive experience.
-- **Dynamic Themes**: 5 custom accent color themes (Rose, Lavender, Ocean, Sage, Sunset) to match your style.
-- **Smooth Animations**: High-fidelity transitions and staggered animations for a premium app feel.
-- **Zero Emojis**: A consistent, professional aesthetic using high-quality SF Symbols.
+**Estimates.** About a year of periods ahead, each with a range, ovulation and the fertile window. A positive ovulation test or a lasting rise in temperature moves the estimate. If you'd rather not see fertility, or estimates at all, turn them off. [How it works, with sources](CycleOneDocs/predictions.md).
 
-### Localization
-- **In-app language switcher** in Settings with runtime locale updates.
-- **Supported languages**: English (`en`), Filipino/Tagalog (`fil`), Japanese (`ja`).
-- **Coverage guardrails**: localization parity and source-key coverage tests in `CycleOneTests/LocalizationCoverageTests.swift`.
-- **Localized custom pages**: Privacy Policy HTML is shipped per language resource bundle.
-- **Organized resources**: language folders are grouped under `CycleOne/LocalizationResources/` in source.
-- **Legend correctness**: Calendar legend labels resolve localized values (not raw string keys).
-- **Round-trip stability**: UI tests validate language switching Japanese -> English and verify localized legend text remains correct.
+**More than a regular cycle.** Say you're trying to conceive, pregnant, just had a baby, in perimenopause or not having periods, and the app stops guessing what it can't know. It keeps track of a pill, patch, ring, injection, implant or IUD too.
 
-Note on folder structure:
-- Source files are grouped in `CycleOne/LocalizationResources` for maintainability while preserving runtime localization behavior.
+**Looking back.** Cycle lengths, a temperature chart, a day-by-day map of when symptoms show up, pain and moods. You can search the log, compare two cycles, and leave an odd cycle out of the averages. If something in the log is outside published limits, the app says so and links to the source.
 
-## The Privacy Manifesto
+**Bringing your log along.** Files from Clue, Flo, drip and Apple Health can be imported. The app shows what it found before it changes anything, and what you've already logged stays as it is.
 
-CycleOne was built from the ground up to be safe:
-- **No Cloud Sync**: Your data never leaves your device.
-- **No Accounts**: No email, no password, no login required.
-- **No Analytics**: Zero third-party tracking or telemetry.
-- **No Network Entitlements**: The app doesn't even ask for internet permissions.
-- **Data Sovereignty**: Export your entire history to CSV anytime.
+**Getting your data out.** A PDF for a doctor, a CSV of everything, calendar events with the coming dates and nothing else, and an encrypted backup you can restore on another phone.
 
-## Technical Specifications
+**Around the phone.** Home and Lock Screen widgets, Siri and Shortcuts, reminders that don't mention periods unless you want them to, and a Face ID lock.
 
-| Component | Technology |
-|---|---|
-| **Language** | Swift 5.9+ |
-| **Framework** | SwiftUI with MVVM Architecture |
-| **Logic** | Proprietary `CycleEngine` (Pure Swift) |
-| **Persistence** | Core Data (On-device SQLite) |
-| **Interface** | Native UIKit/SwiftUI hybrid |
-| **Testing** | XCTest (99 tests currently passing in the full suite: 90 unit + 9 UI) |
+English, Filipino, Japanese, Korean, and Simplified and Traditional Chinese. The language can be changed inside the app.
 
-## Getting Started
+CycleOne's dates are estimates. They're not birth control, and they're not medical advice.
 
-### Prerequisites
-- macOS 14.0+
-- Xcode 15.0+
-- [SwiftLint](https://github.com/realm/SwiftLint) & [SwiftFormat](https://github.com/nicklockwood/SwiftFormat)
+## Building it
 
-### Development Setup
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/VoxDroid/CycleOne.git
-   ```
-2. Install pre-commit hooks:
-   ```bash
-   brew install pre-commit
-   pre-commit install
-   ```
-3. Open `CycleOne.xcodeproj` and build for the simulator.
-
-### Workflow Commands
-We use a `Makefile` for CI/CD consistency:
-- `make check`: Full verification suite (Lint, Format, Test, UI Test).
-- `make test`: Execute the unit-test suite and produce `TestResults.xcresult` output.
-- `make test-ui`: Execute UI tests only.
-
-### Localization Validation
+You need Xcode 26 on a Mac. There are no packages to fetch.
 
 ```bash
-DEST_ID=$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')
-if [ -z "$DEST_ID" ]; then
-  echo "No available iPhone simulator found."
-  exit 1
-fi
-
-xcodebuild test \
-  -project CycleOne.xcodeproj \
-  -scheme CycleOne-Unit \
-  -destination "id=${DEST_ID}" \
-  -parallel-testing-enabled NO \
-  -only-testing:CycleOneTests/LocalizationCoverageTests \
-  -only-testing:CycleOneTests/AppLanguageTests
+git clone https://github.com/VoxDroid/CycleOne.git
+cd CycleOne
+open CycleOne.xcodeproj
 ```
 
-### Portable XCTest Command
+To run it on your own phone, pick your team for both targets, CycleOne and CycleOneWidget. The app and its widget share one small value through the App Group `group.drei.CycleOne`, so use your own group name if you sign with a different team. It's in both `.entitlements` files and in `CycleOneShared/WidgetSnapshot.swift`.
 
-```bash
-DEST_ID=$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')
-if [ -z "$DEST_ID" ]; then
-  echo "No available iPhone simulator found."
-  exit 1
-fi
+| Command | What it does |
+| --- | --- |
+| `make lint` | SwiftLint |
+| `make format` | SwiftFormat |
+| `make build` | Builds for the simulator |
+| `make test` | Unit tests |
+| `make test-ui` | UI tests |
+| `make coverage` | Both, merged, with every line that didn't run |
+| `make check` | Lint, format and all tests |
 
-xcodebuild test \
-  -project CycleOne.xcodeproj \
-  -scheme CycleOne-Unit \
-  -destination "id=${DEST_ID}" \
-  -parallel-testing-enabled NO \
-  -only-testing:CycleOneTests
-```
+`pre-commit install` runs the first three before each commit.
 
-### Coverage Snapshot
+## Finding your way around
 
-Latest merged local run (`UnitCoverage.xcresult` + `UICoverage.xcresult`, 2026-04-08):
-- `CycleOne.app`: 10,893 / 10,893 lines (100.00%)
-- `CycleOneTests.xctest`: 4,298 / 4,316 lines (99.58%)
-- `CycleOneUITests.xctest`: 955 / 962 lines (99.27%)
+| Folder | What's in it |
+| --- | --- |
+| `CycleOne/Core` | Storage, settings, languages and the plain types everything else uses |
+| `CycleOne/Services` | Estimates, patterns, reminders, exports, backups and the PDF |
+| `CycleOne/Views` | One folder for each tab, plus the shared parts |
+| `CycleOneShared` | The ring, the colors and the calendar day, used by the app and the widget |
+| `CycleOneWidget` | The widget |
+| `CycleOneDocs` | [Overview](CycleOneDocs/project_overview.md), [estimates](CycleOneDocs/predictions.md), [test checklist](CycleOneDocs/test_checklist.md), [coverage](CycleOneDocs/coverage-command.md) |
 
-Latest run counts:
-- `CycleOneTests.xctest`: 182 tests, 0 failures.
-- `CycleOneUITests.xctest`: 22 tests, 0 failures.
+## Helping out
 
-Validation commands executed for this snapshot:
-- `make check`
-- `pre-commit run --all-files`
-
-Recent reliability/security improvements in this iteration:
-- CSV export now escapes quotes, preserves commas safely, and mitigates spreadsheet formula injection (`=`, `+`, `-`, `@` prefixes).
-- Cycle rebuild now logs Core Data fetch/save failures instead of silently swallowing errors.
-- Log saving now enforces the Core Data note-length limit (500 chars) to prevent save failures from oversized notes.
-
-## Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to get involved.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Translations and corrections to the ones that are here are very welcome.
 
 ## License
 
-CycleOne is released under the **GNU General Public License v3.0**. See [LICENSE](LICENSE) for details.
-
----
-
-<p align="center">
-  Designed and developed by <b>VoxDroid</b>.
-  <br>
-  © 2026 VoxDroid. All rights reserved.
-</p>
+[GPL 3.0](LICENSE). Made by VoxDroid.
