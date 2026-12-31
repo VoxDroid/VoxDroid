@@ -77,14 +77,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Dec&nbsp;30</td><td>Released 14 versions of <a href="https://github.com/VoxDroid/Suave">Suave</a>, latest <a href="https://github.com/VoxDroid/Suave/releases/tag/v0.9.0">v0.9.0</a></td></tr>
-<tr><td>Dec&nbsp;30</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/218">#218</a> v0.104.0: Mega-wave fixes across Tracks 3, 4, 6, 7, 9, and 10 in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;30</td><td>Merged 30 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/217">#217</a> chore(release): v0.103.0 mega-wave fixes across tracks 1-10</td></tr>
-<tr><td>Dec&nbsp;30</td><td>Pushed 409 commits to <a href="https://github.com/VoxDroid/Suave">Suave</a></td></tr>
-<tr><td>Dec&nbsp;30</td><td>Pushed 399 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Dec&nbsp;30</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension/pull/41">#41</a> Version 1.5.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
-<tr><td>Dec&nbsp;29</td><td>Opened <a href="https://github.com/VoxDroid/PawchiveDownloader/pull/83">#83</a> 2.7.0 in <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;31</td><td>Pushed 566 commits to <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Dec&nbsp;31</td><td>Pushed 395 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Dec&nbsp;31</td><td>Pushed 389 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader">PawchiveDownloader</a></td></tr>
+<tr><td>Dec&nbsp;31</td><td>Pushed 72 commits to <a href="https://github.com/VoxDroid/PawchiveDownloader-BrowserExtension">PawchiveDownloader-BrowserExtension</a></td></tr>
+<tr><td>Dec&nbsp;31</td><td>Released <a href="https://github.com/VoxDroid/Galamay/releases/tag/v0.5.0">v0.5.0</a> of <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
+<tr><td>Dec&nbsp;31</td><td>Merged 32 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/223">#223</a> release: v0.108.0 — 10-track hardening mega-wave</td></tr>
+<tr><td>Dec&nbsp;31</td><td>Merged <a href="https://github.com/VoxDroid/Galamay/pull/17">#17</a> Galamay 0.5.0 in <a href="https://github.com/VoxDroid/Galamay">Galamay</a></td></tr>
 </table>
-<sub>Last 14 days: 2001 commits, 40 pull requests merged, 3 issues closed, 22 releases. Updated Dec 31, 2026, 5:52 AM GMT+9.</sub>
+<sub>Last 14 days: 2258 commits, 44 pull requests merged, 3 issues closed, 20 releases. Updated Dec 31, 2026, 6:13 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>

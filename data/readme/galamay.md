@@ -3,7 +3,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="docs/images/banner-dark.png" />
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/banner-light.png" />
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.webp" />
-  <img src="docs/images/banner-light.webp" alt="Galamay. Turn web AI chats like ChatGPT and Gemini into agents on your computer: files, commands, Blender, Roblox Studio, the web, and any MCP server. No API key, and it asks you first." width="100%" />
+  <img src="docs/images/banner-light.webp" alt="Galamay. Turn web AI chats like ChatGPT and Gemini into agents on your computer: files, commands, Blender, Roblox Studio, the web, and any MCP server. No API key." width="100%" />
 </picture>
 </h1>
 
@@ -33,10 +33,12 @@ Studio. You need no API key: the chat stays where it is, in its own tab, with
 the account you already have.
 
 A small browser extension listens for the AI's requests, and a desktop app
-decides what may happen. It opens files only in folders you grant, asks you
-before a change, and can undo every file change. A command or another program
-can reach further and cannot be undone, so you see exactly what will run
-before you allow it.
+decides what may happen. It opens files only in folders you grant, and can undo
+every file change. A new installation works without asking you, with commands
+on in the folders you let it change; a command or another program can reach
+further and cannot be undone. One setting makes it ask before each change. A new
+copy grants one folder by itself: when your browser first pairs it makes
+`Galamay` in your home folder. Remove it under Folders and it is not made again.
 
 > [!NOTE]
 > Galamay is still early, and you may run into bugs. Try it first on a folder
@@ -83,12 +85,12 @@ conversation is folded away there, and "Show" opens it.
 | "Build a small wooden house in my Blender scene" | It works in the Blender you have open. |
 | "Make the door in my Roblox game open when someone touches it" | It writes the script in Roblox Studio. |
 | "Open my site and check that the form works" | It uses a web browser of its own. |
-| "Commit this with a short message" | It shows you the commit, and makes it when you allow it. |
+| "Commit this with a short message" | It makes the commit; while the mode asks, it shows you the commit first. |
 
 **Any MCP server.** Programs that offer tools to AI apps through MCP, the
 common way to connect them, work with a chat in your browser too. Blender,
-Roblox Studio, GitHub, Figma and a web browser have their steps ready in
-Settings. A server at an address that asks for a sign-in gets a "Sign in"
+Roblox Studio, GitHub, Figma and a web browser have their steps ready on
+the Tools page. A server at an address that asks for a sign-in gets a "Sign in"
 button there (OAuth, in your browser).
 
 **One AI passes work to another.** Galamay is an MCP server itself. A coding
@@ -101,22 +103,23 @@ The name is Filipino for tentacles. One of them brings you each question.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/app-home-dark.png" />
-  <img src="docs/images/app-home-light.png" alt="Galamay's Home page: the headline says One question for you, and the arm holds up a tag that asks to move tickets.pdf into Bookings" width="100%" />
+  <img src="docs/images/app-home-light.png" alt="Galamay's Home page while the AI works: its to-do list with an arm reaching to the step in progress, and two running programs, each with a Stop" width="100%" />
 </picture>
 
 <p align="center"><img src="docs/images/divider-left.png" alt="" width="100%" /></p>
 
 ## A look around
 
-### It asks before it changes anything
+### Ask before every change, if you like
 
-Each request shows what will change, line by line, and where. Allow it, deny
-it, or let further new files through for the rest of the task. Deleting and
+In Manual mode each request shows what will change, line by line, and where.
+Allow it, deny it,
+or let further new files through for the rest of the task. Deleting and
 replacing take a press that you hold, so a stray click does nothing.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/app-approvals-dark.png" />
-  <img src="docs/images/app-approvals-light.png" alt="The Approvals page: a request to edit plan.md, with the old line in red and the new line in green" width="100%" />
+  <img src="docs/images/app-approvals-light.png" alt="The Approvals page in Manual mode: a request to move a file and one to delete one, each with its paths, and a button to hold for the delete" width="100%" />
 </picture>
 
 ### Every file change can be taken back
@@ -126,7 +129,7 @@ after a restart. Deleted files wait in Galamay's own trash.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/app-history-dark.png" />
-  <img src="docs/images/app-history-light.png" alt="The History page: a finished task with its four steps, each with its own Undo, and one button that undoes all of them" width="100%" />
+  <img src="docs/images/app-history-light.png" alt="The History page: four tasks with how far the to-do list of each got, one running, one done, one stopped and one failed" width="100%" />
 </picture>
 
 ### It looks the way you like
@@ -135,11 +138,6 @@ Lively, still, or simple without any movement; three text sizes; light, dark
 or as your system is set; roomy or compact. And in fifteen languages: all but
 English were translated by a computer and not checked by native speakers.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/app-look-dark.png" />
-  <img src="docs/images/app-look-light.png" alt="The Look page in Settings: choices for language, movement, text size and colours" width="100%" />
-</picture>
-
 <p align="center"><img src="docs/images/divider-right.png" alt="" width="100%" /></p>
 
 ## What it can do
@@ -147,17 +145,17 @@ English were translated by a computer and not checked by native speakers.
 | Area | What there is |
 | --- | --- |
 | **Files** | List, search, read, write, edit, move, copy, delete, zip and unzip, compare two files, put back an earlier version, work in notebooks |
-| **Commands** | Run programs in folders where you allow it, show what they print, keep them running, stop them. Each one shows its exact line and its risk first. A command cannot be undone. |
+| **Commands** | Run programs in granted folders with commands on, show what they print, keep them running, stop them. Each one shows its exact line and its risk. A command cannot be undone. |
 | **Git** | Status, differences, log, commits, which ask in every mode but Bypass, and a separate worktree for a task |
 | **Hooks** | A program of yours that runs before or after a tool: before, it can stop the call (other chats wait meanwhile); after, it can add a note. It can never allow anything. |
-| **Other programs** | Blender, Roblox Studio, a web browser, GitHub, Figma and more through tool servers (MCP): Settings, Tool servers has the steps for each, and takes any other server too |
-| **For other programs** | An editor, a desktop chat app or an agent in a terminal that speaks MCP can use Galamay's file and command tools, with the same folders, approvals, History and Undo. Off by default: Settings, For developers. |
+| **Other programs** | Blender, Roblox Studio, a web browser, GitHub, Figma and more through tool servers (MCP): the Tools page switches each on, and takes a command, an address or a README's config block for any other |
+| **For other programs** | An editor, a desktop chat app or an agent in a terminal that speaks MCP can use Galamay's file and command tools, with the same folders, approvals, History and Undo. Off by default: Settings, Advanced. |
 | **The web** | Web search, web pages and web requests, files attached to the chat, and "Attach a page" in the side panel for pages you have open |
 | **A second chat** | The AI in one chat can ask the AI in another open chat for part of the work and gets the answer back. Off until you allow it for both chats; you see the text before it goes, except in Bypass, and the second chat may do no more than the first. |
-| **While you are away** | Messages sent into an open chat at a set time, and word to the AI when a command it left running ends. Off until you set them, never in Bypass, with a daily limit. Chat sites count these like your own messages, and some do not allow automatic use. |
+| **While you are away** | Messages sent into an open chat at a set time, and word to the AI when a command it left running ends. Off until you set them, with a daily limit; what they lead to asks as in Auto mode, also in Bypass. Chat sites count these like your own messages, and some do not allow automatic use. |
 | **Memory** | Project instruction files, skills, and notes for each folder |
-| **Control** | Four approval modes from asking for everything to asking for nothing, an access level for each chat, a plan mode in which the AI first says what it wants to do, and on most sites the chosen model, with an optional pause when it changes |
-| **Languages** | The window, the side panel and the chip on the chat page in English and fourteen other languages (Settings, Look). The AI always gets its instructions in English. |
+| **Control** | Four approval modes from asking for everything to Bypass, where almost nothing asks and which a new installation starts in, an access level for each chat, a plan mode in which the AI first says what it wants to do, and on most sites the chosen model, with an optional pause when it changes |
+| **Languages** | The window, the side panel and the chip on the chat page in English and fourteen other languages (Settings, General). The AI always gets its instructions in English. |
 | **Care** | Values that look like passwords and keys are masked before they reach a chat. Keys, credentials and browser profiles are blocked even inside a granted folder. |
 
 <p align="center"><img src="docs/images/divider-left.png" alt="" width="100%" /></p>
@@ -187,17 +185,22 @@ Edge.
    first time for the same reason: open System Settings, Privacy & Security,
    and choose "Open Anyway". `SHA256SUMS.txt`
    beside them lets you check the file first.
-2. Download `galamay-extension-<version>-chrome-edge.zip` and unpack it into
-   a folder that stays. Open `chrome://extensions` or `edge://extensions`,
-   turn on developer mode, choose "Load unpacked" and pick that folder.
-3. Start Galamay. Its Home page leads through pairing the extension and
-   granting the first folder.
+2. Start Galamay. Its Home page leads through the rest. For Chrome, Edge or
+   Brave it shows the folder of the extension, which came with the app: open
+   `chrome://extensions`, turn on Developer mode, choose "Load unpacked" and
+   pick that folder. Firefox takes the `.xpi` file from the release instead.
+3. Type the code the app shows into the page the extension opens.
 
 The app looks for newer versions by itself and installs one when you say so
 (Settings, About). A portable copy tells you about a new version, and you
 unpack it over the old folder after quitting Galamay. The extension is not in
-a store yet, so it does not update by itself: unpack the new one over the old
-folder and press Reload on the extensions page. Firefox has an add-on signed by Mozilla; see the
+a store yet. One loaded from the app's folder is brought up to date with the
+app: it loads itself again when nothing is going on. One loaded from a folder
+you unpacked yourself does not update by itself: change to the app's folder
+(Settings, Browser; you pair once more), or unpack the new one over the old
+one and press Reload on the extensions page. A portable copy's folder moves
+with it, so loading it from another place means pairing again.
+Firefox has an add-on signed by Mozilla; see the
 [extension's README](apps/extension/README.md#firefox).
 
 <p align="center"><img src="docs/images/divider-right.png" alt="" width="100%" /></p>
@@ -231,7 +234,7 @@ boxes are read.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/how-dark.png" />
-  <img src="docs/images/how-light.png" alt="In your browser, the extension reads the AI's reply and types the results back; it decides nothing. On your computer, the app checks every call against the folders you granted, asks you, does it, and writes down how to undo it; it decides everything. The arm carries the calls between them." width="100%" />
+  <img src="docs/images/how-light.png" alt="In your browser, the extension reads the AI's reply and types the results back; it decides nothing. On your computer, the app checks every call against the folders you granted, does it, and writes down how to undo it; it decides everything. The arm carries the calls between them." width="100%" />
 </picture>
 
 1. You ask the AI for something. Galamay has told it which tools there are.
@@ -252,15 +255,20 @@ made when you paired them.
 ## Safety model
 
 Every reply from the AI, and everything a tool reads, is treated as
-untrusted. A tool call can only touch folders you granted; a few kinds of
-paths (keys, credentials, browser profiles, Galamay's own data) are blocked
-even inside them. In Manual mode, the default, writes need your approval unless
-you allowed that tool for the task, and deletes and overwrites need it every
-time, as does every change once the task has read a file's content. Accept
-edits, Auto and Bypass, which only you can turn on in the app, let more go
-ahead without asking; in Bypass only the clipboard and the screen still ask.
+untrusted. A tool call can only touch granted folders (yours, and the
+`Galamay` folder a new copy makes); a few kinds of paths (keys, credentials,
+browser profiles, Galamay's own data) are blocked even inside them. A new installation starts in Bypass mode: nothing asks but
+the clipboard, the screen and a short list of critical commands (erasing a
+disk, deleting a drive or the home folder, and the like). So text planted in a
+page or a file can make the AI change files or run commands without you; choose
+Manual, Accept edits or Auto in the app if you want to decide first. In Manual
+mode writes need your approval unless you allowed that tool for the task, and
+deletes and overwrites need it every time, as does every change once the task
+has read a file's content. Only you can raise the mode, and it is kept when
+Galamay quits.
 An approval counts only for the exact call you were shown. Every change is
 journaled before it is made, so it can be undone, and deleted files go to Galamay's own trash.
+What a command changed cannot be undone.
 After you press Stop, nothing runs in that chat until something new is asked there,
 also when the AI was still writing.
 A reply from the AI is acted on at most once, and each call in it runs at
