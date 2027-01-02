@@ -91,14 +91,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Jan&nbsp;1</td><td>Pushed 373 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Merged 15 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/240">#240</a> feat: v0.118.0 — All-in-One Zero-Dep Stdlib Mega-Wave (40 Modules), Exp…</td></tr>
+<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/algesten/ureq/pull/1281">#1281</a> Defer URI scheme validation to resolver and transports in <a href="https://github.com/algesten/ureq">algesten/ureq</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/karask/python-bitcoin-utils/pull/243">#243</a> fix: support uncompressed recovery IDs in PublicKey.from_message_signat… in <a href="https://github.com/karask/python-bitcoin-utils">karask/python-bitcoin-utils</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/kelektiv/node-cron/pull/1139">#1139</a> fix(job): respect stop() and clamp MAXDELAY after negative timeout in <a href="https://github.com/kelektiv/node-cron">kelektiv/node-cron</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/kelektiv/node-cron/issues/1138">#1138</a> CronJob.start() reschedules stopped jobs and overflows MAXDELAY after a… in <a href="https://github.com/kelektiv/node-cron">kelektiv/node-cron</a></td></tr>
+<tr><td>Jan&nbsp;1</td><td>Pushed 379 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
 <tr><td>Jan&nbsp;1</td><td>Pushed 88 commits to <a href="https://github.com/VoxDroid/ice">ice</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Pushed 2 commits to <a href="https://github.com/dmtrKovalenko/fframes">dmtrKovalenko/fframes</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Pushed 1 commit to <a href="https://github.com/ronf/asyncssh">ronf/asyncssh</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Pushed 1 commit to <a href="https://github.com/sshuttle/sshuttle">sshuttle/sshuttle</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Merged <a href="https://github.com/VoxDroid/ice/pull/1">#1</a> Foundations: phase 0, design audit, base crate and parser in <a href="https://github.com/VoxDroid/ice">ice</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Merged 9 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/237">#237</a> feat(v0.115.0): Linux THP huge-page zone arenas &amp; everyday std/json + s…</td></tr>
 </table>
-<sub>Last 14 days: 2374 commits, 19 pull requests merged, 1 release. Updated Jan 1, 2027, 7:11 PM GMT+9.</sub>
+<sub>Last 14 days: 2380 commits, 27 pull requests merged, 4 releases. Updated Jan 2, 2027, 6:27 AM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>

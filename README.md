@@ -91,14 +91,14 @@ Writing code for 6+ years in Python, JavaScript, TypeScript, Rust and C++. I bui
 <div>
 <!--RECENT_ACTIVITY:start-->
 <table>
-<tr><td>Jan&nbsp;1</td><td>Merged 15 pull requests in <a href="https://github.com/VoxDroid/izel">izel</a>, latest <a href="https://github.com/VoxDroid/izel/pull/240">#240</a> feat: v0.118.0 — All-in-One Zero-Dep Stdlib Mega-Wave (40 Modules), Exp…</td></tr>
-<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/algesten/ureq/pull/1281">#1281</a> Defer URI scheme validation to resolver and transports in <a href="https://github.com/algesten/ureq">algesten/ureq</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/karask/python-bitcoin-utils/pull/243">#243</a> fix: support uncompressed recovery IDs in PublicKey.from_message_signat… in <a href="https://github.com/karask/python-bitcoin-utils">karask/python-bitcoin-utils</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/kelektiv/node-cron/pull/1139">#1139</a> fix(job): respect stop() and clamp MAXDELAY after negative timeout in <a href="https://github.com/kelektiv/node-cron">kelektiv/node-cron</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Opened <a href="https://github.com/kelektiv/node-cron/issues/1138">#1138</a> CronJob.start() reschedules stopped jobs and overflows MAXDELAY after a… in <a href="https://github.com/kelektiv/node-cron">kelektiv/node-cron</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Pushed 379 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
-<tr><td>Jan&nbsp;1</td><td>Pushed 88 commits to <a href="https://github.com/VoxDroid/ice">ice</a></td></tr>
+<tr><td>Jan&nbsp;2</td><td>Pushed 249 commits to <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Jan&nbsp;2</td><td>Pushed 1 commit to <a href="https://github.com/kampersanda/sucds">kampersanda/sucds</a></td></tr>
+<tr><td>Jan&nbsp;2</td><td>Opened <a href="https://github.com/VoxDroid/izel/pull/243">#243</a> feat(v1.0.0): stable general-purpose release (RAII/Drop, type inference… in <a href="https://github.com/VoxDroid/izel">izel</a></td></tr>
+<tr><td>Jan&nbsp;2</td><td>Merged <a href="https://github.com/kampersanda/sucds/pull/139">#139</a> Fix WaveletMatrix rank/select/intersect for values &gt; max_value and defa… in <a href="https://github.com/kampersanda/sucds">kampersanda/sucds</a></td></tr>
+<tr><td>Jan&nbsp;2</td><td>Opened <a href="https://github.com/svenstaro/genact/pull/737">#737</a> Reject non-finite values in --speed-factor in <a href="https://github.com/svenstaro/genact">svenstaro/genact</a></td></tr>
+<tr><td>Jan&nbsp;2</td><td>Opened <a href="https://github.com/orf/gping/pull/619">#619</a> fix(pinger): respect requested IP version in TCP ping resolution in <a href="https://github.com/orf/gping">orf/gping</a></td></tr>
+<tr><td>Jan&nbsp;2</td><td>Opened <a href="https://github.com/earwig/git-repo-updater/pull/102">#102</a> Continue fetching remaining remotes after a fetch error in <a href="https://github.com/earwig/git-repo-updater">earwig/git-repo-updater</a></td></tr>
 </table>
-<sub>Last 14 days: 2380 commits, 27 pull requests merged, 4 releases. Updated Jan 2, 2027, 6:27 AM GMT+9.</sub>
+<sub>Last 14 days: 2216 commits, 2 pull requests merged. Updated Jan 2, 2027, 6:34 PM GMT+9.</sub>
 <!--RECENT_ACTIVITY:end-->
 </div>
